@@ -144,7 +144,6 @@
             <a href="#sec-5">Base por gênero que funciona já no…</a>
             <a href="#sec-6">Checklist de 90 segundos antes de …</a>
             <a href="#sec-7">Por que a maioria nunca chega a um…</a>
-            <a href="#sec-8">Limites de visibilidade que você d…</a>
             <a href="#sec-9">KPIs que vale a pena acompanhar</a>
             <a href="#sec-10">O que dizem os jogadores depois de…</a>
             <a href="#sec-11">Caso especial: fazer stream e joga…</a>
@@ -164,7 +163,7 @@
         <div itemprop="articleBody">
             <p>Em partidas ranqueadas, as equipes raramente perdem porque as legendas são "ruins". Elas perdem quando a comunicação fica instável: interações acidentais com o overlay, callouts rápidos pouco claros e contexto perdido no chat de voz multilíngue. Este guia foca naquilo que realmente decide rounds — uma configuração confiável de <strong>legendas Game Mode</strong> que não muda de comportamento no meio da semana e não rouba o foco do jogo em um momento de clutch.</p>
 
-            <details class="toc-mobile"><summary>Conteúdo</summary><ol><li><a href="#sec-1">Princípio central: estabilidade acima de ajustes visuais</a></li><li><a href="#sec-2">Configuração base recomendada</a></li><li><a href="#sec-3">O modelo mental de 3 camadas: renderizar, interagir, comunicar</a></li><li><a href="#sec-4">Fluxo de equipe que melhora a qualidade dos callouts</a></li><li><a href="#sec-5">Base por gênero que funciona já no primeiro dia</a></li><li><a href="#sec-6">Checklist de 90 segundos antes de clicar em jogar</a></li><li><a href="#sec-7">Por que a maioria nunca chega a uma configuração competitiva estável</a></li><li><a href="#sec-8">Limites de visibilidade que você deve comunicar com clareza</a></li><li><a href="#sec-9">KPIs que vale a pena acompanhar</a></li><li><a href="#sec-10">O que dizem os jogadores depois de adotar uma build congelada</a></li><li><a href="#sec-11">Caso especial: fazer stream e jogar ranqueada ao mesmo tempo</a></li><li><a href="#sec-12">Se a partida continua caótica mesmo com as legendas perfeitas</a></li><li><a href="#sec-13">Recursos relacionados</a></li></ol></details>
+            <details class="toc-mobile"><summary>Conteúdo</summary><ol><li><a href="#sec-1">Princípio central: estabilidade acima de ajustes visuais</a></li><li><a href="#sec-2">Configuração base recomendada</a></li><li><a href="#sec-3">O modelo mental de 3 camadas: renderizar, interagir, comunicar</a></li><li><a href="#sec-4">Fluxo de equipe que melhora a qualidade dos callouts</a></li><li><a href="#sec-5">Base por gênero que funciona já no primeiro dia</a></li><li><a href="#sec-6">Checklist de 90 segundos antes de clicar em jogar</a></li><li><a href="#sec-7">Por que a maioria nunca chega a uma configuração competitiva estável</a></li><li><a href="#sec-9">KPIs que vale a pena acompanhar</a></li><li><a href="#sec-10">O que dizem os jogadores depois de adotar uma build congelada</a></li><li><a href="#sec-11">Caso especial: fazer stream e jogar ranqueada ao mesmo tempo</a></li><li><a href="#sec-12">Se a partida continua caótica mesmo com as legendas perfeitas</a></li><li><a href="#sec-13">Recursos relacionados</a></li></ol></details>
             <h2 id="sec-1">Princípio central: estabilidade acima de ajustes visuais</h2>
             <p>O estilo da fonte importa muito menos do que o comportamento de interação. Você pode passar uma hora escolhendo cor e contorno da legenda, mas se o overlay puder capturar o clique do mouse durante uma troca de tiro, todo esse cuidado visual é inútil. Priorize, nesta ordem: comportamento de bloqueio (lock), um hotkey de emergência claro e uma renderização fullscreen previsível. Beleza vem depois da confiabilidade.</p>
             <p>O objetivo de uma legenda competitiva não é "ficar bonita na tela", e sim entregar a informação de voz traduzida ou transcrita sem nunca interferir no controle do jogo. Trate o overlay como uma camada passiva: ele lê e mostra, mas jamais reage ao seu input.</p>
@@ -182,7 +181,7 @@
             <p>Para diagnosticar o Game Mode rapidamente, separe a pilha do overlay em três camadas independentes. Cada uma falha por um motivo diferente e é corrigida em um lugar diferente. Quando algo dá errado, identifique a camada antes de mexer em qualquer configuração.</p>
 
             <h3>Camada 1: caminho de renderização</h3>
-            <p>Se a janela de legendas aparece ou não depende do modo de exibição do jogo. O <strong>fullscreen exclusivo</strong> usa uma swap chain dedicada que oculta as superfícies do compositor de desktop; é por isso que alguns títulos "perdem" o overlay justamente no clutch. Mude para <strong>Borderless Fullscreen</strong> para manter o compositor no comando. No Windows 11, esse modo ainda libera o Auto HDR do jogo sem sacrificar a visibilidade do overlay.</p>
+            <p>Se a janela de legendas aparece ou não depende do modo de exibição do jogo. Rode o jogo em <strong>Borderless Fullscreen</strong> para manter o compositor no comando e o overlay visível. No Windows 11, esse modo ainda libera o Auto HDR do jogo sem sacrificar a visibilidade do overlay.</p>
 
             <h3>Camada 2: caminho de interação</h3>
             <p>Se o overlay está visível mas captura o foco por acidente, seus cliques caem na janela de legendas em vez de caírem no jogo. O Lock/Game Mode acionado por <strong>Ctrl+Shift+L</strong> torna o overlay "pass-through": os eventos de input passam direto para o jogo, a legenda continua sendo desenhada e você nunca perde o alt-tab durante um peek.</p>
@@ -252,9 +251,6 @@
                 <li><strong>O "hotkey novo a cada reinstalação".</strong> Drivers atualizam, hotkeys são resetados. Mantenha uma linha fixada no Discord: "Ctrl+Shift+L = toggle de bloqueio da legenda". Reverifique após cada atualização de recurso do Windows.</li>
                 <li><strong>O "overlay que anda".</strong> Arrastar o overlay para uma posição nova antes de cada troca de gênero deixa pixels fracionários no monitor errado em setups com várias telas. Escolha uma posição por perfil de jogo e nunca arraste à mão.</li>
             </ul>
-
-            <h2 id="sec-8">Limites de visibilidade que você deve comunicar com clareza</h2>
-            <p>Alguns caminhos de renderização em fullscreen exclusivo podem ocultar overlays de desktop. Isso é uma limitação do caminho de renderização, e nem sempre um bug do mecanismo de legendas. Para confiabilidade operacional, use borderless fullscreen sempre que possível e deixe esse limite documentado para o squad — assim ninguém perde tempo "consertando" algo que é, na verdade, esperado.</p>
 
             <h2 id="sec-9">KPIs que vale a pena acompanhar</h2>
             <ul>

@@ -186,7 +186,7 @@
                     <tr><td>Natywne Closed Captions Twitcha</td><td>Tylko w odtwarzaczu Twitcha</td><td>Wbudowane w platformę, widoczne dla widzów, którzy włączą CC; działa także w odtwarzaczu mobilnym</td><td>Wymaga strumienia napisów w standardzie CEA-608/708; nie każdy enkoder go obsługuje; ograniczone pokrycie języków</td></tr>
                     <tr><td>Automatyczne napisy YouTube Live</td><td>Tylko w odtwarzaczu YouTube</td><td>Bezpłatne, włączane automatycznie dla wielu języków, zostają na nagraniu VOD po zakończeniu transmisji</td><td>Opóźnienie rzędu 5–15 s; potrafią zanikać przy bardzo szybkiej mowie</td></tr>
                     <tr><td>Nakładka OBS + źródło napisów AI</td><td>Wypalone na stałe w obrazie streamu</td><td>Napisy są widoczne niezależnie od platformy; ten sam tekst widzi każdy widz; pełna kontrola nad czcionką, kolorem i pozycją</td><td>Napis jest trwale wpalony w nagranie; widz nie ma jak go wyłączyć</td></tr>
-                    <tr><td>Live Subtitles (okno nakładki na pulpicie)</td><td>Na twoim ekranie, gotowe do przechwycenia przez OBS</td><td>Napisy z dźwięku systemowego plus tłumaczenie; obejmuje grę i głos jednocześnie; działa na każdej platformie</td><td>Trzeba świadomie dodać przechwytywanie okna w OBS, żeby napisy zobaczyli też widzowie</td></tr>
+                    <tr><td>Live Subtitles (okno nakładki na pulpicie)</td><td>Na twoim ekranie, gotowe do przechwycenia przez OBS</td><td>Napisy z dźwięku systemowego plus tłumaczenie; obejmuje grę i głos jednocześnie; działa na każdej platformie</td><td>Przechwycone w OBS jako źródło okna i ustawione w układzie sceny</td></tr>
                 </tbody>
             </table>
             <p>W praktyce większość streamerów łączy dwie metody: nakładkę wpaloną w obraz dla wszystkich widzów oraz natywne CC platformy jako zapas. Jeśli interesuje cię sama strona techniczna integracji nakładki z OBS, rozwija ten temat przewodnik <a href="/pl/obs-subtitles.html" style="color:#0b6ad1;">o napisach w OBS</a>, a kwestie samego rozpoznawania mowy AI omawia artykuł o <a href="article-25.html" style="color:#0b6ad1;">napisach na żywo generowanych przez AI</a>.</p>
@@ -215,10 +215,9 @@
             </ol>
 
             <h2 id="sec-5">Najczęstsze pułapki napisów na streamie</h2>
-            <p>Większość problemów z napisami nie wynika z samej technologii rozpoznawania mowy, lecz z konfiguracji sceny i wytrzymałości narzędzia na długi czas pracy. Oto trzy błędy, które łapią nawet doświadczonych twórców.</p>
+            <p>Większość problemów z napisami nie wynika z samej technologii rozpoznawania mowy, lecz z konfiguracji sceny i wytrzymałości narzędzia na długi czas pracy. Oto dwa błędy, które łapią nawet doświadczonych twórców.</p>
             <ul>
                 <li><strong>Napisy zachodzące na HUD:</strong> w decydującej chwili napis zasłania licznik zabójstw albo pasek zdrowia. Z góry wyznacz strefy, w których gra na stałe trzyma swój interfejs, i ustaw napisy poza nimi.</li>
-                <li><strong>Dryf opóźnienia na długich transmisjach:</strong> po trzech i więcej godzinach niektóre silniki napisów AI zaczynają zostawać w tyle za dźwiękiem. Na maratonach restartuj narzędzie napisów mniej więcej co dwie godziny, żeby zsynchronizować je z obrazem.</li>
                 <li><strong>Konfiguracja „tylko mikrofon” łapiąca dźwięk gry:</strong> zdarza się, gdy interfejs audio zawraca sygnał (monitoring/loopback). Upewnij się, że źródło mikrofonu jest w ustawieniach dźwięku OBS odseparowane i że żadna ścieżka go nie miesza z dźwiękiem systemowym.</li>
             </ul>
 
@@ -229,7 +228,6 @@
 
             <h2 id="sec-6">Najczęstsze pytania (FAQ)</h2>
             <p><strong>Czy widzowie na Twitchu zobaczą napisy automatycznie?</strong><br>Tylko wtedy, gdy twój enkoder wysyła napisy w standardzie CEA-608/708 ORAZ widz sam włączy CC w odtwarzaczu. Z tego powodu większość streamerów wybiera nakładkę OBS — wpalony w obraz napis jest widoczny zawsze, bez żadnego działania ze strony widza.</p>
-            <p><strong>Czy napisy obciążą wydajność mojego streamu?</strong><br>Rozpoznawanie mowy działa na CPU lub GPU. Na współczesnym sprzęcie koszt to zwykle poniżej 5% obciążenia procesora. Jeśli masz napięty budżet wydajnościowy (mocno obciążony enkoder), sięgnij po lżejszy model ASR albo przenieś transkrypcję na drugą maszynę przechwytującą.</p>
             <p><strong>Czy mogę prowadzić stream z napisami w dwóch językach jednocześnie?</strong><br>Tak. Wystarczy warstwa napisów na pulpicie obsługująca jednocześnie język źródłowy i docelowy. Dwujęzyczne napisy wpalasz w obraz OBS i udostępniasz je globalnej publiczności bez przełączania CC.</p>
             <p><strong>Co z napisami na Kicku i w Discordzie?</strong><br>Kick nie ma rozbudowanego natywnego CC, więc nakładka OBS jest tam praktycznie jedyną sensowną drogą. W Discordzie streamy Go Live najłatwiej opisać warstwą napisów na pulpicie przechwytywaną do obrazu. Więcej o doborze narzędzi tłumaczących znajdziesz w przeglądzie <a href="article-23.html" style="color:#0b6ad1;">tłumaczy głosowych na żywo</a>, a porównanie transkrypcji w czasie rzeczywistym i wsadowej opisuje <a href="article-24.html" style="color:#0b6ad1;">osobny artykuł o transkrypcji audio na tekst</a>.</p>
 

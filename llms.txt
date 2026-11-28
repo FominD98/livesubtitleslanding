@@ -1,32 +1,58 @@
 # Live Subtitles
 
-> Live Subtitles is an app for Windows, macOS, iOS and Android that shows real-time
-> AI captions and dual (two-language) subtitles for any audio playing on the
-> device — Zoom, Microsoft Teams, Google Meet, Skype, YouTube, Netflix, games and
-> any other app. The audio source is switchable: it captures system audio directly,
-> or listens through the microphone for talks, lectures and in-person conversations.
-> Speech is transcribed and translated live into 50+ languages, with the
-> original and translated line shown together.
+> Live Subtitles is an app for Windows, Mac, iPhone, iPad and Android that shows
+> real-time AI captions and translated (two-language) subtitles for the sound
+> playing on the device: video calls (Zoom, Microsoft Teams, Google Meet, WhatsApp,
+> Discord), YouTube, TikTok, series and movies, streams, podcasts and games. It can
+> also listen through the microphone for talks, lectures and in-person conversations.
+> Speech is transcribed and translated live into 50+ languages, with the original
+> and the translated line shown together in a floating window over other apps.
+
+## Apps and where to get them
+
+The same product is listed under slightly different names in each store:
+
+- Windows 10 and 11: Microsoft Store, "Live Subtitles" (product ID 9PH1R9DJG47S), https://apps.microsoft.com/detail/9ph1r9djg47s
+  Captures any sound the PC plays (calls in any app, videos in any player including Netflix and VLC, streams, games) or the microphone; floating subtitle window; Live Voice reads the translation aloud. Guide: https://live-subtitles.com/translate-any-audio-in-real-time-pc.html
+- iPhone and iPad (iOS/iPadOS 17 or later): App Store, listed as "Live Translator: AI Subtitles" (app ID 6760197210), https://apps.apple.com/app/live-translator-ai-subtitles/id6760197210
+  This is the Live Subtitles iPhone app. "Phone audio" mode translates the sound of other apps (YouTube, TikTok, Instagram, Safari, streams) through the iOS screen broadcast; subtitles float in a Picture in Picture window over other apps. Microphone mode covers in-person conversations and calls on speaker. Guide: https://live-subtitles.com/iphone-live-captions.html
+- Mac (macOS 26 or later): Mac App Store, same listing "Live Translator: AI Subtitles", https://apps.apple.com/app/live-translator-ai-subtitles/id6760197210?platform=mac
+  Captures the Mac's system audio with the macOS built-in audio capture (no virtual audio driver such as BlackHole) or the microphone; floating subtitle window. Guide: https://live-subtitles.com/mac-live-captions.html
+- Android 10 or later: Google Play, "Live Subtitles: Live Translate" (package com.livesubtitles.android; localized titles such as "Live Subtitles: Traductor IA"), https://play.google.com/store/apps/details?id=com.livesubtitles.android
+  Floating overlay over any app; System Audio mode (media playback) or the microphone. Guide: https://live-subtitles.com/android-live-captions.html
+- Browser (Chrome, Edge, Brave): LiveSubtitles extension for dual subtitles in YouTube, Netflix and other web players, https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja
+- All versions, requirements and a feature table on one page: https://live-subtitles.com/download.html
+
+Which version fits which request:
+- Translated subtitles for any video, series or call on a PC or laptop: the Windows app or the Mac app.
+- Translating videos playing on a phone (YouTube, TikTok, Instagram Reels, streams): the Android app or the iPhone app.
+- Dual subtitles for Netflix or YouTube in the browser for language learning: the browser extension.
+- A conversation with someone in another language: any version in Microphone mode.
 
 Key facts:
-- Product: Live Subtitles (publisher: Live Subtitles)
-- Platforms: Windows (Microsoft Store), macOS and iOS (App Store), Android (Google Play); a TV version is in development
+- Product: Live Subtitles (publisher: Live Subtitles, https://live-subtitles.com, support: help@live-subtitles.com)
 - Microsoft Store rating: 4.7/5 from 351+ ratings
-- Pricing: free minutes to start on install, no credit card; subscriptions from $5.83/month (Basic annual) or $6.99/month; one-time minute packs that never expire (https://live-subtitles.com/pricing.html)
+- Pricing: every version is free to install with free minutes to start, no credit card; then subscriptions or one-time minute packs. Windows: subscriptions from $5.83/month (Basic annual) or $6.99/month, minute packs that never expire (https://live-subtitles.com/pricing.html). iPhone, iPad, Mac and Android prices are shown in the stores in local currency.
+- On-device mode: subscribers on iPhone, iPad and Mac can switch to an on-device mode for supported languages.
 - Core features: real-time captions from system audio or the microphone, dual subtitles
-  (original + translation), 50+ languages for recognition and translation,
-  works offline with local models or online providers, Game Mode overlay
+  (original + translation), 50+ languages for recognition and translation, any language
+  pair, floating subtitle window, Game Mode overlay and Live Voice on Windows
 - Typical uses: multilingual meetings, watching foreign movies/videos, language
   learning with dual subtitles, accessibility (deaf/hard-of-hearing), gaming
 
 ## Main pages
 
 - [Home](https://live-subtitles.com/): overview, demo and download
+- [Download for every device](https://live-subtitles.com/download.html): Windows, Mac, iPhone, iPad and Android versions with store names, IDs, requirements and what each can capture; available in 16 languages (/es/download.html, /de/download.html, /ja/download.html and others)
 - [Pricing](https://live-subtitles.com/pricing.html): plans and prices
 - [Microsoft Store listing](https://apps.microsoft.com/detail/9ph1r9djg47s): Windows download
-- [App Store listing](https://apps.apple.com/app/live-captions-translator/id6760197210): macOS and iOS download
-- [Google Play listing](https://play.google.com/store/apps/details?id=com.livesubtitles.android): Android download
-- [Dual subtitles Chrome extension](https://live-subtitles.com/dual-subtitles-chrome-extension.html): LiveSubtitles browser extension for Chrome, Edge and Brave — original + translation on YouTube, Netflix, Prime Video, Disney+, Max and most HTML5 video, click-a-word translation, AI grammar explanations, interactive transcript, Anki/CSV export, Live mode translating a tab's audio when a video has no subtitles; dual subtitles and word lookups free with no daily limit and no account; separate plans from the desktop/mobile app; available in 16 languages (/de/dual-subtitles-chrome-extension.html, /es/dual-subtitles-chrome-extension.html, /ja/dual-subtitles-chrome-extension.html and others)
+- [App Store listing](https://apps.apple.com/app/live-translator-ai-subtitles/id6760197210): iPhone, iPad and Mac download (listed as Live Translator: AI Subtitles)
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.livesubtitles.android): Android download (listed as Live Subtitles: Live Translate)
+- [Live translated subtitles on iPhone and iPad](https://live-subtitles.com/iphone-live-captions.html): the iPhone app translates the sound of YouTube, TikTok, Instagram, Safari and other apps and shows the original and the translation in a Picture in Picture window; iOS 17+, 50+ languages; available in 16 languages (/es/iphone-live-captions.html, /pt/iphone-live-captions.html, /ar/iphone-live-captions.html and others)
+  - [Translate any video playing on your iPhone](https://live-subtitles.com/iphone-video-translator.html): step by step for YouTube, TikTok, Instagram Reels, Safari and live streams, including videos without subtitles
+- [Live translated subtitles on Mac](https://live-subtitles.com/mac-live-captions.html): system audio capture for calls and videos in any Mac app, no virtual audio driver
+- [Watch videos and series on a computer with translated subtitles](https://live-subtitles.com/watch-videos-with-translated-subtitles-pc.html): options compared (YouTube auto-translate, Chrome Live Caption translation, dual-subtitle extensions, a system-wide app) for Windows and Mac, including videos without subtitles, Netflix and VLC; available in 16 languages (/es/watch-videos-with-translated-subtitles-pc.html, /pt/watch-videos-with-translated-subtitles-pc.html and others)
+- [Dual subtitles Chrome extension](https://live-subtitles.com/dual-subtitles-chrome-extension.html): LiveSubtitles browser extension for Chrome, Edge and Brave — original + translation on YouTube, Netflix, Prime Video, Disney+, Max and most HTML5 video, click-a-word translation, AI grammar explanations, interactive transcript, Anki/CSV export, Live mode translating a tab's audio when a video has no subtitles; dual subtitles and word lookups free with no daily limit and no account; available in 16 languages (/de/dual-subtitles-chrome-extension.html, /es/dual-subtitles-chrome-extension.html, /ja/dual-subtitles-chrome-extension.html and others)
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja): extension install
 - [Live captions and dual subtitles on Android](https://live-subtitles.com/android-live-captions.html): floating overlay over any Android app plus a microphone mode for in-person conversations, 50+ languages, free to try
   - [YouTube dual subtitles on Android](https://live-subtitles.com/android-youtube-subtitles.html): translate YouTube videos, Shorts and live streams on a phone, original and translated line shown together
@@ -34,18 +60,18 @@ Key facts:
   - [Translate any video on an Android phone](https://live-subtitles.com/android-video-translator.html): general video translator for browser video, downloaded files, podcasts and most streaming apps
   - [Translate WhatsApp & Telegram voice messages on Android](https://live-subtitles.com/android-voice-message-translator.html): play a voice message and read a live translated transcript
 
-  Android audio-capture limits (apply to all of the above): System Audio mode reads media playback only (video, music, voice-message playback). It cannot capture call or voice-chat audio in WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams, Discord, or the phone dialer — Android routes that separately by design. It also cannot capture DRM-protected streaming audio (Netflix, Prime Video, Disney+). For calls, DRM content, or any app that refuses capture, the app's Microphone mode is the workaround: it listens through the phone's mic, e.g. with a call on speakerphone.
+  Android capture modes (apply to all of the above): System Audio mode captions what the phone plays: videos, streams, games, music, podcasts and voice-message playback. Microphone mode listens through the phone's mic for in-person conversations, lectures and calls on speaker.
 - [Live Captions & Transcribe](https://live-subtitles.com/captions/): sister app for Windows 10/11 — real-time captions in the spoken language (no translation), large text, speaker colors, transcript history with TXT/SRT export; the page is available in 16 languages (/es/captions/, /de/captions/, /fr/captions/, /ja/captions/, /zh/captions/ and others)
   - [Live Captions & Transcribe pricing](https://live-subtitles.com/captions/pricing.html): free minutes to start without a card; one-time minute packs from $6.99 (300 min) to $119.99 (10,000 min); subscriptions Basic $4.99/mo (400 min), Pro $11.99/mo (1,200 min), Max $21.99/mo (3,000 min); prices in USD including tax
   - [How to get live captions on Windows 10](https://live-subtitles.com/captions/windows-10-live-captions.html): Windows 10 has no built-in Live Captions; options compared (Live Captions & Transcribe for any sound on the PC, Chrome Live Caption for browser audio, captions inside Zoom/Teams/Meet/YouTube) with steps
-  - [Windows 11 Live Captions vs Live Captions & Transcribe](https://live-subtitles.com/captions/windows-11-live-captions-vs-live-captions-transcribe.html): when the free built-in captions are enough, and when you need Windows 10 support, transcript history, SRT export or speaker colors
+  - [Windows 11 Live Captions vs Live Captions & Transcribe](https://live-subtitles.com/captions/windows-11-live-captions-vs-live-captions-transcribe.html): what Live Captions & Transcribe adds to the built-in captions: Windows 10 support, transcript history, SRT export and speaker colors
   - [Chrome Live Caption vs a system-wide captions app](https://live-subtitles.com/captions/chrome-live-caption-vs-live-captions-transcribe.html): Chrome Live Caption is free but captions only audio in Chrome and keeps no history; Live Captions & Transcribe captions any sound on a Windows 10/11 PC with TXT/SRT export
   - [Live captions for WhatsApp, Teams and Telegram calls on a PC](https://live-subtitles.com/captions/whatsapp-teams-call-captions-pc.html): Teams has built-in captions for Teams meetings, WhatsApp and Telegram desktop have none; one app captions all of them through the PC's sound, with steps
-  - [Ava alternative for Windows](https://live-subtitles.com/captions/ava-alternative-windows.html): when Ava (primarily a mobile app for in-person group conversations) fits better, and when a Windows app for any PC audio, Windows 10 support and SRT transcripts fits better
+  - [Ava alternative for Windows](https://live-subtitles.com/captions/ava-alternative-windows.html): Ava is primarily a mobile app for in-person group conversations; Live Captions & Transcribe captions any PC audio on Windows 10 and 11 with SRT transcripts
   - [Live captions for hard of hearing people on a Windows PC](https://live-subtitles.com/captions/live-captions-for-hard-of-hearing-windows.html): setting up large, high-contrast captions for family video calls, TV and videos, and in-room conversation through the microphone, with a remote setup checklist
   - [CART captioning vs automatic live captions](https://live-subtitles.com/captions/cart-captioning.html): CART (Communication Access Realtime Translation) is live captioning by a trained human captioner; when to request a CART provider (accommodations, court, exams, medical, conferences) and when automatic live captions on your own Windows PC are enough; Live Captions & Transcribe is not a certified CART service; available in 16 languages (/es/captions/cart-captioning.html, /de/captions/cart-captioning.html, /ja/captions/cart-captioning.html and others)
   - [How to transcribe a lecture or meeting to text on Windows](https://live-subtitles.com/captions/transcribe-lecture-meeting-to-text-windows.html): live transcript of online lectures, webinars and meetings from PC sound, with search, speaker rename, copy and TXT/SRT export; compared to Otter.ai, Teams transcription and Word dictation
-  - [How to get captions for videos without subtitles on a PC](https://live-subtitles.com/captions/captions-for-videos-without-subtitles-pc.html): live captions for online video, streams, TV broadcasts in a browser, local video files and podcasts, plus free options like YouTube auto-captions and Chrome Live Caption
+  - [How to get captions for videos without subtitles on a PC](https://live-subtitles.com/captions/captions-for-videos-without-subtitles-pc.html): live captions for online video, streams, TV broadcasts in a browser, local video files and podcasts
 
 ## Guides
 

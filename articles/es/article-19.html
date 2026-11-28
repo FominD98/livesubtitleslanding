@@ -143,7 +143,6 @@
             <a href="#sec-4">Flujo de equipo que mejora la cali…</a>
             <a href="#sec-5">Base por género que funciona desde…</a>
             <a href="#sec-6">Checklist de 90 segundos antes de …</a>
-            <a href="#sec-7">Límites de visibilidad que debes c…</a>
             <a href="#sec-8">Por qué casi nadie llega a una con…</a>
             <a href="#sec-9">KPIs que vale la pena medir</a>
             <a href="#sec-10">Caso límite: streamear y jugar ran…</a>
@@ -163,7 +162,7 @@
         <div itemprop="articleBody">
             <p>En las partidas ranked, los equipos rara vez pierden una ronda porque los subtítulos sean "malos". Pierden cuando la comunicación es inestable: interacciones accidentales con el overlay, callouts rápidos que no se entienden y pérdida de contexto en un chat de voz multilingüe. Esta guía no trata de elegir la fuente más bonita, sino de montar una configuración fiable de <strong>subtítulos Game Mode</strong> que aguante el momento decisivo de una partida competitiva. Te muestro el modelo mental que uso para diagnosticar problemas, una base por género lista para el primer día y una rutina previa a la cola que evita las sorpresas a mitad de ronda.</p>
 
-            <details class="toc-mobile"><summary>Contenido</summary><ol><li><a href="#sec-1">Principio clave: estabilidad por encima de los ajustes visuales</a></li><li><a href="#sec-2">Configuración base recomendada</a></li><li><a href="#sec-3">El modelo mental de 3 capas: renderizar, interactuar, comunicar</a></li><li><a href="#sec-4">Flujo de equipo que mejora la calidad de los callouts</a></li><li><a href="#sec-5">Base por género que funciona desde el primer día</a></li><li><a href="#sec-6">Checklist de 90 segundos antes de pulsar Jugar</a></li><li><a href="#sec-7">Límites de visibilidad que debes comunicar con claridad</a></li><li><a href="#sec-8">Por qué casi nadie llega a una configuración competitiva estable</a></li><li><a href="#sec-9">KPIs que vale la pena medir</a></li><li><a href="#sec-10">Caso límite: streamear y jugar ranked a la vez</a></li><li><a href="#sec-11">Si la partida sigue siendo caótica con los subtítulos perfectos</a></li><li><a href="#sec-12">Recursos relacionados</a></li></ol></details>
+            <details class="toc-mobile"><summary>Contenido</summary><ol><li><a href="#sec-1">Principio clave: estabilidad por encima de los ajustes visuales</a></li><li><a href="#sec-2">Configuración base recomendada</a></li><li><a href="#sec-3">El modelo mental de 3 capas: renderizar, interactuar, comunicar</a></li><li><a href="#sec-4">Flujo de equipo que mejora la calidad de los callouts</a></li><li><a href="#sec-5">Base por género que funciona desde el primer día</a></li><li><a href="#sec-6">Checklist de 90 segundos antes de pulsar Jugar</a></li><li><a href="#sec-8">Por qué casi nadie llega a una configuración competitiva estable</a></li><li><a href="#sec-9">KPIs que vale la pena medir</a></li><li><a href="#sec-10">Caso límite: streamear y jugar ranked a la vez</a></li><li><a href="#sec-11">Si la partida sigue siendo caótica con los subtítulos perfectos</a></li><li><a href="#sec-12">Recursos relacionados</a></li></ol></details>
             <h2 id="sec-1">Principio clave: estabilidad por encima de los ajustes visuales</h2>
             <p>El estilo de la fuente importa mucho menos que el comportamiento de interacción. Si el overlay puede robar el foco o capturar un clic en un clutch, el sistema falla aunque las letras se vean preciosas. Por eso la prioridad real es el comportamiento de bloqueo, un hotkey de emergencia claro y un renderizado en pantalla completa que sea predecible partida tras partida. Un subtítulo discreto que nunca interfiere vale más que uno espectacular que te roba el ratón cuando estás haciendo un peek.</p>
 
@@ -181,13 +180,13 @@
             <p>Para diagnosticar Game Mode con rapidez, conviene separar el stack del overlay en tres capas independientes. Cada capa falla por un motivo distinto y se arregla en un sitio distinto. Confundirlas es la razón por la que mucha gente "reinstala todo" cuando en realidad solo había que cambiar un ajuste.</p>
 
             <h3>Capa 1: ruta de renderizado</h3>
-            <p>Que tu ventana de subtítulos sea visible o no depende del modo de pantalla del juego. La <strong>pantalla completa exclusiva</strong> usa una swap chain dedicada que oculta las superficies del compositor de escritorio; por eso algunos títulos "pierden" el overlay justo en el clutch. Cambia a <strong>pantalla completa sin bordes</strong> (a veces etiquetada como "Fullscreen Windowed") para que el compositor siga al mando. En Windows 11 esto también te deja activar Auto HDR sin sacrificar la visibilidad del overlay.</p>
+            <p>Ejecuta el juego en <strong>pantalla completa sin bordes</strong> (a veces etiquetada como "Fullscreen Windowed") para que el compositor siga al mando y los subtítulos se vean en todo momento. En Windows 11 esto también te deja activar Auto HDR sin sacrificar la visibilidad del overlay.</p>
 
             <h3>Capa 2: ruta de interacción</h3>
             <p>Si el overlay es visible pero roba el foco sin querer, tus clics aterrizan en la ventana de subtítulos en lugar de en el juego. El modo Lock/Game Mode activado con <strong>Ctrl+Shift+L</strong> convierte el overlay en pass-through: los eventos de entrada se propagan al juego, el overlay se sigue dibujando y nunca pierdes el tab durante un peek.</p>
 
             <h3>Capa 3: ruta de comunicación</h3>
-            <p>Aunque el renderizado sea perfecto y el overlay esté bloqueado, los subtítulos fallan si los callouts son caóticos. El motor de subtítulos no puede recuperar un significado que quien habla nunca codificó con claridad. La disciplina de vocabulario a nivel de squad es lo que convierte un grito confuso en una línea de subtítulo realmente útil.</p>
+            <p>Con el renderizado perfecto y el overlay bloqueado, lo que marca la diferencia es que los callouts sean claros. La disciplina de vocabulario a nivel de squad es lo que convierte un grito confuso en una línea de subtítulo realmente útil.</p>
 
             <h2 id="sec-4">Flujo de equipo que mejora la calidad de los callouts</h2>
             <h3>Prepartida</h3>
@@ -242,8 +241,6 @@
                 <p style="margin:0;">Si algún paso falla, <strong>no entres en cola</strong>. Arreglar un bug de renderizado entre rondas es exactamente lo que te cuesta la partida.</p>
             </div>
 
-            <h2 id="sec-7">Límites de visibilidad que debes comunicar con claridad</h2>
-            <p>Algunas rutas de renderizado en pantalla completa exclusiva pueden ocultar los overlays de escritorio. Es una limitación de la ruta de renderizado, no siempre un bug del motor de subtítulos. Para fiabilidad operativa, usa pantalla completa sin bordes siempre que sea posible y explica esta diferencia a tu equipo para que nadie culpe a la herramienta cuando el problema es el modo de pantalla.</p>
 
             <h2 id="sec-8">Por qué casi nadie llega a una configuración competitiva estable</h2>
             <p>La causa número uno de "los subtítulos no son fiables en ranked" no es el motor de subtítulos: es la <strong>deriva de configuración</strong>. Entre sesión y sesión la gente toca la opacidad, el tamaño de fuente y los tiempos de espera, y luego olvida qué build funcionaba. La siguiente noche de ranked, la mitad del overlay se comporta distinto y el squad culpa a la herramienta. Trata la configuración como un artefacto congelado: una vez afinada una build competitiva, no se toca a mitad de semana.</p>
@@ -268,7 +265,7 @@
             <p>Si streameas mientras juegas competitivo, no uses un perfil de subtítulos aparte para el stream. Usa un único perfil y deja que OBS capture el escritorio incluyendo el marco de subtítulos. Dos motores de overlay simultáneos pelean por el foco de entrada y reintroducen exactamente la inestabilidad que el modo Lock está diseñado para eliminar. La app <strong>Live Subtitles</strong> funciona bien con este enfoque de captura única: un solo overlay, una sola fuente de verdad.</p>
 
             <h2 id="sec-11">Si la partida sigue siendo caótica con los subtítulos perfectos</h2>
-            <p>Entonces el problema es la comunicación, no el renderizado. Vuelve a leer la sección del flujo de equipo y fija un glosario de 10 términos. Una capa de subtítulos no puede salvar callouts desestructurados; solo puede hacer que los estructurados se lean más rápido. Si quieres extender este mismo flujo a otros entornos de voz, te servirán nuestras guías de <a href="article-20.html" style="color:#0b6ad1;">diagnóstico del overlay fullscreen</a> y de <a href="article-18.html" style="color:#0b6ad1;">subtítulos en plataformas de voz</a>, además de la página de <a href="/es/discord-twitch-subtitles.html" style="color:#0b6ad1;">subtítulos para Discord y Twitch</a>.</p>
+            <p>Entonces el problema es la comunicación, no el renderizado. Vuelve a leer la sección del flujo de equipo y fija un glosario de 10 términos. Una capa de subtítulos hace que los callouts estructurados se lean más rápido. Si quieres extender este mismo flujo a otros entornos de voz, te servirán nuestras guías de <a href="article-20.html" style="color:#0b6ad1;">diagnóstico del overlay fullscreen</a> y de <a href="article-18.html" style="color:#0b6ad1;">subtítulos en plataformas de voz</a>, además de la página de <a href="/es/discord-twitch-subtitles.html" style="color:#0b6ad1;">subtítulos para Discord y Twitch</a>.</p>
 
             <h2 id="sec-12">Recursos relacionados</h2>
             <ul>

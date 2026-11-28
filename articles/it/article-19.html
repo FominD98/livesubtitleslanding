@@ -143,7 +143,6 @@
             <a href="#sec-4">Il modello mentale a 3 livelli: re…</a>
             <a href="#sec-5">Configurazione di base per genere,…</a>
             <a href="#sec-6">Checklist pre-coda (90 secondi pri…</a>
-            <a href="#sec-7">Limiti di visibilità da comunicare…</a>
             <a href="#sec-8">Schemi di deriva della configurazi…</a>
             <a href="#sec-9">KPI da monitorare</a>
             <a href="#sec-10">Caso limite: streaming e ranked ne…</a>
@@ -163,7 +162,7 @@
         <div itemprop="articleBody">
             <p>Nelle partite ranked i giocatori non perdono round perché i sottotitoli sono "brutti". Perdono perché la comunicazione è instabile: interazioni accidentali con l'overlay, callout rapidi poco chiari e contesto mancante nelle chat vocali multilingua. Questa guida si concentra su una configurazione affidabile dei <strong>sottotitoli Game Mode</strong>, pensata per chi gioca a livello competitivo e non può permettersi che lo strumento diventi una variabile in più da gestire durante un clutch.</p>
 
-            <details class="toc-mobile"><summary>Indice</summary><ol><li><a href="#sec-1">Principio guida: la stabilità conta più degli aggiustamenti estetici</a></li><li><a href="#sec-2">Configurazione di base consigliata</a></li><li><a href="#sec-3">Workflow di squadra che migliora la qualità dei callout</a></li><li><a href="#sec-4">Il modello mentale a 3 livelli: render, interazione, comunicazione</a></li><li><a href="#sec-5">Configurazione di base per genere, già pronta dal primo giorno</a></li><li><a href="#sec-6">Checklist pre-coda (90 secondi prima di cliccare Play)</a></li><li><a href="#sec-7">Limiti di visibilità da comunicare con chiarezza</a></li><li><a href="#sec-8">Schemi di deriva della configurazione e come prevenirli</a></li><li><a href="#sec-9">KPI da monitorare</a></li><li><a href="#sec-10">Caso limite: streaming e ranked nello stesso momento</a></li><li><a href="#sec-11">Se la partita resta caotica anche con i sottotitoli perfetti</a></li><li><a href="#sec-12">Risorse correlate</a></li></ol></details>
+            <details class="toc-mobile"><summary>Indice</summary><ol><li><a href="#sec-1">Principio guida: la stabilità conta più degli aggiustamenti estetici</a></li><li><a href="#sec-2">Configurazione di base consigliata</a></li><li><a href="#sec-3">Workflow di squadra che migliora la qualità dei callout</a></li><li><a href="#sec-4">Il modello mentale a 3 livelli: render, interazione, comunicazione</a></li><li><a href="#sec-5">Configurazione di base per genere, già pronta dal primo giorno</a></li><li><a href="#sec-6">Checklist pre-coda (90 secondi prima di cliccare Play)</a></li><li><a href="#sec-8">Schemi di deriva della configurazione e come prevenirli</a></li><li><a href="#sec-9">KPI da monitorare</a></li><li><a href="#sec-10">Caso limite: streaming e ranked nello stesso momento</a></li><li><a href="#sec-11">Se la partita resta caotica anche con i sottotitoli perfetti</a></li><li><a href="#sec-12">Risorse correlate</a></li></ol></details>
             <h2 id="sec-1">Principio guida: la stabilità conta più degli aggiustamenti estetici</h2>
             <p>Lo stile del font conta meno del comportamento d'interazione. Se l'overlay può rubare l'attenzione in un momento decisivo, il sistema ha già fallito, per quanto bello sia. La priorità va data al comportamento di blocco (lock), al controllo chiaro tramite hotkey e a un rendering in fullscreen prevedibile. Un overlay competitivo "buono" è quello che ti dimentichi di avere: legge il chiaro, non ruba il focus e non si sposta mai senza che tu lo decida.</p>
             <p>Questa logica vale tanto per il giocatore singolo quanto per la squadra. Un solo membro con un profilo configurato male introduce rumore nella catena di callout dell'intero team, perché la sua trascrizione arriva sfasata o copre informazioni di HUD critiche.</p>
@@ -206,7 +205,7 @@
             <p>Per diagnosticare la Game Mode in fretta, separa lo stack dell'overlay in tre livelli indipendenti. Ogni livello si rompe per una ragione diversa e si ripara in un punto diverso. Confonderli è il motivo per cui molti team passano serate intere a "sistemare i sottotitoli" senza risultati.</p>
 
             <h3>Livello 1: percorso di rendering</h3>
-            <p>Che la finestra dei sottotitoli sia visibile o meno dipende dalla modalità di visualizzazione del gioco. Il <strong>fullscreen esclusivo</strong> usa una swap chain dedicata che nasconde le superfici del compositor desktop: ecco perché alcuni titoli "perdono" l'overlay proprio nei momenti decisivi. Passa a <strong>Borderless Fullscreen</strong> (a volte etichettato come "Schermo intero con finestra") per lasciare il controllo al compositor. Su Windows 11 questo sblocca anche l'Auto HDR senza sacrificare la visibilità dell'overlay.</p>
+            <p>Per mantenere visibile la finestra dei sottotitoli, imposta il gioco in <strong>Borderless Fullscreen</strong> (a volte etichettato come "Schermo intero con finestra"): così il controllo resta al compositor desktop. Su Windows 11 questo sblocca anche l'Auto HDR.</p>
 
             <h3>Livello 2: percorso di interazione</h3>
             <p>Se l'overlay è visibile ma ruba accidentalmente il focus, i clic del mouse finiscono sulla finestra dei sottotitoli invece che nel gioco. La modalità Lock/Game Mode attivata con <strong>Ctrl+Shift+L</strong> rende l'overlay pass-through: gli eventi di input passano al gioco, l'overlay continua a renderizzare e non perdi mai il tab durante un peek.</p>
@@ -241,10 +240,6 @@
                 <li>Muovi il mouse con decisione sull'area dei sottotitoli. Il mirino non deve "agganciarsi" al bordo dell'overlay.</li>
             </ol>
             <p>Se uno di questi passaggi fallisce, non entrare in coda. Sistemare un bug di rendering tra un round e l'altro è esattamente ciò che ti fa perdere la partita.</p>
-
-            <h2 id="sec-7">Limiti di visibilità da comunicare con chiarezza</h2>
-            <p>Alcuni percorsi di rendering in fullscreen esclusivo possono nascondere gli overlay desktop. Si tratta di un vincolo del percorso di rendering, non sempre di un bug del motore di sottotitolazione. Per l'affidabilità operativa, usa il borderless fullscreen quando possibile e spiega questo limite alla squadra prima di accusare lo strumento. Trovi un approccio sistematico a questi casi nel <a href="article-20.html" style="color:#0b6ad1;">playbook di risoluzione dei problemi dell'overlay a schermo intero</a>.</p>
-
             <h2 id="sec-8">Schemi di deriva della configurazione e come prevenirli</h2>
             <ul>
                 <li><strong>Il "creep dello slider di opacità".</strong> I giocatori aumentano l'opacità dopo ogni patch lamentando problemi di visibilità. Dopo tre patch il sottotitolo è un blocco solido che copre l'HUD. Blocca l'opacità al 70% e vieta modifiche durante la stagione.</li>

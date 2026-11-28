@@ -85,8 +85,8 @@
         },
         {
           "@type": "Question",
-          "name": "Will the captions appear in my stream output for viewers to see?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Live Subtitles shows captions on your own monitor as a personal overlay — it does not inject captions into the stream output itself. If you want captions visible to viewers in the stream, you can use OBS's own closed captions plugin or add the Live Subtitles window as a capture source in your OBS scene." }
+          "name": "Can I show the captions to my stream viewers?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Live Subtitles shows captions on your own monitor as a personal overlay. To make captions visible to viewers in the stream, add the Live Subtitles window as a capture source in your OBS scene." }
         },
         {
           "@type": "Question",
@@ -96,7 +96,7 @@
         {
           "@type": "Question",
           "name": "Can my viewers see the captions?",
-          "acceptedAnswer": { "@type": "Answer", "text": "By default, captions appear only on your screen. Viewers will not see them unless you add the Live Subtitles window as a capture source in your OBS scene layout." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Add the Live Subtitles window as a capture source in your OBS scene layout and viewers see the captions." }
         }
       ]
     }
@@ -150,8 +150,8 @@
             </ol>
 
             <h2>Personal caption overlay vs. stream output captions</h2>
-            <p>It is important to understand what Live Subtitles does and does not do, so you can decide if it fits your setup. <strong>Live Subtitles is a personal overlay</strong> — captions appear on your screen only, not burned into the video output that viewers watch. This is intentional: many streamers want a private caption feed while keeping a clean stream layout for their audience.</p>
-            <p>If you want captions to appear in the stream output that viewers see, OBS Studio has its own built-in closed captions plugin that can route captions to compatible platforms. For the most common use cases — monitoring audio yourself, following a game story in a second language, or staying focused during long sessions — Live Subtitles is the faster, simpler choice.</p>
+            <p><strong>Live Subtitles is a personal overlay</strong> — captions appear on your screen, giving you a private caption feed while keeping a clean stream layout for your audience. To show the captions to viewers too, add the Live Subtitles window as a capture source in your OBS scene.</p>
+            <p>For the most common use cases — monitoring audio yourself, following a game story in a second language, or staying focused during long sessions — Live Subtitles is the faster, simpler choice.</p>
             <ul>
                 <li>No OBS plugin to install or configure in the OBS settings panel.</li>
                 <li>Works with any audio OBS is capturing — game audio, browser audio, desktop audio.</li>
@@ -203,9 +203,9 @@
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
                 <p><strong>Does Live Subtitles work with OBS Studio?</strong><br>Yes — it runs alongside OBS as a standalone Windows app and displays a floating caption overlay on your monitor. No OBS plugin is needed.</p>
-                <p><strong>Will captions appear in my stream output for viewers?</strong><br>Live Subtitles shows captions on your monitor only. For captions in the stream output, use OBS's built-in captions plugin or add the Live Subtitles window as a capture source in your OBS scene.</p>
+                <p><strong>Can I show the captions to my stream viewers?</strong><br>Live Subtitles shows captions on your monitor as a personal overlay. To make them visible in the stream, add the Live Subtitles window as a capture source in your OBS scene.</p>
                 <p><strong>Does it work while gaming in fullscreen?</strong><br>Yes. The overlay stays on top of all windows including fullscreen and borderless windowed games.</p>
-                <p><strong>Can my viewers see the captions?</strong><br>Not by default — captions are a personal overlay. You can make them visible to viewers by capturing the overlay window as a source in OBS.</p>
+                <p><strong>Can my viewers see the captions?</strong><br>Yes. Capture the overlay window as a source in OBS and viewers see the captions.</p>
             </div>
         </div>
     </main>

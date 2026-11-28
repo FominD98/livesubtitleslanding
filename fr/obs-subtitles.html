@@ -71,8 +71,8 @@
         },
         {
           "@type": "Question",
-          "name": "Les sous-titres apparaîtront-ils dans ma sortie de diffusion pour les spectateurs ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Live Subtitles affiche les sous-titres sur votre propre écran comme couche personnelle : il ne les injecte pas directement dans la sortie vidéo. Si vous voulez que les spectateurs voient les sous-titres dans la diffusion, vous pouvez utiliser le module de sous-titres d'OBS ou ajouter la fenêtre Live Subtitles comme source de capture dans votre scène OBS." }
+          "name": "Puis-je montrer les sous-titres aux spectateurs de ma diffusion ?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Live Subtitles affiche les sous-titres sur votre propre écran comme couche personnelle. Pour que les spectateurs voient les sous-titres dans la diffusion, ajoutez la fenêtre Live Subtitles comme source de capture dans votre scène OBS." }
         },
         {
           "@type": "Question",
@@ -82,7 +82,7 @@
         {
           "@type": "Question",
           "name": "Mes spectateurs peuvent-ils voir les sous-titres ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Par défaut, les sous-titres apparaissent uniquement sur votre écran. Les spectateurs ne les verront pas sauf si vous ajoutez la fenêtre Live Subtitles comme source de capture dans la disposition de votre scène OBS." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Oui. Ajoutez la fenêtre Live Subtitles comme source de capture dans la disposition de votre scène OBS et les spectateurs voient les sous-titres." }
         }
       ]
     }
@@ -136,8 +136,8 @@
             </ol>
 
             <h2>Fenêtre de sous-titres personnelle ou sous-titres dans la diffusion</h2>
-            <p>Il est important de comprendre ce que Live Subtitles fait et ne fait pas afin de savoir s'il correspond à votre configuration. <strong>Live Subtitles est une couche personnelle</strong> : les sous-titres apparaissent uniquement sur votre écran, ils ne sont pas incrustés dans la sortie vidéo regardée par les spectateurs. C'est volontaire : beaucoup de créateurs veulent un flux de sous-titres privé tout en gardant une mise en page de diffusion propre pour leur audience.</p>
-            <p>Si vous voulez que les sous-titres apparaissent dans la sortie de diffusion visible par les spectateurs, OBS Studio dispose de son propre module de sous-titres qui peut envoyer des sous-titres vers les plateformes compatibles. Pour les usages les plus courants, surveiller l'audio pour vous-même, suivre l'histoire d'un jeu dans une deuxième langue ou rester concentré pendant de longues sessions, Live Subtitles est le choix le plus rapide et le plus simple.</p>
+            <p><strong>Live Subtitles est une couche personnelle</strong> : les sous-titres apparaissent sur votre écran, ce qui vous donne un flux de sous-titres privé tout en gardant une mise en page de diffusion propre pour votre audience.</p>
+            <p>Pour les usages les plus courants, surveiller l'audio pour vous-même, suivre l'histoire d'un jeu dans une deuxième langue ou rester concentré pendant de longues sessions, Live Subtitles est le choix le plus rapide et le plus simple. Pour montrer les sous-titres aux spectateurs, ajoutez la fenêtre Live Subtitles comme source de capture dans votre scène OBS.</p>
             <ul>
                 <li>Aucun plugin OBS à installer ou configurer dans le panneau de paramètres OBS.</li>
                 <li>Fonctionne avec tout audio capturé par OBS : audio de jeu, navigateur, bureau.</li>
@@ -189,9 +189,9 @@
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
                 <p><strong>Live Subtitles fonctionne-t-il avec OBS Studio ?</strong><br>Oui. Il fonctionne en parallèle d'OBS comme application Windows autonome et affiche une fenêtre flottante de sous-titres sur votre écran. Aucun plugin OBS n'est nécessaire.</p>
-                <p><strong>Les sous-titres apparaîtront-ils dans ma sortie de diffusion pour les spectateurs ?</strong><br>Live Subtitles affiche les sous-titres uniquement sur votre écran. Pour les intégrer dans la sortie de diffusion, utilisez le module de sous-titres d'OBS ou ajoutez la fenêtre Live Subtitles comme source de capture dans votre scène OBS.</p>
+                <p><strong>Puis-je montrer les sous-titres aux spectateurs de ma diffusion ?</strong><br>Live Subtitles affiche les sous-titres sur votre écran. Pour les intégrer dans la sortie de diffusion, ajoutez la fenêtre Live Subtitles comme source de capture dans votre scène OBS.</p>
                 <p><strong>Fonctionne-t-il pendant les jeux en plein écran ?</strong><br>Oui. La fenêtre reste au-dessus de toutes les fenêtres, y compris les jeux en plein écran et en fenêtre sans bordure.</p>
-                <p><strong>Mes spectateurs peuvent-ils voir les sous-titres ?</strong><br>Pas par défaut : les sous-titres sont une couche personnelle. Vous pouvez les rendre visibles aux spectateurs en capturant la fenêtre de sous-titres comme source dans OBS.</p>
+                <p><strong>Mes spectateurs peuvent-ils voir les sous-titres ?</strong><br>Oui. Capturez la fenêtre de sous-titres comme source dans OBS et les spectateurs voient les sous-titres.</p>
             </div>
         </div>
     </main>

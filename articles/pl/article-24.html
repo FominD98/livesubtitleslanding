@@ -223,7 +223,7 @@
                         <td>Live Subtitles</td>
                         <td>Napisy/transkrypcja w czasie rzeczywistym</td>
                         <td>Trwające spotkania, wykłady, streamy; każde audio na pulpicie</td>
-                        <td>Strumień napisów jest do czytania na żywo, nie do eksportu jako wypolerowany dokument</td>
+                        <td>Strumień napisów na żywo</td>
                     </tr>
                 </tbody>
             </table>
@@ -233,20 +233,17 @@
             <h3>Opóźnienie (latency)</h3>
             <p>W trybie czasu rzeczywistego liczy się przerwa między wypowiedzianym słowem a jego pojawieniem się na ekranie. Poniżej 1 sekundy odczyt jest naturalny — nadążasz za rozmową. Powyżej 3 sekund tracisz wątek, bo napis pojawia się, gdy mówca jest już przy kolejnej myśli. Narzędzia wsadowe nie mają „opóźnienia odczytu" w tym sensie: ich odpowiednikiem jest czas oczekiwania na gotowy plik, liczony w minutach.</p>
             <h3>Dokładność (accuracy)</h3>
-            <p>Producenci podają dokładność mierzoną na czystym, studyjnym nagraniu jednego mówcy. W realnym spotkaniu z szumem tła, akcentami i kilkoma osobami mówiącymi naraz każde narzędzie spada do 75–90% — i to jest sufit, którego żaden dostawca nie przeskoczy. Dlatego przy wyborze ważniejsze jest, jak narzędzie radzi sobie z <em>twoim</em> językiem, twoim mikrofonem i twoimi rozmówcami, niż jaka liczba widnieje na stronie produktu.</p>
+            <p>Producenci podają dokładność mierzoną na czystym, studyjnym nagraniu jednego mówcy. Dlatego przy wyborze ważniejsze jest, jak narzędzie radzi sobie z <em>twoim</em> językiem, twoim mikrofonem i twoimi rozmówcami, niż jaka liczba widnieje na stronie produktu.</p>
 
             <h2 id="sec-4">Jak wybierać według zastosowania</h2>
             <h3>Przypadek A — Chcesz czytać to, co jest mówione właśnie teraz</h3>
-            <p>Wybierz narzędzie czasu rzeczywistego. Kwalifikują się Live Subtitles, Windows Live Captions oraz napisy natywne platform (Zoom, Teams, Meet). Liczą się przede wszystkim dwie rzeczy: opóźnienie poniżej 2 sekund oraz spójne pokrycie w aplikacjach, z których realnie korzystasz. Jeśli najwięcej czasu spędzasz na konkretnej platformie, sprawdź dedykowany poradnik — np. <a href="/pl/zoom-live-captions.html">napisy na żywo w Zoom</a> — zanim zainwestujesz w osobne narzędzie.</p>
+            <p>Wybierz narzędzie czasu rzeczywistego. Kwalifikują się Live Subtitles, Windows Live Captions oraz napisy natywne platform (Zoom, Teams, Meet). Liczą się przede wszystkim dwie rzeczy: opóźnienie poniżej 2 sekund oraz spójne pokrycie w aplikacjach, z których realnie korzystasz.</p>
 
             <h3>Przypadek B — Chcesz przeszukiwalne archiwum nagranej rozmowy</h3>
             <p>Wybierz narzędzie wsadowe z etykietami mówców i eksportem znaczników czasu. Otter, Notta i Rev to oczywiste opcje. Nie płać za dokładność, której nie potrzebujesz: weryfikacja przez człowieka opłaca się wyłącznie przy dowodach prawnych lub produkcji medialnej. Do wewnętrznych notatek z zespołu transkrypcja czysto algorytmiczna jest tańsza i wystarczająco dobra.</p>
 
             <h3>Przypadek C — Oba: na żywo i po spotkaniu</h3>
             <p>Połącz jedną warstwę czasu rzeczywistego z jednym narzędziem wsadowym. Włącz napisy w trakcie samego spotkania (dla zrozumienia), a po jego zakończeniu przekaż nagranie do Otter lub Notta (dla archiwum). Nie próbuj jednym narzędziem obsłużyć obu trybów — otrzymasz przeciętną wersję każdego z nich. Ta sama logika dotyczy tłumaczenia na żywo; rozwinęliśmy ją w artykule o <a href="article-23.html">aplikacjach do tłumaczenia głosowego w 2026</a>.</p>
-
-            <h3>Przypadek D — Notatki głosowe i dyktowanie</h3>
-            <p>Używaj narzędzi wbudowanych w system. Apple Notatki głosowe i Google Recorder generują transkrypcje lokalnie, na urządzeniu — do osobistych notatek to w zupełności wystarcza. Zatrzymaj się na tym etapie, dopóki nie pojawi się problem z rozdzieleniem wielu mówców lub potrzeba udostępniania transkrypcji zespołowi.</p>
 
             <h2 id="sec-5">Prywatność: gdzie trafia twoje audio</h2>
             <p>Każde nagranie rozmowy to dane wrażliwe. Przed wyborem narzędzia sprawdź, czy dźwięk jest przetwarzany lokalnie na urządzeniu, czy wysyłany na serwery dostawcy.</p>
@@ -270,7 +267,6 @@
             <h2 id="sec-7">Co ignorować w marketingu transkrypcji 2026</h2>
             <ul>
                 <li><strong>„100+ języków":</strong> liczba języków rzadko koreluje z jakością na 2–3 językach, które naprawdę transkrybujesz. Testuj swoją parę.</li>
-                <li><strong>„99% dokładności":</strong> mierzone na czystym audio studyjnym. W zaszumionych spotkaniach wielo-mówcowych będziesz na 75–90% niezależnie od dostawcy.</li>
                 <li><strong>„Streszczenia AI":</strong> miły dodatek, ale żadne nie pobije 3 zdań napisanych przez prowadzącego spotkanie.</li>
             </ul>
 
@@ -284,9 +280,6 @@
             <p>Dla scenariusza czysto „na żywo" rachunek jest prostszy: liczy się to, czy narzędzie obejmuje każde źródło dźwięku na pulpicie i każdą platformę, a nie tylko jedną aplikację. Tu zwykle wygrywa rozwiązanie systemowe lub niezależna aplikacja przechwytująca dźwięk systemowy, taka jak Live Subtitles.</p>
 
             <h2 id="sec-9">FAQ</h2>
-            <p><strong>Czy transkrypcja w czasie rzeczywistym jest wystarczająco dokładna, by zrezygnować z nagrania?</strong><br>Do zrozumienia w trakcie — tak. Do dowodów lub precyzyjnego cytowania — nie. Nagranie plus późniejszy przebieg wsadowy pozostają bezpieczniejszym archiwum, bo można je poprawić i sprawdzić źródłowo.</p>
-            <p><strong>Czy potrzebuję płatnego narzędzia?</strong><br>Do użytku osobistego narzędzia systemowe w zupełności wystarczą. Płać dopiero za współdzielone procesy spotkaniowe, etykiety wielu mówców oraz integracje z platformą wideokonferencyjną.</p>
-            <p><strong>Czy narzędzie czasu rzeczywistego może też wyeksportować końcową transkrypcję?</strong><br>Niektóre tak — ale wynikiem jest zazwyczaj log napisów, a nie wypolerowany dokument. Jeśli artefakt końcowy musi wyglądać jak plik Word z akapitami i etykietami, zaplanuj osobny przebieg wsadowy.</p>
             <p><strong>Czym napisy na żywo różnią się od transkrypcji?</strong><br>Technologia bywa ta sama, ale cel inny: napisy są pomyślane do czytania w danej chwili, transkrypcja — do archiwizacji. Więcej o tym, jak powstają napisy AI, znajdziesz w artykule <a href="article-25.html">o napisach na żywo w 2026</a>.</p>
 
             <h2 id="sec-10">Źródła</h2>

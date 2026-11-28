@@ -187,7 +187,7 @@
                     <tr><td>Twitch Closed Captions nativi</td><td>Solo nel player Twitch</td><td>Integrato in Twitch, visibile agli spettatori che attivano i CC; funziona anche sul player mobile</td><td>Richiede un flusso CEA-608/708; non tutti gli encoder lo supportano; copertura linguistica limitata</td></tr>
                     <tr><td>Sottotitoli automatici di YouTube Live</td><td>Solo nel player YouTube</td><td>Gratuiti, auto-attivati in molte lingue, restano sul VOD</td><td>Ritardo di 5–15 s; possono interrompersi con parlato molto veloce</td></tr>
                     <tr><td>Overlay OBS + sorgente sottotitoli IA</td><td>Bruciati nell'output dello stream</td><td>I sottotitoli restano su qualunque piattaforma; stesso testo per ogni spettatore; controllo totale dello stile</td><td>I sottotitoli sono permanenti anche nella registrazione; gli spettatori non possono disattivarli</td></tr>
-                    <tr><td>Live Subtitles (finestra overlay desktop)</td><td>Sul tuo schermo, catturabile da OBS</td><td>Sottotitoli da audio di sistema + traduzione; cattura gioco e voce; funziona su tutte le piattaforme</td><td>Devi catturare esplicitamente la finestra in OBS per condividerla con gli spettatori</td></tr>
+                    <tr><td>Live Subtitles (finestra overlay desktop)</td><td>Sul tuo schermo, catturabile da OBS</td><td>Sottotitoli da audio di sistema + traduzione; cattura gioco e voce; funziona su tutte le piattaforme</td><td>Catturato in OBS come sorgente Cattura finestra e posizionato nella scena</td></tr>
                 </tbody>
             </table>
             <p>Nessuna opzione è "la migliore" in assoluto: i CC nativi sono comodi ma poco controllabili, mentre l'overlay OBS ti dà controllo totale a costo della reversibilità. Molti streamer professionali combinano un overlay sempre visibile con i CC nativi come ridondanza, così chi guarda da mobile o dal VOD non resta mai senza testo.</p>
@@ -196,7 +196,7 @@
             <h3>Streamer Just Chatting / IRL</h3>
             <p>Usa la sottotitolazione solo microfono con un overlay OBS. Qui ciò che fa la differenza è una latenza sotto 1,5 secondi e l'accuratezza sulla tua voce specifica: dopo alcune sessioni di riscaldamento del profilo vocale, lo strumento impara il tuo modo di parlare, gli intercalari e i nomi propri ricorrenti. Il CC nativo di Twitch resta un buon fallback, ma rinunci al controllo dello stile (font, dimensione, contrasto) che invece l'overlay ti garantisce.</p>
             <h3>Streamer di gaming "variety"</h3>
-            <p>Esegui i sottotitoli sull'audio di sistema, così anche i dialoghi del gioco vengono trascritti. Blocca il box dei sottotitoli in un angolo che non si sovrapponga al frame della webcam né alle informazioni di gioco essenziali. Testa almeno tre generi diversi prima della diretta: il mix audio varia moltissimo tra un FPS rumoroso e un'avventura narrativa, e uno strumento che funziona benissimo su un titolo può saturarsi su un altro.</p>
+            <p>Esegui i sottotitoli sull'audio di sistema, così anche i dialoghi del gioco vengono trascritti. Blocca il box dei sottotitoli in un angolo che non si sovrapponga al frame della webcam né alle informazioni di gioco essenziali. Testa almeno tre generi diversi prima della diretta.</p>
             <h3>Audience multilingue / internazionale</h3>
             <p>Usa un livello di sottotitolazione desktop che supporti la traduzione accanto alla lingua sorgente. Brucia i sottotitoli bilingue in OBS, così gli spettatori di ogni regione li vedono senza dover attivare alcun CC. Per approfondire la parte di traduzione automatica vale la pena leggere la nostra guida su <a href="article-23.html" style="color:#0b6ad1;">gli strumenti di traduzione vocale in tempo reale a confronto per caso d'uso</a>.</p>
 
@@ -228,14 +228,12 @@
             <h2 id="sec-6">Errori comuni nella sottotitolazione per streamer</h2>
             <ul>
                 <li><strong>Sovrapposizione con l'HUD:</strong> proprio nel momento clutch, i sottotitoli coprono la kill feed o la minimappa. Posiziona la fascia di testo fuori dalle zone permanenti dell'HUD di gioco.</li>
-                <li><strong>Deriva di latenza sugli stream lunghi:</strong> dopo oltre 3 ore alcuni sottotitolatori IA accumulano ritardo rispetto all'audio. Riavvia lo strumento ogni 2 ore durante le maratone per riazzerare il buffer.</li>
                 <li><strong>Setup solo microfono che cattura l'audio del gioco:</strong> succede quando l'interfaccia audio rimanda il segnale (mix-back). Verifica che la sorgente del microfono sia esclusiva nelle impostazioni audio di OBS.</li>
                 <li><strong>Contrasto insufficiente:</strong> testo chiaro su scene chiare diventa illeggibile. Aggiungi sempre un bordo o un fondo dietro le lettere.</li>
             </ul>
 
             <h2 id="sec-7">FAQ</h2>
             <p><strong>Gli spettatori Twitch vedono i sottotitoli automaticamente?</strong><br>Solo se il tuo encoder invia sottotitoli CEA-608/708 E gli spettatori attivano i CC nel player. La maggior parte degli streamer preferisce l'overlay OBS proprio perché i sottotitoli sono sempre visibili, senza azioni da parte di chi guarda.</p>
-            <p><strong>I sottotitoli danneggiano le prestazioni dello stream?</strong><br>La sottotitolazione gira su CPU o GPU. Su sistemi moderni il costo è sotto il 5% di CPU; con un budget encoder stretto, usa un modello ASR più piccolo o sposta il carico su una seconda macchina dedicata.</p>
             <p><strong>Posso sottotitolare uno stream in due lingue contemporaneamente?</strong><br>Sì, con un livello desktop che supporti lingua sorgente più lingua di destinazione. Brucia i sottotitoli bilingue in OBS per raggiungere un'audience globale in un colpo solo.</p>
             <p><strong>Conviene generare i sottotitoli anche per il VOD?</strong><br>Sì. I sottotitoli bruciati nell'overlay restano nella registrazione, ma per la ricerca e l'accessibilità conviene caricare anche una traccia CC separata sul VOD. Per capire la differenza tra trascrizione in tempo reale e in batch, vedi <a href="article-24.html" style="color:#0b6ad1;">la guida sulla trascrizione audio in testo</a>.</p>
 

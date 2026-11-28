@@ -31,6 +31,11 @@
     <link rel="alternate" hreflang="pt" href="https://live-subtitles.com/pt/android-live-captions.html" />
     <link rel="alternate" hreflang="pl" href="https://live-subtitles.com/pl/android-live-captions.html" />
     <link rel="alternate" hreflang="nl" href="https://live-subtitles.com/nl/android-live-captions.html" />
+    <link rel="alternate" hreflang="ar" href="https://live-subtitles.com/ar/android-live-captions.html" />
+    <link rel="alternate" hreflang="hi" href="https://live-subtitles.com/hi/android-live-captions.html" />
+    <link rel="alternate" hreflang="tr" href="https://live-subtitles.com/tr/android-live-captions.html" />
+    <link rel="alternate" hreflang="uk" href="https://live-subtitles.com/uk/android-live-captions.html" />
+    <link rel="alternate" hreflang="zh" href="https://live-subtitles.com/zh/android-live-captions.html" />
     <meta property="og:type" content="website">
     <meta property="og:title" content="Legendas ao vivo e tradução dupla no Android — app com IA | Live Subtitles">
     <meta property="og:description" content="Sobreposição flutuante com legendas ao vivo e tradução dupla sobre qualquer app no Android. Mais de 50 idiomas, áudio do sistema ou microfone, experimente grátis.">
@@ -46,7 +51,8 @@
     {
       "@context": "https://schema.org",
       "@type": "MobileApplication",
-      "name": "Live Subtitles: AI Translator",
+      "name": "Live Subtitles: Tradutor IA",
+      "alternateName": ["Live Subtitles", "Live Subtitles: Live Translate"],
       "operatingSystem": "Android 10 ou superior",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Legendas ao vivo e tradução",
@@ -82,7 +88,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Instale o Live Subtitles",
-          "text": "Baixe o Live Subtitles: AI Translator na Google Play e abra o app. Não é preciso criar conta para experimentar grátis."
+          "text": "Baixe o Live Subtitles: Tradutor IA na Google Play e abra o app. Não é preciso criar conta para experimentar grátis."
         },
         {
           "@type": "HowToStep",
@@ -94,7 +100,7 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Escolha uma fonte de áudio",
-          "text": "Áudio do sistema para legendar o que o telefone está reproduzindo (vídeo, transmissão, podcast, jogo), ou Microfone para transcrever e traduzir a fala no ambiente — incluindo chamadas e chats de voz, já que o Android não permite que o Áudio do sistema leia o áudio de chamadas. O Áudio do sistema pede uma confirmação única de captura de tela/áudio a cada sessão — esse aviso vem do Android, não do Live Subtitles."
+          "text": "Áudio do sistema para legendar o que o telefone está reproduzindo (vídeo, transmissão, podcast, jogo), ou Microfone para transcrever e traduzir a fala no ambiente. Para chamadas, coloque a chamada no viva-voz e use o Microfone. O Áudio do sistema pede uma confirmação única de captura de tela/áudio a cada sessão — esse aviso vem do Android, não do Live Subtitles."
         },
         {
           "@type": "HowToStep",
@@ -134,21 +140,6 @@
         },
         {
           "@type": "Question",
-          "name": "Preciso de conexão com a internet?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Sim. O reconhecimento de fala e a tradução rodam na nuvem, então é necessária uma conexão estável de dados móveis ou Wi-Fi. Não há modo offline." }
-        },
-        {
-          "@type": "Question",
-          "name": "Funciona com Netflix, Prime Video ou outros apps de streaming?",
-          "acceptedAnswer": { "@type": "Answer", "text": "O modo Áudio do sistema captura o áudio da maioria dos apps — YouTube, navegadores, jogos, podcasts, transmissões ao vivo. O áudio protegido por DRM de serviços como Netflix, Prime Video ou Disney+ é silenciado pelo Android para qualquer tipo de captura, por design, então o modo Áudio do sistema não consegue lê-lo. Para esses apps, use o modo Microfone: o microfone do telefone capta o som vindo do alto-falante, e o Live Subtitles gera a legenda e a tradução a partir dele." }
-        },
-        {
-          "@type": "Question",
-          "name": "Ele traduz chamadas do WhatsApp, Zoom, Teams ou chamadas telefônicas comuns?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Não pelo Áudio do sistema. O Android mantém o áudio de chamadas e chats de voz separado da reprodução de mídia, então o modo Áudio do sistema não consegue lê-lo — seja uma chamada telefônica comum ou uma chamada feita por um app como WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams ou Discord. Para uma chamada, mude para o modo Microfone e deixe o app escutar pelo microfone do telefone." }
-        },
-        {
-          "@type": "Question",
           "name": "É possível legendar uma conversa presencial ao vivo?",
           "acceptedAnswer": { "@type": "Answer", "text": "Sim — esse é o modo Microfone. Aponte o telefone para a pessoa falando e o Live Subtitles transcreve e traduz o que ouve, útil em viagens, em uma aula rápida ou ao conversar com alguém que não fala seu idioma." }
         },
@@ -166,11 +157,6 @@
           "@type": "Question",
           "name": "Por que o Android mostra uma notificação enquanto uso o app?",
           "acceptedAnswer": { "@type": "Answer", "text": "Capturar áudio em segundo plano só é permitido por meio de um serviço em primeiro plano, e o Android exige uma notificação persistente sempre que um desses serviços está rodando. É um aviso padrão do Android, não um sinal de que algo extra está sendo gravado ou enviado." }
-        },
-        {
-          "@type": "Question",
-          "name": "O app diferencia quem está falando?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Não. O Live Subtitles mostra a fala original e sua tradução, mas não identifica nem diferencia quem está falando." }
         }
       ]
     }
@@ -241,7 +227,7 @@
             <p>Depois de conceder a permissão de sobreposição, as legendas ficam por cima de qualquer coisa que você estiver fazendo — alterne entre YouTube, uma transmissão ou um jogo, e as legendas continuam visíveis, podendo ser arrastadas e redimensionadas.</p>
 
             <h3>Duas formas de capturar áudio</h3>
-            <p><strong>Áudio do sistema</strong> lê o que o telefone está reproduzindo — vídeos, jogos, podcasts, transmissões ao vivo — por meio da API de captura de tela/áudio do Android. Ele não consegue ler chamadas nem chats de voz: o Android mantém esse áudio separado da reprodução de mídia, de propósito, seja uma chamada telefônica comum ou uma chamada feita por um app como WhatsApp, Zoom, Google Meet, Microsoft Teams ou Discord. O modo <strong>Microfone</strong> cobre esse caso — ele escuta pelo microfone do telefone, para uma chamada no viva-voz, uma conversa presencial, uma aula ou um guia falando um idioma que você não domina.</p>
+            <p><strong>Áudio do sistema</strong> lê o que o telefone está reproduzindo — vídeos, jogos, podcasts, transmissões ao vivo — por meio da API de captura de tela/áudio do Android. O modo <strong>Microfone</strong> escuta pelo microfone do telefone, para uma chamada no viva-voz, uma conversa presencial, uma aula ou um guia falando um idioma que você não domina.</p>
 
             <h3>Legendas duplas, mais de 50 idiomas</h3>
             <p>Veja a fala original e a tradução escolhida juntas na tela, em vez de perder o texto de origem no momento em que ele é traduzido. Útil tanto para acompanhar o significado quanto para ir aprendendo o idioma.</p>
@@ -253,13 +239,9 @@
             <ol class="steps">
                 <li><strong>Instale o Live Subtitles</strong> na Google Play. Abra o app e experimente grátis — sem precisar de conta.</li>
                 <li><strong>Conceda "Exibir sobre outros apps".</strong> O app abre essa tela de configurações do Android para você na primeira vez; ative a opção e volte.</li>
-                <li><strong>Escolha uma fonte.</strong> Áudio do sistema para qualquer coisa que o telefone reproduzir, ou Microfone para uma conversa ao vivo. O Áudio do sistema pede a cada sessão a própria confirmação única de captura do Android — é uma exigência do Android para qualquer app que leia a saída de tela/áudio, não algo que o Live Subtitles adiciona.</li>
+                <li><strong>Escolha uma fonte.</strong> Áudio do sistema para qualquer coisa que o telefone reproduzir, ou Microfone para uma conversa ao vivo ou uma chamada no viva-voz. O Áudio do sistema pede a cada sessão a própria confirmação única de captura do Android — é uma exigência do Android para qualquer app que leia a saída de tela/áudio, não algo que o Live Subtitles adiciona.</li>
                 <li><strong>Escolha os idiomas e comece.</strong> Selecione o idioma falado (ou detecção automática) e o idioma de tradução, ative as legendas duplas, e a sobreposição aparece.</li>
             </ol>
-
-            <div class="callout">
-                <strong>O que o Áudio do sistema não consegue capturar:</strong> chamadas e chats de voz em apps como WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams, Discord, ou o discador do próprio telefone — o Android roteia o áudio de chamadas separadamente da reprodução de mídia, então o modo Áudio do sistema não consegue lê-lo. O mesmo vale para o áudio protegido por DRM de streamings como Netflix, Prime Video, Disney+ e similares. Em ambos os casos, mude para o modo Microfone: aponte o telefone para o alto-falante (ou para quem está falando) e o Live Subtitles vai legendar e traduzir o que ouvir.
-            </div>
 
             <h2>Legendas nativas do Android vs Live Subtitles</h2>
             <table class="cmp">
@@ -272,7 +254,6 @@
                     <tr><td>Legenda de conversa presencial ao vivo</td><td class="no">Não disponível</td><td class="yes">Modo Microfone</td></tr>
                     <tr><td>Sobreposição funciona sobre qualquer app</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
                     <tr><td>Personalizar fonte, cor, opacidade, posição</td><td class="no">Limitado</td><td class="yes">Controle total</td></tr>
-                    <tr><td>Exige internet</td><td class="yes">Não — no próprio aparelho</td><td class="no">Sim — reconhecimento e tradução na nuvem</td></tr>
                 </tbody>
             </table>
 
@@ -292,13 +273,12 @@
             <h2>Dicas para melhores resultados</h2>
             <ul>
                 <li><strong>Conceda a permissão de sobreposição logo de início</strong> — o app vai pedir isso automaticamente, mas conceder antes, manualmente, nas configurações, evita um passo extra no meio de uma sessão.</li>
-                <li><strong>Defina o idioma de origem explicitamente</strong> quando souber qual é; a detecção automática demora um pouco mais e pode confundir idiomas muito parecidos.</li>
+                <li><strong>Defina o idioma de origem explicitamente</strong> quando souber qual é, para as legendas começarem mais rápido.</li>
                 <li><strong>Mantenha o app fora de listas agressivas de otimização de bateria</strong> em telefones que encerram serviços em primeiro plano com mais força (comum em algumas interfaces de fabricantes), para que a sessão não seja interrompida.</li>
-                <li><strong>Use o modo Microfone para apps de streaming com DRM</strong> em vez do Áudio do sistema, já que o áudio deles não pode ser capturado diretamente.</li>
             </ul>
 
             <h2>Preço e minutos grátis</h2>
-            <p>O Live Subtitles é gratuito para instalar, e toda instalação nova já começa com minutos grátis prontos para usar — sem precisar de cartão de crédito. Depois, você pode assinar ou comprar pacotes de minutos avulsos direto no app; os preços e planos atuais aparecem lá e também na página da Google Play. A mesma conta também cobre as versões para Windows, macOS e iOS.</p>
+            <p>O Live Subtitles é gratuito para instalar, e toda instalação nova já começa com minutos grátis prontos para usar — sem precisar de cartão de crédito. Depois, você pode assinar ou comprar pacotes de minutos avulsos direto no app; os preços e planos atuais aparecem lá e também na página da Google Play.</p>
 
             <a class="cta" href="https://play.google.com/store/apps/details?id=com.livesubtitles.android" target="_blank" rel="noopener">Baixar na Google Play</a>
 
@@ -307,20 +287,16 @@
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Baixar Live Subtitles na Google Play" width="646" height="250" style="height: 48px; width: auto;">
                 </a>
             </div>
-            <p class="muted" style="margin-top:10px;">Também disponível para <a href="https://apps.microsoft.com/detail/9ph1r9djg47s" style="color:#0b6ad1;">Windows</a> e <a href="https://apps.apple.com/app/live-captions-translator/id6760197210" style="color:#0b6ad1;">iOS / macOS</a>.</p>
+            <p class="muted" style="margin-top:10px;">Também disponível para <a href="/translate-any-audio-in-real-time-pc.html" style="color:#0b6ad1;">Windows</a> (Microsoft Store: Live Subtitles), <a href="/pt/iphone-live-captions.html" style="color:#0b6ad1;">iPhone e iPad</a> e <a href="/mac-live-captions.html" style="color:#0b6ad1;">Mac</a> (App Store: Live Translator: AI Subtitles). Todas as versões: <a href="/pt/download.html" style="color:#0b6ad1;">página de download</a>.</p>
 
             <div class="faq">
                 <h2 style="margin-top:0;">Perguntas frequentes</h2>
                 <p><strong>Como permito que o app mostre legendas sobre outros apps?</strong><br>O Live Subtitles abre a tela de permissão "Exibir sobre outros apps" na primeira vez que você inicia uma sessão — basta ativar a opção. Também dá para ativar manualmente em Configurações do Android &gt; Apps &gt; Live Subtitles &gt; Exibir sobre outros apps (o nome varia um pouco conforme o fabricante).</p>
                 <p><strong>Quais versões do Android e quais telefones são compatíveis?</strong><br>Android 10 (API nível 29) ou superior, em telefones de qualquer fabricante — a captura de áudio e a permissão de sobreposição são APIs padrão do Android, não recursos de uma marca específica.</p>
-                <p><strong>Preciso de conexão com a internet?</strong><br>Sim. O reconhecimento de fala e a tradução rodam na nuvem, então é necessária uma conexão estável. Não há modo offline.</p>
-                <p><strong>Funciona com Netflix, Prime Video ou outros apps de streaming?</strong><br>O modo Áudio do sistema captura o áudio da maioria dos apps — YouTube, navegadores, jogos, podcasts, transmissões ao vivo. O áudio protegido por DRM de serviços como Netflix, Prime Video ou Disney+ é silenciado pelo Android para qualquer captura, por design. Mude para o modo Microfone e aponte o telefone para o alto-falante para ter legendas também nesses casos.</p>
-                <p><strong>Ele traduz chamadas do WhatsApp, Zoom, Teams ou chamadas telefônicas comuns?</strong><br>Não pelo Áudio do sistema. O Android mantém o áudio de chamadas e chats de voz separado da reprodução de mídia, então o modo Áudio do sistema não consegue lê-lo — seja uma chamada telefônica comum ou uma chamada por WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams ou Discord. Mude para o modo Microfone para o app escutar pelo microfone do telefone.</p>
                 <p><strong>É possível legendar uma conversa presencial ao vivo?</strong><br>Sim — o modo Microfone transcreve e traduz a fala no ambiente, útil em viagens, em chamadas no viva-voz, ou ao conversar com alguém que não fala seu idioma.</p>
                 <p><strong>Quantos idiomas são suportados?</strong><br>Mais de 50 idiomas de tradução, com legendas duplas mostrando o original e a tradução juntos.</p>
                 <p><strong>Posso experimentar grátis?</strong><br>Sim. Toda instalação nova começa com minutos grátis, sem cartão de crédito. Assinaturas e pacotes de minutos avulsos ficam disponíveis depois, no app e na página da Google Play.</p>
                 <p><strong>Por que o Android mostra uma notificação enquanto uso o app?</strong><br>Capturar áudio em segundo plano exige um serviço em primeiro plano, e o Android sempre mostra uma notificação persistente enquanto ele roda. É um aviso padrão, não um sinal de gravação extra.</p>
-                <p><strong>O app diferencia quem está falando?</strong><br>Não. Ele mostra a fala original e a tradução, mas não identifica nem diferencia quem está falando.</p>
             </div>
 
             <h2>Recursos relacionados</h2>

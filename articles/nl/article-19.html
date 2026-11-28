@@ -141,7 +141,6 @@
             <a href="#sec-2">Aanbevolen basisopzet</a>
             <a href="#sec-3">Teamworkflow die de callout-kwalit…</a>
             <a href="#sec-4">Het 3-lagenmodel: render, interact…</a>
-            <a href="#sec-5">Zichtbaarheidsgrenzen die je voora…</a>
             <a href="#sec-6">Basisinstellingen per genre die di…</a>
             <a href="#sec-7">Checklist vlak voor de wachtrij (9…</a>
             <a href="#sec-8">Veelvoorkomende configuratiedrift …</a>
@@ -164,7 +163,7 @@
         <div itemprop="articleBody">
             <p>In ranked-matches verlies je een ronde zelden omdat de ondertitels "slecht" zijn. Je verliest omdat de communicatie onstabiel is: een overlay die per ongeluk de focus pakt, snelle callouts die niemand goed leest en context die verloren gaat in meertalige voicechat. Deze gids draait niet om mooiere lettertypes, maar om een betrouwbare opzet van <strong>Game Mode-ondertitels</strong> die in een clutch-moment gewoon blijft doen wat je verwacht.</p>
 
-            <details class="toc-mobile"><summary>Inhoud</summary><ol><li><a href="#sec-1">Kernprincipe: stabiliteit boven cosmetiek</a></li><li><a href="#sec-2">Aanbevolen basisopzet</a></li><li><a href="#sec-3">Teamworkflow die de callout-kwaliteit verhoogt</a></li><li><a href="#sec-4">Het 3-lagenmodel: render, interactie, communicatie</a></li><li><a href="#sec-5">Zichtbaarheidsgrenzen die je vooraf moet uitleggen</a></li><li><a href="#sec-6">Basisinstellingen per genre die direct werken</a></li><li><a href="#sec-7">Checklist vlak voor de wachtrij (90 seconden voor je op Play klikt)</a></li><li><a href="#sec-8">Veelvoorkomende configuratiedrift en hoe je die voorkomt</a></li><li><a href="#sec-9">KPI's die het bijhouden waard zijn</a></li><li><a href="#sec-10">Wat ranked-spelers zeggen na overstap op een bevroren setup</a></li><li><a href="#sec-11">Randgeval: tegelijk streamen en ranked spelen</a></li><li><a href="#sec-12">Voelt de match nog chaotisch terwijl de ondertitels perfect werken?</a></li><li><a href="#sec-13">Verwante bronnen</a></li></ol></details>
+            <details class="toc-mobile"><summary>Inhoud</summary><ol><li><a href="#sec-1">Kernprincipe: stabiliteit boven cosmetiek</a></li><li><a href="#sec-2">Aanbevolen basisopzet</a></li><li><a href="#sec-3">Teamworkflow die de callout-kwaliteit verhoogt</a></li><li><a href="#sec-4">Het 3-lagenmodel: render, interactie, communicatie</a></li><li><a href="#sec-6">Basisinstellingen per genre die direct werken</a></li><li><a href="#sec-7">Checklist vlak voor de wachtrij (90 seconden voor je op Play klikt)</a></li><li><a href="#sec-8">Veelvoorkomende configuratiedrift en hoe je die voorkomt</a></li><li><a href="#sec-9">KPI's die het bijhouden waard zijn</a></li><li><a href="#sec-10">Wat ranked-spelers zeggen na overstap op een bevroren setup</a></li><li><a href="#sec-11">Randgeval: tegelijk streamen en ranked spelen</a></li><li><a href="#sec-12">Voelt de match nog chaotisch terwijl de ondertitels perfect werken?</a></li><li><a href="#sec-13">Verwante bronnen</a></li></ol></details>
             <h2 id="sec-1">Kernprincipe: stabiliteit boven cosmetiek</h2>
             <p>De stijl van het lettertype telt veel minder dan het gedrag bij interactie. Zodra de overlay op een beslissend moment aandacht of muisklikken kan opslokken, faalt het hele systeem, hoe scherp de tekst er ook uitziet. Geef daarom voorrang aan lock-gedrag, een eenduidige sneltoets en voorspelbare rendering in fullscreen. Een setup die saai en altijd hetzelfde is, wint het van een setup die er fraai uitziet maar af en toe verrast.</p>
 
@@ -204,17 +203,12 @@
             <h2 id="sec-4">Het 3-lagenmodel: render, interactie, communicatie</h2>
             <p>Om Game Mode-problemen snel te diagnosticeren, splits je de overlay-stack in drie onafhankelijke lagen. Elke laag faalt om een andere reden en wordt op een andere plek opgelost.</p>
             <h3>Laag 1: Render-pad</h3>
-            <p>Of je ondertitelvenster überhaupt zichtbaar is, hangt af van de weergavemodus van de game. <strong>Exclusive fullscreen</strong> gebruikt een eigen swap chain die de oppervlakken van de desktop-compositor verbergt; daarom "verdwijnt" de overlay in sommige titels juist tijdens een clutch. Schakel over naar <strong>Borderless Fullscreen</strong> zodat de compositor de regie houdt. Op Windows 11 ontgrendelt dit bovendien Auto HDR zonder dat je de overlay opoffert.</p>
+            <p>Draai de game in <strong>Borderless Fullscreen</strong> (soms "Fullscreen Windowed" genoemd), zodat de compositor de regie houdt en het ondertitelvenster zichtbaar blijft, ook tijdens een clutch. Op Windows 11 ontgrendelt dit bovendien Auto HDR zonder dat je de overlay opoffert.</p>
             <h3>Laag 2: Interactie-pad</h3>
             <p>Is de overlay wel zichtbaar maar pakt hij per ongeluk de focus, dan landen je muisklikken op het ondertitelvenster in plaats van op de game. Lock/Game Mode via <strong>Ctrl+Shift+L</strong> maakt de overlay pass-through: invoer gaat door naar de game, de tekst blijft renderen en je verliest nooit je tab tijdens een peek.</p>
             <h3>Laag 3: Communicatie-pad</h3>
             <p>Zelfs met perfecte rendering en een vergrendelde overlay falen ondertitels als de callouts ongestructureerd zijn. Een ondertitellaag kan rommelige communicatie niet redden; hij kan gestructureerde communicatie alleen sneller leesbaar maken. Wie een probleem in de verkeerde laag zoekt, verliest tijd: een crosshair die blijft hangen is een interactiekwestie (laag 2), een verdwenen overlay is bijna altijd het renderpad (laag 1), en herhaalde "wat zei je?"-momenten wijzen op laag 3. Benoem de laag eerst, sleutel daarna.</p>
             <p>In de praktijk werkt het goed om elke klacht binnen het team meteen aan een laag te koppelen voordat iemand een instelling aanraakt. Zo voorkom je dat een communicatieprobleem wordt "opgelost" met een grotere dekking, waardoor je een week later twee problemen hebt in plaats van één. De drie lagen zijn bewust onafhankelijk: een fix in de ene laag mag de andere niet beïnvloeden.</p>
-
-            <h2 id="sec-5">Zichtbaarheidsgrenzen die je vooraf moet uitleggen</h2>
-            <div class="highlight" style="background: rgba(0,184,255,0.08); border-left: 3px solid #0b6ad1; border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0;">
-                <p style="margin:0;">Sommige exclusieve fullscreen-renderpaden kunnen desktop-overlays verbergen. Dit is een beperking van het renderpad, niet altijd een fout in de ondertitelmotor. Gebruik voor operationele betrouwbaarheid waar mogelijk borderless fullscreen, en leg dit verschil één keer uit aan je squad zodat niemand het op de tool afschuift.</p>
-            </div>
 
             <h2 id="sec-6">Basisinstellingen per genre die direct werken</h2>
             <p>Niet elke game vraagt om dezelfde plaatsing of timeout. Onderstaande tabel geeft een veilig vertrekpunt waarmee je op dag één kunt spelen, om daarna pas fijn af te stellen.</p>

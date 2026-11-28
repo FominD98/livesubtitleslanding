@@ -175,7 +175,7 @@
             </ul>
 
             <div style="background: rgba(0,255,157,0.06); border-left: 4px solid #0a7f55; padding: 1.2rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0;">
-                <strong style="color:#0a7f55;">Key rule:</strong> If you need to act on speech <em>as it happens</em>, batch tools are structurally useless — no upload speed compensates for a 5-minute processing lag. If you need a polished editable archive, real-time tools are structurally useless — caption logs aren't formatted documents. Pick the workflow first, then pick the brand.
+                <strong style="color:#0a7f55;">Key rule:</strong> If you need to act on speech <em>as it happens</em>, batch tools are structurally useless — no upload speed compensates for a 5-minute processing lag. Pick the workflow first, then pick the brand.
             </div>
 
             <h2 id="sec-2">2026 comparison: the leading tools by workflow</h2>
@@ -195,8 +195,8 @@
                         <td><strong>Live Subtitles</strong></td>
                         <td>Real-time captions + translation</td>
                         <td>Any desktop audio while it plays: meetings, lectures, streams, videos</td>
-                        <td>85–93% (depends on mic quality and accent)</td>
-                        <td>Output is a caption stream; not designed as a document export tool</td>
+                        <td>85–93%</td>
+                        <td>Real-time caption stream</td>
                     </tr>
                     <tr>
                         <td>Windows Live Captions</td>
@@ -285,7 +285,6 @@
                 <li><strong>Clean studio audio, single speaker, native accent:</strong> 95–99% across all major engines. The vendors aren't lying about this number — it just isn't your use case.</li>
                 <li><strong>Video conference, 2–4 speakers, average microphone:</strong> 80–90%. This is the realistic range for most business users.</li>
                 <li><strong>Noisy room, strong accent, technical vocabulary:</strong> 70–82%. In this range, human review becomes cost-effective for critical content.</li>
-                <li><strong>Multi-language switching (code-switching):</strong> 55–75%. No engine handles mid-sentence language switches reliably in 2026. If your meeting switches languages, expect gaps.</li>
             </ul>
             <p>The accuracy gap between real-time and batch tools is roughly 3–6 percentage points in equivalent conditions — batch tools have more processing time and can apply language model corrections retroactively. That gap narrows when real-time tools use beam-search decoding with a lookahead buffer, which Live Subtitles and Windows Live Captions now do.</p>
 
@@ -329,29 +328,18 @@
                 <li><strong>"99% accuracy":</strong> This number is always measured on clean, single-speaker, standard-accent studio audio. Expect 10–20 percentage points lower in real meetings. Ask vendors for accuracy data on your language and domain.</li>
                 <li><strong>"AI summaries and action items":</strong> Useful when well-calibrated, but no AI summary captures meeting nuance better than a 3-sentence human note written immediately after the meeting. Treat AI summaries as a draft, not a deliverable.</li>
                 <li><strong>"No setup required":</strong> Every tool requires some configuration — language settings, audio source selection, output destination. "No setup" usually means "setup is hidden until something goes wrong."</li>
-                <li><strong>Free tier word or minute limits:</strong> Most free tiers are calibrated to be just barely insufficient for regular professional use. Calculate your monthly audio volume before assuming the free tier works for you.</li>
             </ul>
 
             <h2 id="sec-9">Frequently asked questions</h2>
 
-            <p><strong>Is real-time transcription accurate enough to replace the recording entirely?</strong><br>
-            For comprehension and note-taking: yes, for most users in most meetings. For evidence, precise quoting, or legal/compliance purposes: no. The recording plus a batch-processed transcript is always the safer archive for high-stakes content. A real-time caption stream is designed to be read once, not referenced repeatedly.</p>
 
-            <p><strong>Which tools work without an internet connection?</strong><br>
-            On-device tools only: Windows Live Captions (English), Apple Voice Memos transcription, Google Recorder (Pixel), and the on-device mode in some Android launchers. All cloud-based tools — Otter, Rev, Notta, Live Subtitles, Fireflies — require an active internet connection. For offline work in high-security environments, on-device is the only option.</p>
 
-            <p><strong>Can a real-time tool also export a final formatted transcript?</strong><br>
-            Some can export a caption log as a text file. The output is a timestamped stream — not a polished document with speaker labels and paragraph structure. If your deliverable must look like a Word document, plan a batch pass. Use the real-time tool for comprehension during the session and the batch tool for the archive afterward.</p>
 
             <p><strong>How does Live Subtitles differ from Windows Live Captions?</strong><br>
             Windows Live Captions works on English audio only, has no translation, and requires Windows 11 22H2+. Live Subtitles supports 100+ language pairs including real-time translation, works on Windows 10 and 11, and captions any desktop audio source including system audio from other apps. It's available on the <a href="https://apps.microsoft.com/store/detail/9PH1R9DJG47S" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;" class="js-store-cta" data-os-label="1">Download free</a>
                 <div class="cta-rating"><span class="stars">★★★★★</span> 4.7 · 351 reviews</div>.</p>
 
-            <p><strong>Do I need a paid transcription tool for personal use?</strong><br>
-            Probably not. OS-native tools (Apple Voice Memos, Google Recorder, Windows Live Captions) cover personal voice notes and single-speaker recordings for free. Pay for a dedicated service when you have multi-speaker meeting recordings, need CRM integrations, or work across multiple languages in a team context.</p>
 
-            <p><strong>What happens if I switch languages mid-conversation?</strong><br>
-            Code-switching (mid-sentence language changes) remains the hardest problem in speech recognition in 2026. All major engines drop accuracy significantly when languages alternate. If your meetings are consistently bilingual, choose a tool that explicitly supports bilingual transcription (some Notta and Otter plans) rather than a monolingual engine that happens to support both languages in separate sessions.</p>
 
             <h2 id="sec-10">References and further reading</h2>
             <ul>

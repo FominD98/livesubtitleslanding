@@ -190,7 +190,7 @@
                     <tr><td>Twitch Closed Captions natifs</td><td>Player Twitch uniquement</td><td>Intégré à Twitch, visible par les spectateurs qui activent CC ; fonctionne sur le player mobile ; n'alourdit pas votre rendu</td><td>Nécessite un flux CEA-608/708 que tous les encodeurs ne génèrent pas ; couverture linguistique limitée ; aucun contrôle du style</td></tr>
                     <tr><td>Sous-titres automatiques YouTube Live</td><td>Player YouTube uniquement</td><td>Gratuit, auto-activé dans de nombreuses langues, persiste automatiquement sur le VOD</td><td>Latence de 5 à 15 s ; décroche en cas de parole rapide ou de jargon ; aucune traduction en direct</td></tr>
                     <tr><td>Overlay OBS + source de sous-titres IA</td><td>Gravés dans la sortie du stream</td><td>Visibles quelle que soit la plateforme ; identiques pour chaque spectateur ; contrôle total de la police, de la position et de la couleur</td><td>Permanents dans l'enregistrement ; le spectateur ne peut pas les désactiver ; consomment des ressources locales</td></tr>
-                    <tr><td>Live Subtitles (fenêtre overlay bureau)</td><td>Sur votre écran, capturable par OBS</td><td>Sous-titrage de l'audio système + traduction temps réel ; capte le jeu et la voix ; fonctionne sur toutes les plateformes</td><td>Vous devez capturer explicitement la fenêtre dans OBS pour la partager avec l'audience</td></tr>
+                    <tr><td>Live Subtitles (fenêtre overlay bureau)</td><td>Sur votre écran, capturable par OBS</td><td>Sous-titrage de l'audio système + traduction temps réel ; capte le jeu et la voix ; fonctionne sur toutes les plateformes</td><td>Capturée dans OBS comme source Capture de fenêtre et placée dans votre scène</td></tr>
                 </tbody>
             </table>
             <p>En pratique, les sous-titres natifs servent de filet de sécurité pour les spectateurs équipés, tandis que l'overlay gravé garantit que <em>tout le monde</em> voit le texte, y compris sur les clips repartagés. Pour creuser le fonctionnement réel des moteurs IA derrière ces overlays, consultez notre dossier <a href="article-25.html">sur les sous-titres générés par IA en 2026</a>.</p>
@@ -223,7 +223,6 @@
             <p>La plupart des problèmes ne viennent pas de l'outil mais de sa configuration. Voici les trois erreurs qui reviennent le plus souvent — et comment les neutraliser.</p>
             <ul>
                 <li><strong>Chevauchement avec le HUD :</strong> à la seconde d'un moment décisif, les sous-titres viennent masquer le kill feed ou la mini-carte. Placez la boîte de texte hors des zones permanentes du HUD, en bas de l'écran ou sous la webcam.</li>
-                <li><strong>Dérive de latence sur les longs streams :</strong> au-delà de trois heures, certains sous-titreurs IA accumulent du retard sur l'audio. Sur un marathon, redémarrez l'outil toutes les deux heures, idéalement pendant une pause publicité ou un écran d'attente.</li>
                 <li><strong>Configuration micro seul qui capte quand même le jeu :</strong> cela se produit lorsque votre interface audio renvoie le son du jeu dans le canal micro (mix-back). Vérifiez que la source micro est strictement exclusive dans les paramètres audio d'OBS.</li>
                 <li><strong>Texte illisible sur fond clair :</strong> un sous-titre blanc sans contour disparaît sur un menu lumineux. Ajoutez toujours un contour noir ou un fond semi-opaque derrière le texte.</li>
             </ul>
@@ -247,8 +246,6 @@
             <h2 id="sec-7">FAQ</h2>
             <h3>Les spectateurs Twitch voient-ils les sous-titres automatiquement ?</h3>
             <p>Uniquement si votre encodeur envoie un flux de sous-titres CEA-608/708 <strong>et</strong> que les spectateurs activent le bouton CC dans le player. Comme cette double condition est rarement remplie, la majorité des streamers préfèrent l'overlay gravé dans OBS : ainsi le texte reste toujours visible, sur tous les players et tous les clips.</p>
-            <h3>Les sous-titres nuisent-ils aux performances du stream ?</h3>
-            <p>Le sous-titrage s'exécute sur le CPU ou le GPU. Sur une machine moderne, le coût reste sous les 5 % de CPU. Si votre budget d'encodage est déjà tendu, choisissez un modèle ASR plus léger ou déchargez le sous-titrage sur une seconde machine reliée par capture réseau.</p>
             <h3>Puis-je sous-titrer un stream en deux langues à la fois ?</h3>
             <p>Oui. Une couche de sous-titrage de bureau gérant simultanément langue source et langue cible affiche les deux lignes, que vous gravez ensuite dans OBS. C'est la solution la plus directe pour servir une audience mondiale sans dépendre du bouton CC de chaque plateforme.</p>
             <h3>Et pour le VOD après le live ?</h3>

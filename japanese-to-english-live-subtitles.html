@@ -72,7 +72,7 @@
         { "@type": "Question", "name": "Can it caption anime in Japanese with English translation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Live Subtitles works on Crunchyroll, Funimation, Netflix anime, HiDive, and any other anime streaming service. The original Japanese (with kanji and kana) and English translation appear on the overlay simultaneously, even for episodes that don't have official subtitles yet." } },
         { "@type": "Question", "name": "Does it handle keigo and casual speech?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The AI recognizes both formal Japanese (keigo) used in business meetings and casual speech (tameguchi) used in daily life and most anime dialogue. Translation adapts to formal/informal register so the English line reflects the social context of the original Japanese." } },
         { "@type": "Question", "name": "Will it transcribe with kanji or only kana?", "acceptedAnswer": { "@type": "Answer", "text": "The Japanese line is rendered with proper kanji, hiragana, and katakana exactly as standard Japanese text — the same way Japanese subtitles appear on Japanese television. This is essential for kanji-learning JLPT students." } },
-        { "@type": "Question", "name": "Does it cover Tokyo, Kansai, and Tohoku dialects?", "acceptedAnswer": { "@type": "Answer", "text": "The default Japanese model handles standard Tokyo Japanese (hyojungo) accurately. Kansai dialect (Osaka, Kyoto), Hakata, and Tohoku regional speech are recognized but with slightly lower accuracy than Tokyo standard. Most anime and J-drama dialogue is in standard Japanese." } },
+        { "@type": "Question", "name": "Does it cover Tokyo, Kansai, and Tohoku dialects?", "acceptedAnswer": { "@type": "Answer", "text": "The default Japanese model handles standard Tokyo Japanese (hyojungo) accurately. Kansai dialect (Osaka, Kyoto), Hakata, and Tohoku regional speech are recognized. Most anime and J-drama dialogue is in standard Japanese." } },
         { "@type": "Question", "name": "Is this useful for JLPT listening practice?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. JLPT N3-N1 students often plateau on listening because reading practice doesn't transfer to speed comprehension. Watching real Japanese content with dual Japanese-English subtitles bridges that gap — you train kanji recognition, listening, and translation simultaneously, in context." } },
         { "@type": "Question", "name": "How does this compare to Migaku or Yomichan?", "acceptedAnswer": { "@type": "Answer", "text": "Migaku and Yomichan are browser extensions that depend on existing subtitle files for the content. Live Subtitles works on any audio source (anime streams without subtitles, YouTube vlogs, podcasts, business Zoom calls) and generates captions from speech directly. They're complementary tools — Migaku for parsing existing subtitles, Live Subtitles for generating new ones." } },
         { "@type": "Question", "name": "Can I export Japanese transcripts for Anki flashcards?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Transcript export gives you the Japanese line with timestamps; you can paste sentences directly into Anki cards or further process them with kanji-parsing tools. This is the fastest workflow for building a personal vocabulary deck from content you actually want to watch." } }
@@ -163,12 +163,12 @@
             <p>Audio-only content (J-Wave radio, Japanese podcasts on Spotify, Voicy) is the hardest material for second-language listeners — no visuals to anchor meaning. Live Subtitles works on any audio app, generating both Japanese transcript and English translation as the show plays.</p>
 
             <h2>Regional Japanese supported</h2>
-            <p>Most anime, J-drama, and Tokyo-based media use standard Japanese (<em>hyojungo</em>), which Live Subtitles handles fluently. Regional dialects are partially supported:</p>
+            <p>Most anime, J-drama, and Tokyo-based media use standard Japanese (<em>hyojungo</em>), which Live Subtitles handles fluently. Regional dialects are also recognized:</p>
             <ul>
                 <li><strong>Tokyo standard (hyojungo)</strong> — the canonical Japanese taught in textbooks and used in NHK news, anime, and most J-drama. Highest accuracy.</li>
-                <li><strong>Kansai (Osaka, Kyoto)</strong> — distinctive intonation, vocabulary (<em>akan</em>, <em>honma</em>, <em>ookini</em>), and verb endings. Recognized but with slightly lower accuracy.</li>
+                <li><strong>Kansai (Osaka, Kyoto)</strong> — distinctive intonation, vocabulary (<em>akan</em>, <em>honma</em>, <em>ookini</em>), and verb endings. Recognized.</li>
                 <li><strong>Hakata (Fukuoka)</strong> — recognized for common phrases.</li>
-                <li><strong>Tohoku and Hokkaido</strong> — partial coverage; heavy regional speech may produce occasional errors.</li>
+                <li><strong>Tohoku and Hokkaido</strong> — regional speech is recognized.</li>
             </ul>
             <p>For Kansai-heavy content (Osaka comedy, Kyoto-set drama), accuracy is good enough to follow but not perfect — the dual-subtitle view ensures you can still read the Japanese line and infer meaning.</p>
 
@@ -212,7 +212,7 @@
             </ul>
 
             <h2>Pricing and free minutes</h2>
-            <p>Live Subtitles costs $7/month or $69/year for Windows, macOS, iOS, and Android combined. The free minutes include everything: dual subtitles, all 50+ languages, Japanese with full kanji/kana rendering, transcript export. The same subscription handles Japanese↔English plus any other pair (English↔Korean for K-pop content, English↔Chinese for C-drama, etc.).</p>
+            <p>Live Subtitles costs $7/month or $69/year. The free minutes include everything: dual subtitles, all 50+ languages, Japanese with full kanji/kana rendering, transcript export. The same subscription handles Japanese↔English plus any other pair (English↔Korean for K-pop content, English↔Chinese for C-drama, etc.).</p>
 
             <a class="cta" href="https://apps.microsoft.com/store/detail/9PH1R9DJG47S" target="_blank" rel="noopener">Try it free — Microsoft Store</a>
 
@@ -233,7 +233,7 @@
                 <p><strong>Can it caption anime in Japanese with English?</strong><br>Yes — Crunchyroll, Funimation, Netflix anime, HiDive all work. Even episodes without official subtitles get AI-generated captions.</p>
                 <p><strong>Does it handle keigo and casual speech?</strong><br>Yes. Both formal Japanese (keigo) and casual speech (tameguchi) are recognized; translation adapts to register.</p>
                 <p><strong>Will it transcribe with kanji or only kana?</strong><br>Proper kanji + hiragana + katakana, the same way Japanese subtitles appear on Japanese TV.</p>
-                <p><strong>Does it cover Kansai and other dialects?</strong><br>Standard Tokyo Japanese has highest accuracy; Kansai, Hakata, Tohoku are recognized with slightly lower accuracy.</p>
+                <p><strong>Does it cover Kansai and other dialects?</strong><br>Standard Tokyo Japanese has highest accuracy; Kansai, Hakata, Tohoku are recognized.</p>
                 <p><strong>Is it useful for JLPT listening practice?</strong><br>Yes — bridges the textbook-to-native-content gap by training kanji + listening + translation simultaneously.</p>
                 <p><strong>How does it compare to Migaku or Yomichan?</strong><br>Those are subtitle-parser browser extensions; Live Subtitles generates captions directly from audio when no subtitle file exists. Complementary, not redundant.</p>
                 <p><strong>Can I export Japanese transcripts for Anki?</strong><br>Yes — one-click export with timestamps, paste directly into Anki or kanji-parsing tools.</p>

@@ -147,7 +147,6 @@
             <a href="#sec-7">Recetas de solución por cada causa</a>
             <a href="#sec-8">Las 5 preguntas que debes hacer en…</a>
             <a href="#sec-9">Checklist de recuperación rápida</a>
-            <a href="#sec-10">Cuándo la solución es "no hacer na…</a>
             <a href="#sec-11">Por qué esto importa para el rendi…</a>
             <a href="#sec-12">Plantillas para documentar problem…</a>
             <a href="#sec-13">Cuándo se requiere escalado</a>
@@ -166,7 +165,7 @@
         <div itemprop="articleBody">
             <p>Cuando el overlay de subtítulos se vuelve inestable durante una partida, las soluciones improvisadas casi siempre hacen perder tiempo. Este manual propone un orden de diagnóstico claro para aislar la causa real: el modo de renderizado, el modo de interacción o un desajuste en el flujo de trabajo. La idea es sencilla: en lugar de cambiar diez ajustes a la vez, recorres una secuencia que te lleva al origen del problema en pocos minutos y evita que el síntoma se mueva de un sitio a otro sin desaparecer.</p>
 
-            <details class="toc-mobile"><summary>Contenido</summary><ol><li><a href="#sec-1">Por qué "los subtítulos no aparecen en fullscreen" rara vez es un fallo del subtitulado</a></li><li><a href="#sec-2">Paso 1: verifica primero el modo de renderizado</a></li><li><a href="#sec-3">Paso 2: valida el comportamiento de Lock/Game Mode</a></li><li><a href="#sec-4">Paso 3: revisa la disposición y la densidad de los subtítulos</a></li><li><a href="#sec-5">Paso 4: alinea el formato de comunicación del equipo</a></li><li><a href="#sec-6">Orden de diagnóstico que ahorra tiempo</a></li><li><a href="#sec-7">Recetas de solución por cada causa</a></li><li><a href="#sec-8">Las 5 preguntas que debes hacer en cada informe de error</a></li><li><a href="#sec-9">Checklist de recuperación rápida</a></li><li><a href="#sec-10">Cuándo la solución es "no hacer nada"</a></li><li><a href="#sec-11">Por qué esto importa para el rendimiento en competitivo</a></li><li><a href="#sec-12">Plantillas para documentar problemas recurrentes</a></li><li><a href="#sec-13">Cuándo se requiere escalado</a></li><li><a href="#sec-14">Recursos relacionados</a></li></ol></details>
+            <details class="toc-mobile"><summary>Contenido</summary><ol><li><a href="#sec-1">Por qué "los subtítulos no aparecen en fullscreen" rara vez es un fallo del subtitulado</a></li><li><a href="#sec-2">Paso 1: verifica primero el modo de renderizado</a></li><li><a href="#sec-3">Paso 2: valida el comportamiento de Lock/Game Mode</a></li><li><a href="#sec-4">Paso 3: revisa la disposición y la densidad de los subtítulos</a></li><li><a href="#sec-5">Paso 4: alinea el formato de comunicación del equipo</a></li><li><a href="#sec-6">Orden de diagnóstico que ahorra tiempo</a></li><li><a href="#sec-7">Recetas de solución por cada causa</a></li><li><a href="#sec-8">Las 5 preguntas que debes hacer en cada informe de error</a></li><li><a href="#sec-9">Checklist de recuperación rápida</a></li><li><a href="#sec-11">Por qué esto importa para el rendimiento en competitivo</a></li><li><a href="#sec-12">Plantillas para documentar problemas recurrentes</a></li><li><a href="#sec-13">Cuándo se requiere escalado</a></li><li><a href="#sec-14">Recursos relacionados</a></li></ol></details>
             <h2 id="sec-1">Por qué "los subtítulos no aparecen en fullscreen" rara vez es un fallo del subtitulado</h2>
             <p>Cuando un jugador informa de que faltan los subtítulos durante el juego, el instinto es culpar al motor de subtítulos. En la práctica, más del 80&nbsp;% de los casos que clasificamos se reducen a una de tres causas que no tienen nada que ver con la cadena de subtitulado: el <strong>renderizado por swap chain exclusivo</strong>, la <strong>ruta de composición HDR</strong> o las <strong>colisiones con overlays de terceros</strong>. Hasta que esas tres no se descartan, tocar la configuración de subtítulos solo desplaza el problema, no lo elimina. Por eso conviene empezar por el comportamiento de la pantalla y no por las preferencias de la fuente o el color.</p>
 
@@ -231,9 +230,6 @@
                     <li>Vuelve a probar en un canal de voz en vivo durante 3 a 5 minutos.</li>
                 </ul>
             </div>
-
-            <h2 id="sec-10">Cuándo la solución es "no hacer nada"</h2>
-            <p>Un pequeño grupo de títulos bloquea de forma intencionada los overlays del compositor durante las comprobaciones del anticheat. Algunos modos clasificatorios, por ejemplo, fijan el swap chain para impedir trampas basadas en captura de pantalla. En esos juegos ninguna pila de subtítulos se mostrará en fullscreen exclusivo. La respuesta honesta es usar Borderless Fullscreen para ese título concreto y aceptar el compromiso de rendimiento, que es insignificante.</p>
 
             <h2 id="sec-11">Por qué esto importa para el rendimiento en competitivo</h2>
             <p>Un overlay inconsistente que funciona el 90&nbsp;% de las veces es peor que uno que falla siempre. Con un fallo constante te adaptas; con un fallo intermitente sigues buscando un callout que no está y pierdes el ritmo de la partida. El objetivo del diagnóstico no es "que funcione casi siempre", sino "que sea lo bastante predecible como para dejar de pensar en él".</p>

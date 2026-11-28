@@ -150,7 +150,7 @@
         <div class="toc-inner">
             <h4>Contenido</h4>
             <a href="#sec-1">Panorama de mercado (al 18 de febr…</a>
-            <a href="#sec-2">Cuándo bastan los subtítulos integ…</a>
+            <a href="#sec-2">Qué cubren los subtítulos integ…</a>
             <a href="#sec-3">Cuándo gana un flujo único entre a…</a>
             <a href="#sec-4">Marco de decisión para responsables</a>
             <a href="#sec-5">Riesgos de implementación a vigilar</a>
@@ -174,7 +174,7 @@
 
             <p>Antes de comparar números, conviene fijar una idea: en reuniones multilingües, la mejora de comunicación no depende solo de cuántos idiomas soporta la plataforma, sino de la latencia percibida, la fiabilidad del reconocimiento de voz en condiciones reales (acentos, ruido, micrófonos baratos) y de que todo el mundo sepa activar la función sin fricción. Una plataforma con 69 idiomas que nadie usa rinde peor que una con 30 idiomas que el equipo domina.</p>
 
-            <details class="toc-mobile"><summary>Contenido</summary><ol><li><a href="#sec-1">Panorama de mercado (al 18 de febrero de 2026)</a></li><li><a href="#sec-2">Cuándo bastan los subtítulos integrados</a></li><li><a href="#sec-3">Cuándo gana un flujo único entre apps</a></li><li><a href="#sec-4">Marco de decisión para responsables</a></li><li><a href="#sec-5">Riesgos de implementación a vigilar</a></li><li><a href="#sec-6">Calidad de traducción y latencia: lo que de verdad se nota</a></li><li><a href="#sec-7">Recomendación práctica por tipo de equipo</a></li><li><a href="#sec-8">Preguntas frecuentes</a></li><li><a href="#sec-9">Referencias</a></li></ol></details>
+            <details class="toc-mobile"><summary>Contenido</summary><ol><li><a href="#sec-1">Panorama de mercado (al 18 de febrero de 2026)</a></li><li><a href="#sec-2">Qué cubren los subtítulos integrados</a></li><li><a href="#sec-3">Cuándo gana un flujo único entre apps</a></li><li><a href="#sec-4">Marco de decisión para responsables</a></li><li><a href="#sec-5">Riesgos de implementación a vigilar</a></li><li><a href="#sec-6">Calidad de traducción y latencia: lo que de verdad se nota</a></li><li><a href="#sec-7">Recomendación práctica por tipo de equipo</a></li><li><a href="#sec-8">Preguntas frecuentes</a></li><li><a href="#sec-9">Referencias</a></li></ol></details>
             <h2 id="sec-1">Panorama de mercado (al 18 de febrero de 2026)</h2>
             <p>La siguiente tabla resume la señal pública más relevante de cada plataforma y su implicación práctica para quien debe tomar la decisión de despliegue.</p>
             <table>
@@ -205,15 +205,15 @@
             </table>
             <p>Estas cifras se mueven con frecuencia: cada proveedor añade idiomas, cambia los planes en los que la función está incluida y ajusta los requisitos de licencia. Trata la tabla como una foto del momento y verifica siempre los detalles en la documentación oficial antes de comprometer un despliegue grande. Si quieres entender la mecánica que hay detrás del reconocimiento y la traducción en directo, este artículo complementario sobre <a href="article-25.html">cómo funcionan los subtítulos en vivo con IA</a> explica por qué la latencia y el contexto importan tanto como el recuento de idiomas.</p>
 
-            <h2 id="sec-2">Cuándo bastan los subtítulos integrados</h2>
-            <p>No siempre hace falta una herramienta externa. Los subtítulos nativos son la mejor opción —y la de menor mantenimiento— cuando se cumplen estas condiciones:</p>
+            <h2 id="sec-2">Qué cubren los subtítulos integrados</h2>
+            <p>Los subtítulos nativos son la opción de menor mantenimiento cuando se cumplen estas condiciones:</p>
             <ul>
                 <li>Tu organización está estandarizada en una sola plataforma de reuniones.</li>
                 <li>La mayor parte de la comunicación ocurre en llamadas planificadas, no en contextos mediáticos mixtos.</li>
                 <li>El equipo de TI puede imponer políticas de reuniones consistentes.</li>
                 <li>Los idiomas que necesitas ya están cubiertos por la plataforma con calidad aceptable.</li>
             </ul>
-            <p>En este escenario, los subtítulos nativos suelen ser la opción con menos fricción: no requieren instalar nada extra, la activación está integrada en la barra de la reunión y el equipo de TI controla todo desde la consola de administración. Si tu equipo vive prácticamente dentro de una sola herramienta, empieza por ahí antes de añadir capas adicionales.</p>
+            <p>En este escenario, los subtítulos nativos suelen ser la opción con menos fricción: no requieren instalar nada extra, la activación está integrada en la barra de la reunión y el equipo de TI controla todo desde la consola de administración.</p>
 
             <h3>Particularidades por plataforma</h3>
             <p>Cada plataforma tiene matices que conviene conocer. En <strong>Zoom</strong>, los subtítulos traducidos dependen del plan y deben habilitarse a nivel de cuenta antes de que el anfitrión pueda activarlos; nuestra guía de <a href="/es/zoom-live-captions.html">subtítulos en vivo en Zoom</a> detalla cómo configurarlos paso a paso. En <strong>Google Meet</strong>, la disponibilidad de la traducción depende de la edición de Workspace y del idioma de origen detectado. En <strong>Microsoft Teams</strong>, las políticas del administrador pueden bloquear o limitar la función según el rol del usuario y la región, lo que obliga a una planificación más cuidadosa.</p>
@@ -254,7 +254,7 @@
             <p>La mayoría de los despliegues fallidos no fallan por la tecnología, sino por la ejecución. Vigila estos tres riesgos:</p>
             <ul>
                 <li><strong>Desalineación de políticas:</strong> los administradores activan funciones, pero los usuarios no conocen el flujo ni el botón para activarlo.</li>
-                <li><strong>Sin protocolo de habla:</strong> los discursos solapados y las interrupciones constantes destruyen el valor del subtítulo, porque el reconocimiento de voz no distingue bien a varios hablantes a la vez.</li>
+                <li><strong>Sin protocolo de habla:</strong> los discursos solapados y las interrupciones constantes destruyen el valor del subtítulo.</li>
                 <li><strong>Sin ciclo de revisión:</strong> sin métricas ni seguimiento, los equipos no pueden demostrar la mejora en la calidad de la comunicación y la iniciativa se abandona.</li>
             </ul>
 
@@ -266,7 +266,7 @@
             <p>Más allá del número de idiomas, la experiencia depende de dos factores que rara vez aparecen en las tablas comparativas. El primero es la <strong>latencia</strong>: cuántos segundos pasan entre que alguien habla y el subtítulo traducido aparece. Una latencia alta rompe el ritmo de la conversación y obliga a esperar. El segundo es la <strong>precisión en condiciones reales</strong>: acentos marcados, vocabulario técnico, nombres propios y ruido de fondo degradan el reconocimiento. Si dependes mucho de la traducción de voz, vale la pena comparar herramientas específicas; nuestro análisis de <a href="article-23.html">traductores de voz en tiempo real</a> y la guía sobre <a href="article-24.html">transcripción en tiempo real frente a por lotes</a> ayudan a entender qué esperar de cada enfoque.</p>
 
             <h2 id="sec-7">Recomendación práctica por tipo de equipo</h2>
-            <p><strong>Organización interna en una sola plataforma:</strong> empieza con subtítulos nativos, optimiza el proceso y luego amplía solo si aparecen contextos que la plataforma no cubre.</p>
+            <p><strong>Organización interna en una sola plataforma:</strong> usa los subtítulos nativos, optimiza el proceso y, si aparecen contextos que la plataforma no cubre, añade un flujo externo como Live Subtitles.</p>
             <p><strong>Organización multiplataforma orientada a cliente:</strong> prioriza primero la consistencia entre herramientas con un flujo externo único y luego afina por plataforma donde la opción nativa sea claramente superior.</p>
             <p><strong>Aprendizaje de idiomas más operaciones:</strong> usa un flujo de subtítulos que también funcione fuera de las reuniones —en vídeos, streams y formación— para evitar el cambio de contexto y reforzar el aprendizaje con repetición.</p>
 

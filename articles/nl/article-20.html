@@ -147,7 +147,6 @@
             <a href="#sec-7">Oplossingsrecepten per oorzaak</a>
             <a href="#sec-8">Snelle herstelchecklist</a>
             <a href="#sec-9">De 5 vragen die in elk bugrapport …</a>
-            <a href="#sec-10">Wanneer "niets doen" de oplossing is</a>
             <a href="#sec-11">Waarom dit telt voor je ranked-pre…</a>
             <a href="#sec-12">Sjablonen om terugkerende probleme…</a>
             <a href="#sec-13">Wanneer escalatie nodig is</a>
@@ -165,7 +164,7 @@
         <div itemprop="articleBody">
             <p>Wanneer een ondertiteloverlay zich tijdens het gamen onvoorspelbaar gedraagt, kost willekeurig knutselen aan instellingen meestal alleen maar tijd. Dit draaiboek geeft een vaste diagnosevolgorde om de echte oorzaak te isoleren: het renderpad van de game, de interactiemodus van het overlayvenster of een mismatch in je workflow. Door laag voor laag uit te sluiten weet je binnen enkele minuten of het probleem bij de game, bij Windows of bij je eigen configuratie zit.</p>
 
-            <details class="toc-mobile"><summary>Inhoud</summary><ol><li><a href="#sec-1">Waarom "ondertitels verschijnen niet in fullscreen" zelden een ondertitelbug is</a></li><li><a href="#sec-2">Stap 1: controleer eerst de rendermodus</a></li><li><a href="#sec-3">Stap 2: controleer het gedrag van Lock/Game Mode</a></li><li><a href="#sec-4">Stap 3: controleer ondertitellay-out en dichtheid</a></li><li><a href="#sec-5">Stap 4: stem het communicatieformat binnen het team af</a></li><li><a href="#sec-6">Een diagnosevolgorde die tijd bespaart</a></li><li><a href="#sec-7">Oplossingsrecepten per oorzaak</a></li><li><a href="#sec-8">Snelle herstelchecklist</a></li><li><a href="#sec-9">De 5 vragen die in elk bugrapport horen</a></li><li><a href="#sec-10">Wanneer "niets doen" de oplossing is</a></li><li><a href="#sec-11">Waarom dit telt voor je ranked-prestaties</a></li><li><a href="#sec-12">Sjablonen om terugkerende problemen vast te leggen</a></li><li><a href="#sec-13">Wanneer escalatie nodig is</a></li></ol></details>
+            <details class="toc-mobile"><summary>Inhoud</summary><ol><li><a href="#sec-1">Waarom "ondertitels verschijnen niet in fullscreen" zelden een ondertitelbug is</a></li><li><a href="#sec-2">Stap 1: controleer eerst de rendermodus</a></li><li><a href="#sec-3">Stap 2: controleer het gedrag van Lock/Game Mode</a></li><li><a href="#sec-4">Stap 3: controleer ondertitellay-out en dichtheid</a></li><li><a href="#sec-5">Stap 4: stem het communicatieformat binnen het team af</a></li><li><a href="#sec-6">Een diagnosevolgorde die tijd bespaart</a></li><li><a href="#sec-7">Oplossingsrecepten per oorzaak</a></li><li><a href="#sec-8">Snelle herstelchecklist</a></li><li><a href="#sec-9">De 5 vragen die in elk bugrapport horen</a></li><li><a href="#sec-11">Waarom dit telt voor je ranked-prestaties</a></li><li><a href="#sec-12">Sjablonen om terugkerende problemen vast te leggen</a></li><li><a href="#sec-13">Wanneer escalatie nodig is</a></li></ol></details>
             <h2 id="sec-1">Waarom "ondertitels verschijnen niet in fullscreen" zelden een ondertitelbug is</h2>
             <p>Zodra een speler meldt dat de ondertitels tijdens het spelen wegvallen, is de eerste reflex om de ondertitelengine de schuld te geven. In de praktijk leiden meer dan 80% van de gevallen die wij onderzoeken terug naar een van drie oorzaken die niets met de ondertitelpijplijn te maken hebben: <strong>exclusieve swap chain-rendering</strong>, het <strong>HDR-compositiepad</strong> of <strong>botsingen met andere overlays</strong>. Zolang die niet zijn uitgesloten, verplaatst het aanpassen van ondertitelinstellingen het probleem alleen maar; het verdwijnt er niet door.</p>
 
@@ -233,9 +232,6 @@
                 <li>Was de bug er direct bij het opstarten of pas na een vensterwissel?</li>
             </ol>
             <p>Zonder deze antwoorden ben je aan het gokken. Mét deze antwoorden is de oorzaak meestal binnen vijf minuten duidelijk.</p>
-
-            <h2 id="sec-10">Wanneer "niets doen" de oplossing is</h2>
-            <p>Een kleine groep titels blokkeert bewust compositoroverlays tijdens anti-cheatcontroles. Denk aan bepaalde ranked-modi die de swap chain vergrendelen om screen-capturecheats te voorkomen. In die games toont geen enkele ondertitelstack iets in exclusieve fullscreen. Het eerlijke antwoord is: gebruik voor die specifieke titel Borderless Fullscreen en accepteer de verwaarloosbare prestatieconcessie.</p>
 
             <h2 id="sec-11">Waarom dit telt voor je ranked-prestaties</h2>
             <p>Een wankele overlay die 90% van de tijd werkt, is erger dan een die consequent faalt. Bij een consistente fout pas je je aan. Bij een intermitterende fout blijf je grijpen naar een callout die er niet is en verlies je je ritme. Het doel van probleemoplossing is niet "het werkt meestal wel" maar "het is voorspelbaar genoeg dat je er niet meer over nadenkt".</p>

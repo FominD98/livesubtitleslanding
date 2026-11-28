@@ -144,7 +144,6 @@
             <a href="#sec-5">Bazowe ustawienia per gatunek, któ…</a>
             <a href="#sec-6">Lista kontrolna przed kolejką (90 …</a>
             <a href="#sec-7">Dlaczego większość graczy nigdy ni…</a>
-            <a href="#sec-8">Granice widoczności, które warto j…</a>
             <a href="#sec-9">Wskaźniki (KPI) warte śledzenia</a>
             <a href="#sec-10">Co mówią gracze rankingowi po prze…</a>
             <a href="#sec-11">Przypadek brzegowy: streamowanie i…</a>
@@ -164,7 +163,7 @@
         <div itemprop="articleBody">
             <p>W meczach rankingowych gracze nie przegrywają rund dlatego, że napisy są "słabe". Przegrywają, bo komunikacja jest niestabilna: przypadkowe interakcje z nakładką, niejasne, szybkie callouty oraz utracony kontekst w wielojęzycznym czacie głosowym. Ten poradnik koncentruje się na niezawodnej konfiguracji <strong>napisów w trybie Game Mode</strong> — takiej, której nie trzeba poprawiać między rundami i która działa identycznie na każdej sesji.</p>
 
-            <details class="toc-mobile"><summary>Spis treści</summary><ol><li><a href="#sec-1">Zasada nadrzędna: stabilność ważniejsza niż kosmetyka</a></li><li><a href="#sec-2">Zalecana konfiguracja bazowa</a></li><li><a href="#sec-3">Model trzech warstw: renderowanie, interakcja, komunikacja</a></li><li><a href="#sec-4">Procedura drużynowa, która poprawia jakość calloutów</a></li><li><a href="#sec-5">Bazowe ustawienia per gatunek, które działają od pierwszego dnia</a></li><li><a href="#sec-6">Lista kontrolna przed kolejką (90 sekund przed kliknięciem "Graj")</a></li><li><a href="#sec-7">Dlaczego większość graczy nigdy nie osiąga stabilnej konfiguracji</a></li><li><a href="#sec-8">Granice widoczności, które warto jasno zakomunikować drużynie</a></li><li><a href="#sec-9">Wskaźniki (KPI) warte śledzenia</a></li><li><a href="#sec-10">Co mówią gracze rankingowi po przejściu na zamrożoną konfigurację</a></li><li><a href="#sec-11">Przypadek brzegowy: streamowanie i ranking jednocześnie</a></li><li><a href="#sec-12">Gdy mecz nadal wydaje się chaotyczny, mimo że napisy działają idealnie</a></li><li><a href="#sec-13">Powiązane materiały</a></li></ol></details>
+            <details class="toc-mobile"><summary>Spis treści</summary><ol><li><a href="#sec-1">Zasada nadrzędna: stabilność ważniejsza niż kosmetyka</a></li><li><a href="#sec-2">Zalecana konfiguracja bazowa</a></li><li><a href="#sec-3">Model trzech warstw: renderowanie, interakcja, komunikacja</a></li><li><a href="#sec-4">Procedura drużynowa, która poprawia jakość calloutów</a></li><li><a href="#sec-5">Bazowe ustawienia per gatunek, które działają od pierwszego dnia</a></li><li><a href="#sec-6">Lista kontrolna przed kolejką (90 sekund przed kliknięciem "Graj")</a></li><li><a href="#sec-7">Dlaczego większość graczy nigdy nie osiąga stabilnej konfiguracji</a></li><li><a href="#sec-9">Wskaźniki (KPI) warte śledzenia</a></li><li><a href="#sec-10">Co mówią gracze rankingowi po przejściu na zamrożoną konfigurację</a></li><li><a href="#sec-11">Przypadek brzegowy: streamowanie i ranking jednocześnie</a></li><li><a href="#sec-12">Gdy mecz nadal wydaje się chaotyczny, mimo że napisy działają idealnie</a></li><li><a href="#sec-13">Powiązane materiały</a></li></ol></details>
             <h2 id="sec-1">Zasada nadrzędna: stabilność ważniejsza niż kosmetyka</h2>
             <p>Styl czcionki ma mniejsze znaczenie niż zachowanie nakładki podczas interakcji. Jeśli overlay potrafi przyciągnąć uwagę albo przejąć kliknięcie w decydującym momencie, cały system zawodzi — niezależnie od tego, jak ładnie wygląda. Priorytetem są: zachowanie blokady, czytelne sterowanie skrótem klawiszowym oraz przewidywalne renderowanie na pełnym ekranie. Dopiero gdy te trzy elementy działają, ma sens dobieranie kolorów i rozmiaru tekstu.</p>
 
@@ -181,7 +180,7 @@
             <h2 id="sec-3">Model trzech warstw: renderowanie, interakcja, komunikacja</h2>
             <p>Aby szybko zdiagnozować problem w trybie Game Mode, podziel stos nakładki na trzy niezależne warstwy. Każda zawodzi z innego powodu i naprawia się ją w innym miejscu — mieszanie ich to najczęstsza przyczyna godzin spędzonych na "zgadywaniu".</p>
             <h3>Warstwa 1: ścieżka renderowania</h3>
-            <p>To, czy okno napisów jest w ogóle widoczne, zależy od trybu wyświetlania gry. <strong>Exclusive Fullscreen</strong> (wyłączny pełny ekran) używa dedykowanego swap chaina, który ukrywa powierzchnie kompozytora pulpitu — dlatego niektóre tytuły "gubią" nakładkę z napisami w kluczowym momencie. Przełącz grę na <strong>Borderless Fullscreen</strong> (czasem opisany jako "Pełny ekran w oknie"), żeby kontrolę nad obrazem zachował kompozytor systemu. W Windows 11 odblokowuje to dodatkowo Auto HDR bez utraty widoczności overlaya.</p>
+            <p>Uruchom grę w trybie <strong>Borderless Fullscreen</strong> (czasem opisanym jako "Pełny ekran w oknie"), żeby kontrolę nad obrazem zachował kompozytor systemu, a okno napisów pozostało na ekranie. W Windows 11 odblokowuje to dodatkowo Auto HDR bez utraty widoczności overlaya.</p>
             <h3>Warstwa 2: ścieżka interakcji</h3>
             <p>Jeśli nakładka jest widoczna, ale przypadkowo przejmuje fokus, Twoje kliknięcia trafiają w okno napisów, a nie w grę. Lock/Game Mode przełączany skrótem <strong>Ctrl+Shift+L</strong> sprawia, że overlay staje się "pass-through": zdarzenia myszy i klawiatury przechodzą do gry, napisy nadal się renderują, a Ty nigdy nie tracisz okna w trakcie wychylenia (peek).</p>
             <h3>Warstwa 3: ścieżka komunikacji</h3>
@@ -246,9 +245,6 @@
                 <li><strong>"Nowy skrót po każdej reinstalacji."</strong> Sterowniki się aktualizują, skróty się resetują. Trzymaj jedną linijkę w przypiętej wiadomości na Discordzie: "Ctrl+Shift+L = przełącznik blokady napisów". Sprawdzaj ponownie po każdej dużej aktualizacji Windows.</li>
                 <li><strong>"Wędrująca nakładka."</strong> Przeciąganie overlaya na nową pozycję przed każdą zmianą gatunku powoduje, że ułamki pikseli wyciekają na zły monitor w zestawach wieloekranowych. Wybierz jedną pozycję na profil gry i nigdy nie przesuwaj jej "z ręki".</li>
             </ul>
-
-            <h2 id="sec-8">Granice widoczności, które warto jasno zakomunikować drużynie</h2>
-            <p>Niektóre ścieżki renderowania w wyłącznym pełnym ekranie potrafią ukryć nakładki pulpitu. To ograniczenie ścieżki renderowania, a nie zawsze błąd silnika napisów. Dla operacyjnej niezawodności używaj Borderless Fullscreen, kiedy tylko jest to możliwe, i uprzedź skład, że w trybie wyłącznym napisy mogą zniknąć — nikt wtedy nie traci czasu na panikę w trakcie meczu.</p>
 
             <h2 id="sec-9">Wskaźniki (KPI) warte śledzenia</h2>
             <p>Jeśli chcesz wiedzieć, czy konfiguracja faktycznie poprawia grę, mierz efekty, a nie wrażenia. Cztery wskaźniki wystarczą, by zauważyć regres.</p>

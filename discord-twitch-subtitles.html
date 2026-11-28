@@ -105,11 +105,6 @@
           "@type": "Question",
           "name": "Do captions stay visible during fullscreen games?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. Game Mode (Ctrl+Shift+L) locks the overlay in a click-through state above fullscreen and borderless games without intercepting mouse input." }
-        },
-        {
-          "@type": "Question",
-          "name": "Will my viewers see these captions if I stream?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. This is a viewer-side overlay on your own screen. To caption a broadcast for your audience you need a broadcaster-side tool such as the OBS captions plugin or a Twitch caption extension." }
         }
       ]
     }
@@ -163,7 +158,7 @@
 
             <h2>Discord voice chat, stage channels and Go Live</h2>
             <p>Discord's Accessibility settings contain reduced motion and text-to-speech; there is no setting anywhere that transcribes a voice channel, and live captioning has sat on Discord's feedback board as a top request for years.</p>
-            <p>The alternative most people find first is a transcription bot. Bots can label speakers, which is genuinely useful for a meeting-style call — but they need Manage Server permission, they log everyone's speech into a text channel, and a lot of communities ban third-party voice bots for exactly that reason. A local overlay avoids all of it: nothing joins the channel, nothing is stored server-side, and other members cannot tell it is running.</p>
+            <p>The alternative most people find first is a transcription bot. Bots need Manage Server permission, they log everyone's speech into a text channel, and a lot of communities ban third-party voice bots for exactly that reason. A local overlay avoids all of it: nothing joins the channel, nothing is stored server-side, and other members cannot tell it is running.</p>
             <p>It also covers what bots handle worst — audio from Go Live streams, screen shares and watch-together sessions, which never passes through a participant's microphone stream at all. See the <a href="/discord-live-captions.html" style="color:#0b6ad1;">full Discord live captions guide</a> for setup, bot comparison and privacy considerations.</p>
 
             <h2>Twitch streams as a viewer</h2>
@@ -179,12 +174,8 @@
             <p>This is much easier from the viewer's side, because you only need one language — your own. Dual subtitle mode shows the original speech on the top line and your translation beneath it, both live, across 50+ language pairs. That works equally for a teammate calling plays in Portuguese and a Korean streamer you would otherwise never be able to watch.</p>
             <p>Keeping the original line visible rather than replacing it matters here. Callouts and stream chat run on shorthand that translates badly in isolation, and seeing both lines lets you catch the term itself even when the translation of it is clumsy. It is also why language learners tend to leave dual mode on permanently instead of switching to translation only.</p>
 
-            <h2>Accuracy in gaming audio — what to expect</h2>
-            <p>Gaming audio is close to the worst case for speech recognition, so it is worth knowing where the errors come from rather than being surprised by them.</p>
-            <p>The dominant factor is the mix. Game sound effects and music sitting near voice level will pull accuracy down on any captioning system, platform-native ones included. In a Discord channel the equivalent problem is people talking over each other — a single mixed audio stream cannot separate two simultaneous speakers, so overlapping speech produces interleaved text. This is the one place a transcription bot genuinely wins, because it receives each participant separately.</p>
-            <p>The second factor is vocabulary. Champion names, map callouts, item abbreviations, emote spellings and clan tags are exactly what a general speech model has least reason to predict, and exactly what you notice getting mangled. Expect ordinary conversation to transcribe well and dense in-game shorthand to be the weak spot.</p>
-            <p>Latency sits around a second behind the speech, which is inherent to recognising a word from audio rather than a property of any particular app. Nothing is added to the stream or the call itself — the audio is already playing on your machine, so the text simply trails it.</p>
-            <p>Two adjustments help more than any setting: raise voice level relative to game audio in your own mix where you control it, and set the source language explicitly instead of leaving auto-detection on when you already know what language the channel or streamer is in.</p>
+            <h2>Getting the best results in gaming audio</h2>
+            <p>Two adjustments help more than any setting: raise voice level relative to game audio in your own mix where you control it, and set the source language explicitly instead of leaving auto-detection on when you already know what language the channel or streamer is in. Nothing is added to the stream or the call itself — the audio is already playing on your machine.</p>
 
             <h2>If captions don't appear</h2>
             <p>Almost every case is audio routing rather than the captioning itself:</p>
@@ -203,8 +194,8 @@
                 <li><strong>Join a channel or open a stream</strong> — captions appear in a floating overlay you can drag anywhere, including over a fullscreen game.</li>
             </ol>
 
-            <h2>What this does not do</h2>
-            <p>It is a <strong>viewer-side</strong> overlay: captions appear on your screen, for you. If you stream, your audience will not see them, and they are not recorded into your VOD. To caption a broadcast for viewers you need a broadcaster-side tool — the OBS captions plugin or a Twitch caption extension. Many streamers run both layers, because they solve different problems: one for the audience, one so they can follow a co-streamer or a foreign-language game themselves. The <a href="/obs-subtitles.html" style="color:#0b6ad1;">OBS subtitles guide</a> covers where that line falls.</p>
+            <h2>Who it is for</h2>
+            <p>Live Subtitles is a <strong>viewer-side</strong> overlay: captions appear on your own screen, for you. Streamers use it too, to follow a co-streamer or a foreign-language game themselves. The <a href="/obs-subtitles.html" style="color:#0b6ad1;">OBS subtitles guide</a> covers captions for your own broadcast.</p>
 
             <h2>Related resources</h2>
             <div class="links">
@@ -239,7 +230,6 @@
                 <p><strong>Do I need a Discord bot or server permissions?</strong><br>No. Live Subtitles runs locally on your PC and captions the audio you already hear, so it works on servers that ban third-party voice bots.</p>
                 <p><strong>Does it work on streams that have no captions?</strong><br>Yes. Captioning happens on your machine, so the streamer's setup is irrelevant — including on VODs and clips, which caption extensions never cover.</p>
                 <p><strong>Do captions stay visible during fullscreen games?</strong><br>Yes. Game Mode (Ctrl+Shift+L) locks the overlay click-through above fullscreen and borderless games without intercepting mouse input.</p>
-                <p><strong>Will my viewers see these captions if I stream?</strong><br>No. This is a viewer-side overlay on your own screen. To caption a broadcast for your audience you need a broadcaster-side tool such as the OBS captions plugin.</p>
             </div>
         </div>
     </main>

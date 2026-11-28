@@ -68,7 +68,7 @@
         {
           "@type": "Question",
           "name": "What is the best real-time transcription software?",
-          "acceptedAnswer": { "@type": "Answer", "text": "If you need captions during the live moment of a meeting, lecture or stream, Live Subtitles is the best fit because it overlays captions on top of any Windows app and supports dual-language translation. If you instead need a stored, searchable transcript after the event, Otter, Rev, Trint, or Descript are stronger choices." }
+          "acceptedAnswer": { "@type": "Answer", "text": "If you need captions during the live moment of a meeting, lecture or stream, Live Subtitles is the best fit because it overlays captions on top of any Windows app and supports dual-language translation." }
         },
         {
           "@type": "Question",
@@ -82,13 +82,8 @@
         },
         {
           "@type": "Question",
-          "name": "Are these transcription tools cloud-based?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most are cloud-based. Live Subtitles runs on the local Windows desktop and does not require uploading recordings or adding a meeting bot. Microsoft Stream is part of the Microsoft 365 cloud. Otter, Rev, Trint, and Descript are SaaS platforms." }
-        },
-        {
-          "@type": "Question",
           "name": "Which is best for legal or healthcare compliance?",
-          "acceptedAnswer": { "@type": "Answer", "text": "If a stored transcript is required for the workflow, Trint and Rev offer enterprise-grade controls. If transcripts must NOT be stored centrally for compliance reasons, Live Subtitles is a strong fit because it produces live captions without persisting a cloud transcript." }
+          "acceptedAnswer": { "@type": "Answer", "text": "If transcripts must NOT be stored centrally for compliance reasons, Live Subtitles is a strong fit because it produces live captions without persisting a cloud transcript." }
         }
       ]
     }
@@ -140,7 +135,6 @@
             <div class="pick">Best for: meetings, lectures, streams, and bilingual calls where captions must appear on screen as people speak.</div>
             <p>Live Subtitles is a Windows and Mac desktop app that captures system audio and renders captions in a floating overlay on top of any application — Zoom, Teams, Webex, Google Meet, Slack huddles, YouTube, even fullscreen content. Its differentiator in this list is that it is the only tool built around <em>real-time visibility on screen</em>, with native dual-language translation in 50+ pairs. There is no stored cloud transcript and no meeting bot.</p>
             <p><strong>Pros:</strong> sub-second live captions; dual subtitle mode in 50+ languages; works with any Windows app; no bot in the meeting; Game Mode for fullscreen.</p>
-            <p><strong>Cons:</strong> does not store transcripts long-term; Windows, Mac, and iOS.</p>
 
             <h2>2. Otter AI — Best for live transcript panel + AI summary</h2>
             <div class="pick">Best for: teams that want both live text and a searchable transcript afterwards.</div>
@@ -175,35 +169,14 @@
             <h2>Live captions vs batch transcripts: how to choose</h2>
             <ul>
                 <li>Need captions visible <strong>during</strong> the call or video → <strong>Live Subtitles</strong>.</li>
-                <li>Need a transcript <strong>after</strong> the event for review and sharing → <strong>Otter, Rev, Trint, Descript</strong>.</li>
                 <li>Need both for the same meeting → run Live Subtitles for the live overlay and Otter/Stream for the archive.</li>
                 <li>Need <strong>real-time translation</strong> in another language while someone speaks → only <strong>Live Subtitles</strong>.</li>
-                <li>Need <strong>human-level transcript accuracy</strong> → <strong>Rev</strong>.</li>
             </ul>
-            <p>One more case: you want live captions <em>and</em> a transcript of the same session on a Windows PC, in the spoken language, without a meeting bot. Our sister app <a href="/captions/">Live Captions &amp; Transcribe</a> captions any sound on the PC or the microphone in 60 languages, shows each speaker in their own color, and saves the transcript on your PC with search and TXT/SRT export. It works on Windows 10 and 11 and does not translate.</p>
-
-            <h2>Accuracy benchmarks</h2>
-            <h3>What "accuracy" actually means</h3>
-            <p>Accuracy in transcription is usually measured as Word Error Rate (WER) — the percentage of words wrong relative to a reference transcript. WER varies dramatically based on audio quality, speaker accent, topical vocabulary, and microphone quality. A "97% accurate" tool on clean studio English may drop to 80% on accented speech in a noisy meeting.</p>
-
-            <h3>Real-time vs batch</h3>
-            <p>Live transcription tools (Live Subtitles, Otter, Microsoft Teams captions) typically run 90–95% WER on clear English. Batch tools run a hair higher because they can use future-context for ambiguous words. Human-reviewed transcripts (Rev's premium tier) hit 99%+ at substantially higher cost.</p>
-
-            <h3>Where accuracy degrades</h3>
-            <ul>
-                <li><strong>Heavy accents:</strong> 5–15% WER drop on non-native speakers compared to native baseline.</li>
-                <li><strong>Domain vocabulary:</strong> medical, legal, and technical jargon hits all tools — specialty AI training helps marginally.</li>
-                <li><strong>Cross-talk:</strong> all tools struggle when 2+ people speak simultaneously.</li>
-                <li><strong>Bluetooth audio:</strong> 5–10% WER drop vs wired due to compression artifacts.</li>
-                <li><strong>Background noise:</strong> open offices and cafes degrade accuracy noticeably.</li>
-            </ul>
-
-            <h3>Speaker diarization</h3>
-            <p>"Who said what" matters for meeting transcripts. Otter and Trint identify multiple speakers reliably; Rev's human transcripts include speaker labels by default. Live captions (Live Subtitles, Teams) show running text without speaker labels, since the live moment doesn't need attribution as urgently.</p>
+            <p>One more case: you want live captions <em>and</em> a transcript of the same session on a Windows PC, in the spoken language, without a meeting bot. Our sister app <a href="/captions/">Live Captions &amp; Transcribe</a> captions any sound on the PC or the microphone in 60 languages, shows each speaker in their own color, and saves the transcript on your PC with search and TXT/SRT export. It works on Windows 10 and 11.</p>
 
             <h2>Pricing landscape</h2>
             <ul>
-                <li><strong>Live Subtitles:</strong> $7/mo flat or $69/yr. Unlimited minutes, all languages, all features.</li>
+                <li><strong>Live Subtitles:</strong> free minutes to start; monthly plans from $6.99/mo (or $69.99 billed yearly) and one-time minute packs; see the <a href="/pricing.html">pricing page</a>.</li>
                 <li><strong>Otter:</strong> Free with caps; Pro $16.99/mo (1,200 min); Business $30/seat/mo (6,000 min/seat).</li>
                 <li><strong>Rev (AI):</strong> $9.99/mo for 5 hours; $20.99/mo for 20 hours.</li>
                 <li><strong>Rev (human):</strong> ~$1.50 per minute of audio. Premium accuracy at premium price.</li>
@@ -211,7 +184,6 @@
                 <li><strong>Descript:</strong> Creator $24/mo; Pro $40/mo. Sold as a video/podcast editor with transcription as a feature.</li>
                 <li><strong>Microsoft Stream:</strong> Bundled with Microsoft 365 E1/E3/E5 (no extra charge if you already have it).</li>
             </ul>
-            <p>For pure live captions and translation needs, Live Subtitles' flat rate with no minute caps is the most predictable. For batch transcription with editing workflows (podcasting, video editing, journalism), Descript or Trint earn their higher prices through specialized tooling.</p>
 
             <h2>Use cases by team type</h2>
             <h3>Sales and customer-facing teams</h3>
@@ -221,13 +193,7 @@
             <p>Daily standups, sprint reviews, and design critiques benefit from live captions for accent accessibility on globally distributed teams. Recordings are usually less important — the discussion in the moment is what matters. Live Subtitles is sufficient; Otter is overkill if no one reviews recordings.</p>
 
             <h3>Legal, healthcare, finance (regulated industries)</h3>
-            <p>Stored cloud transcripts trigger compliance review (HIPAA, attorney-client privilege, financial regulation). Live-only captions (Live Subtitles' default) often clear compliance where bot-based recording tools don't. For specific transcripts that need to exist (depositions, recorded patient consultations), Rev's on-prem or HIPAA-compliant options are the gold standard.</p>
-
-            <h3>Journalists and researchers</h3>
-            <p>Interview transcripts are the work product. Trint, Otter, or Descript are purpose-built. Live Subtitles plays a supporting role — live captions during the interview as a comprehension aid for fast or accented speakers — but the primary tool is the batch transcription editor.</p>
-
-            <h3>Podcasters and video creators</h3>
-            <p>Descript's edit-by-text workflow is unique and changes how creators work. For podcast / video production specifically, it's the right tool. Live Subtitles plays no role in this workflow.</p>
+            <p>Stored cloud transcripts trigger compliance review (HIPAA, attorney-client privilege, financial regulation). Live-only captions (Live Subtitles' default) often clear compliance where bot-based recording tools don't.</p>
 
             <h3>Universities and L&D teams</h3>
             <p>Lectures need both live captions (for hearing-impaired students and non-native English speakers attending in real time) and stored transcripts (for review and asynchronous study). Live Subtitles for live + Microsoft Stream or Trint for the recording covers both.</p>
@@ -236,10 +202,8 @@
             <ul>
                 <li><strong>Use wired audio over Bluetooth.</strong> Bluetooth's audio compression knocks 5–10% off accuracy.</li>
                 <li><strong>Use a good microphone for participants.</strong> Headset mics outperform laptop built-in mics dramatically; for meetings, encourage participants to use proper mics.</li>
-                <li><strong>Set the language explicitly.</strong> Auto-detect costs latency and occasionally misclassifies similar languages. Tell the tool what language is being spoken.</li>
                 <li><strong>For multiple speakers, ask each to speak from the same input device.</strong> Cross-talk degrades all tools.</li>
                 <li><strong>Pre-load custom vocabulary</strong> when the tool supports it — especially company names, product names, and technical terms.</li>
-                <li><strong>For high-stakes transcripts, do a human review pass.</strong> Even at 95% accuracy, a 1-hour recording has hundreds of word errors. Rev's human tier or a manual edit cycle is worth the cost when the transcript matters legally.</li>
             </ul>
 
             <h2>Three steps to add live captions to any Windows meeting</h2>
@@ -274,11 +238,10 @@
 
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
-                <p><strong>What is the best real-time transcription software?</strong><br>Live Subtitles for live on-screen captions; Otter, Rev, Trint, or Descript for stored transcripts.</p>
+                <p><strong>What is the best real-time transcription software?</strong><br>Live Subtitles for live on-screen captions and real-time translation.</p>
                 <p><strong>Live captions vs batch transcripts?</strong><br>Live captions appear during speech with sub-second latency; batch transcripts are produced after audio is finished.</p>
                 <p><strong>Which supports live translation?</strong><br>Live Subtitles is built around real-time dual-language captions in 50+ pairs.</p>
-                <p><strong>Are they all cloud-based?</strong><br>Most are. Live Subtitles is a local Windows app — no recording uploads, no meeting bot.</p>
-                <p><strong>Best for legal or healthcare?</strong><br>Rev or Trint when stored transcripts are required; Live Subtitles when transcripts must not be persisted centrally.</p>
+                <p><strong>Best for legal or healthcare?</strong><br>Live Subtitles when transcripts must not be persisted centrally.</p>
             </div>
         </div>
     </main>

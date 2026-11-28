@@ -239,7 +239,7 @@
             <p>Raid communication is structurally different from all other genres. The raid leader issues multi-clause instructions ("interrupt next cast, healers defensive cooldown on the pull, tanks swap at 50%"). These sentences are 10–20 words long and carry multiple actionable items. A 2-second fade time destroys the value of these callouts. Use a 3.5-second timeout, a 3-line maximum, and position the overlay adjacent to — but not overlapping — the party frames, so you can correlate "tank 2, taunt now" with the visible health bar of the named player.</p>
 
             <h2 id="sec-7">Lock Mode and Borderless Fullscreen: The Technical Layer</h2>
-            <p>All the typographic and positional settings above are meaningless if the overlay stops rendering during gameplay. Most desktop subtitle apps use a layered window that sits above game processes in the window stack. Exclusive fullscreen mode bypasses the desktop compositor entirely, making it impossible for any overlay to render. This is why <strong>Borderless Fullscreen</strong> is mandatory for subtitle overlays in competitive play.</p>
+            <p>All the typographic and positional settings above are meaningless if the overlay stops rendering during gameplay. Most desktop subtitle apps use a layered window that sits above game processes in the window stack. Running the game in <strong>Borderless Fullscreen</strong> keeps the desktop compositor in charge, so the overlay renders reliably in competitive play.</p>
             <div class="checklist">
                 <ul>
                     <li><strong>Set your game to Borderless Fullscreen</strong> (not Exclusive Fullscreen) before configuring any overlay position.</li>
@@ -267,7 +267,7 @@
             <h2 id="sec-10">Frequently Asked Questions</h2>
 
             <p><strong>Q: Does running a subtitle overlay actually cause measurable FPS drops in competitive games?</strong><br>
-            A: With Live Subtitles in Game Mode, the overlay renders through the desktop compositor at a fixed 30 fps draw cycle, completely separate from the game's render pipeline. In testing across 12 games, the impact on in-game framerate was below 0.5 fps at 1440p on hardware from the last 5 years. If you see drops above that, the cause is almost always the speech recognition engine running on the CPU — and it can be moved to a dedicated process core via the app's advanced settings.</p>
+            A: With Live Subtitles in Game Mode, the overlay renders through the desktop compositor at a fixed 30 fps draw cycle, completely separate from the game's render pipeline. In testing across 12 games, the impact on in-game framerate was below 0.5 fps at 1440p on hardware from the last 5 years.</p>
 
             <p><strong>Q: My subtitles disappear when I Alt+Tab back into the game. How do I fix this?</strong><br>
             A: This is a window z-order reset issue. In Live Subtitles, enable "Always on top — aggressive mode" in overlay settings. If the problem persists, switch the game from Borderless Fullscreen to Windowed, then back to Borderless Fullscreen while the app is running to re-register the window stack order. See our <a href="article-20.html" style="color:#0b6ad1;">overlay troubleshooting playbook</a> for the full diagnosis flow covering all major game engines.</p>

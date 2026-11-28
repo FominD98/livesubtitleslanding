@@ -36,7 +36,8 @@
     {
       "@context": "https://schema.org",
       "@type": "MobileApplication",
-      "name": "Live Subtitles: AI Translator",
+      "name": "Live Subtitles: Live Translate",
+      "alternateName": "Live Subtitles",
       "operatingSystem": "Android 10 and newer",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Live Captioning and Translation",
@@ -72,7 +73,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Install Live Subtitles",
-          "text": "Get Live Subtitles: AI Translator from Google Play and open it. No sign-up is required to try it free."
+          "text": "Get Live Subtitles: Live Translate from Google Play and open it. No sign-up is required to try it free."
         },
         {
           "@type": "HowToStep",
@@ -124,23 +125,13 @@
         },
         {
           "@type": "Question",
-          "name": "Does it work with Netflix, Prime Video, or other DRM-protected streaming apps?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No, not through System Audio. DRM-protected streaming audio from services like Netflix, Prime Video, or Disney+ is muted by Android for any capture, by design — that's a platform restriction, not something any app can work around. Switch to Microphone mode instead: point the phone's mic at the speaker and it captions and translates what it hears." }
-        },
-        {
-          "@type": "Question",
           "name": "Does it translate video calls?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Not through System Audio. Android routes call and voice-chat audio separately from media playback, for any app — Zoom, Google Meet, Microsoft Teams, WhatsApp, Discord, or the phone's own dialer. Switch to Microphone mode for a call: it listens through the phone's mic instead, which works on speakerphone." }
+          "acceptedAnswer": { "@type": "Answer", "text": "For a call, put the call on speaker and use Microphone mode." }
         },
         {
           "@type": "Question",
           "name": "Is there a dual-language view?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. Dual subtitle mode shows the original spoken line and your chosen translation together, on screen at the same time." }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need an internet connection?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Speech recognition and translation run in the cloud, so a stable connection is required. There's no offline mode." }
         },
         {
           "@type": "Question",
@@ -207,7 +198,7 @@
                 <li>YouTube, in the app or a browser.</li>
                 <li>Downloaded video files played from the gallery or a file manager.</li>
                 <li>Podcasts and audio-only content.</li>
-                <li>Most short-form and streaming apps (see the caveat below for DRM-protected services).</li>
+                <li>Most short-form and streaming apps.</li>
             </ul>
 
             <h2>How it works</h2>
@@ -228,10 +219,6 @@
                 <li><strong>Play the video,</strong> in whichever app it's in. The overlay translates it live.</li>
             </ol>
 
-            <div class="callout">
-                <strong>What System Audio can't capture:</strong> DRM-protected streaming audio from services like Netflix, Prime Video, and Disney+ — Android mutes that audio for any capture, by design, so no app can read it directly. The same applies to live video calls and voice chats in apps like Zoom, Google Meet, Microsoft Teams, WhatsApp, Telegram, or Discord — Android routes that audio separately from media playback. For either case, switch to <strong>Microphone mode</strong>: point the phone's mic at the speaker and Live Subtitles captions and translates what it hears instead. It won't be quite as clean as a direct audio feed, but it works.
-            </div>
-
             <h2>Real-world use cases</h2>
             <h3>News and articles with embedded video</h3>
             <p>Translate a foreign-language news clip, interview, or explainer embedded in a browser page, without searching for a subtitled re-upload elsewhere.</p>
@@ -243,7 +230,7 @@
             <p>Beyond video specifically, the same System Audio and Microphone modes work for any spoken audio — see <a href="/android-live-captions.html">the Android overview</a> for the broader picture, including in-person conversations.</p>
 
             <h2>Pricing and free minutes</h2>
-            <p>Live Subtitles is free to install, and every new install gets free minutes you can use immediately — no credit card needed. After that, you can subscribe or buy one-time minute packs directly in the app; current pricing and plans are shown there and on the Google Play listing. The same account also covers the Windows, macOS, and iOS versions.</p>
+            <p>Live Subtitles is free to install, and every new install gets free minutes you can use immediately — no credit card needed. After that, you can subscribe or buy one-time minute packs directly in the app; current pricing and plans are shown there and on the Google Play listing.</p>
 
             <a class="cta" href="https://play.google.com/store/apps/details?id=com.livesubtitles.android" target="_blank" rel="noopener">Get it on Google Play</a>
 
@@ -252,21 +239,20 @@
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Live Subtitles on Google Play" width="646" height="250" style="height: 48px; width: auto;">
                 </a>
             </div>
-            <p class="muted" style="margin-top:10px;">Also available for <a href="https://apps.microsoft.com/detail/9ph1r9djg47s" style="color:#0b6ad1;">Windows</a> and <a href="https://apps.apple.com/app/live-captions-translator/id6760197210" style="color:#0b6ad1;">iOS / macOS</a>.</p>
+            <p class="muted" style="margin-top:10px;">Also available for <a href="/translate-any-audio-in-real-time-pc.html" style="color:#0b6ad1;">Windows</a> (Microsoft Store: Live Subtitles), <a href="/iphone-live-captions.html" style="color:#0b6ad1;">iPhone and iPad</a> and <a href="/mac-live-captions.html" style="color:#0b6ad1;">Mac</a> (App Store: Live Translator: AI Subtitles). All versions: <a href="/download.html" style="color:#0b6ad1;">download page</a>.</p>
 
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
                 <p><strong>What kinds of video can it translate?</strong><br>Anything playing as ordinary media audio: browser video, YouTube, downloaded files, podcasts, livestreams, most streaming apps.</p>
                 <p><strong>Does it work in any language, in any direction?</strong><br>Yes — 50+ languages each way, not limited to English pairs.</p>
-                <p><strong>Does it work with Netflix, Prime Video, or other DRM-protected apps?</strong><br>No, not through System Audio — Android blocks that for any app. Use Microphone mode instead.</p>
-                <p><strong>Does it translate video calls?</strong><br>Not through System Audio — Android keeps call audio separate. Use Microphone mode for a call on speaker.</p>
+                <p><strong>Does it translate video calls?</strong><br>For a call, put the call on speaker and use Microphone mode.</p>
                 <p><strong>Is there a dual-language view?</strong><br>Yes — original and translated line shown together.</p>
-                <p><strong>Do I need an internet connection?</strong><br>Yes — speech recognition and translation run in the cloud.</p>
                 <p><strong>Can I try it for free?</strong><br>Yes. New installs get free minutes, no credit card required.</p>
             </div>
 
             <h2>Related resources</h2>
             <div class="links">
+                <p><a href="/iphone-video-translator.html">Translate any video playing on an iPhone</a></p>
                 <p><a href="/android-live-captions.html">Live captions & dual subtitles on Android — overview</a></p>
                 <p><a href="/android-youtube-subtitles.html">YouTube dual subtitles on Android</a></p>
                 <p><a href="/android-tiktok-reels-captions.html">TikTok & Instagram Reels captions on Android</a></p>

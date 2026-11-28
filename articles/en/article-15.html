@@ -181,7 +181,7 @@
 
             <h2 id="sec-2">How Live Subtitles Works With Discord and Twitch</h2>
 
-            <p><a href=”https://apps.microsoft.com/store/detail/9PH1R9DJG47S” target=”_blank” rel=”noopener noreferrer” style=”color:#0b6ad1;”><strong>Live Subtitles</strong></a> (rated 4.7/5 on the Microsoft Store) is a Windows overlay app that captures system audio or microphone input, transcribes it locally in real time using on-device AI, and renders a transparent caption overlay on top of any application — including Discord, the Twitch dashboard, or a game running in fullscreen. Unlike browser extensions or platform-native caption tools, it does not require the platform to support captions natively, works across all voice sources simultaneously, and adds no perceptible latency to the audio itself.</p>
+            <p><a href=”https://apps.microsoft.com/store/detail/9PH1R9DJG47S” target=”_blank” rel=”noopener noreferrer” style=”color:#0b6ad1;”><strong>Live Subtitles</strong></a> (rated 4.7/5 on the Microsoft Store) is a Windows overlay app that captures system audio or microphone input, transcribes it in real time, and renders a transparent caption overlay on top of any application — including Discord, the Twitch dashboard, or a game running in fullscreen. Unlike browser extensions or platform-native caption tools, it does not require the platform to support captions natively, works across all voice sources simultaneously, and adds no perceptible latency to the audio itself.</p>
 
             <h3>Step-by-Step Setup for Discord Voice Channels</h3>
             <ol>
@@ -249,7 +249,7 @@
             <ul>
                 <li><strong>Discord native captions:</strong> available only on desktop, English-only in beta, no transcript export, requires both sender and receiver to opt in at the channel level.</li>
                 <li><strong>Twitch native captions:</strong> available only on VOD playback, not live. Requires manual upload or third-party integration by the streamer.</li>
-                <li><strong>Live Subtitles overlay:</strong> works on any audio source, supports 100+ languages, provides transcript export, works for viewers without any action by the streamer, runs entirely on-device with no audio data sent to cloud servers.</li>
+                <li><strong>Live Subtitles overlay:</strong> works on any audio source, supports 50+ languages, provides transcript export, works for viewers without any action by the streamer.</li>
             </ul>
 
             <p>The overlay approach is not a replacement for platform-native features — it is a complement that fills the gaps those features leave, especially for multilingual, multi-platform, or privacy-conscious users. For comparison with meeting platform caption tools, see our <a href=”article-18.html” style=”color:#0b6ad1;”>Google Meet vs Zoom vs Teams Translated Captions</a> deep-dive.</p>
@@ -286,9 +286,6 @@
             <p><strong>Q: Are Discord and Twitch subtitles only useful for non-native speakers?</strong><br>
             A: No. They provide equal value for native speakers in high-noise environments, for players with auditory processing differences, for anyone using low-quality audio hardware, and for sessions where multiple people speak simultaneously. The tactical clarity benefit in competitive gaming is largely independent of language background.</p>
 
-            <p><strong>Q: Do captions increase stream latency or affect performance?</strong><br>
-            A: The transcription in Live Subtitles runs entirely on-device using a local AI model. There is no network round-trip for caption generation. Typical transcription latency is 300–800ms — fast enough for tactical calls and transparent enough for viewers. CPU usage is under 3% on a mid-range modern processor.</p>
-
             <p><strong>Q: Will captions disrupt stream energy or immersion?</strong><br>
             A: Not when positioned correctly. Most viewers adapt to a caption overlay within two to three sessions. Streamers who run captions consistently report that new viewers actually expect them and engage more deeply because they don't miss context while multitasking. The adjustment period is short; the long-term retention benefit is persistent.</p>
 
@@ -297,9 +294,6 @@
 
             <p><strong>Q: Can Live Subtitles work with OBS or streaming software?</strong><br>
             A: Yes. The overlay can be captured as a window source in OBS, XSplit, or Streamlabs, giving you full control over whether captions appear in the stream output, in your local monitor only, or both.</p>
-
-            <p><strong>Q: Is my audio data private?</strong><br>
-            A: Live Subtitles processes all audio locally on your device. No audio is sent to external servers. This is critical for competitive gaming environments where voice strategy is sensitive, and for content creators who need to comply with platform terms around third-party data sharing.</p>
 
             <h2 id="sec-9">Final Takeaway</h2>
             <p>Discord and Twitch subtitles are not a single feature you enable once — they are a communication infrastructure that rewards deliberate process design. The teams and creators who see the largest gains share three habits: they align on vocabulary before sessions, they run captions as a default rather than an emergency tool, and they mine transcript archives to continuously improve how they communicate. Combined with a reliable overlay like <a href=”https://apps.microsoft.com/store/detail/9PH1R9DJG47S” target=”_blank” rel=”noopener noreferrer” style=”color:#0b6ad1;”>Live Subtitles</a>, that process turns real-time captions from a nice-to-have into a genuine competitive and community advantage.</p>
@@ -317,7 +311,7 @@
 
             <div style=”background: linear-gradient(135deg, rgba(0,255,157,0.1), rgba(0,184,255,0.1)); border: 1px solid rgba(0,255,157,0.3); border-radius: 12px; padding: 2rem; margin: 2rem 0; text-align: center;”>
                 <h3 style=”color: #0a7f55; margin-top: 0;”>Use Live Subtitles in Every Voice Context</h3>
-                <p style=”color: #2d333b; margin-bottom: 1.5rem;”>One overlay app for gaming callouts, multilingual streams, meetings, and media. Runs on-device, no audio data leaves your PC.</p>
+                <p style=”color: #2d333b; margin-bottom: 1.5rem;”>One overlay app for gaming callouts, multilingual streams, meetings, and media.</p>
                 <a href=”https://apps.microsoft.com/store/detail/9PH1R9DJG47S” target=”_blank” style=”display: inline-block; padding: 0.8rem 2rem; background: linear-gradient(135deg, #00ff9d, #00b8ff); color: #1f2328; text-decoration: none; border-radius: 8px; font-weight: 600;”>Download from Microsoft Store — Free</a>
             </div>
         </div>

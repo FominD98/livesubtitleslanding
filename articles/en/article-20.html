@@ -152,7 +152,6 @@
             <a href="#sec-5">Step 4: Address HDR composition is…</a>
             <a href="#sec-6">Step 5: Resolve multi-monitor focu…</a>
             <a href="#sec-7">Per-cause fix reference table</a>
-            <a href="#sec-8">Anti-cheat and intentional overlay…</a>
             <a href="#sec-9">Why overlay reliability matters fo…</a>
             <a href="#sec-10">Complete recovery checklist</a>
             <a href="#sec-11">The 5 questions every bug report n…</a>
@@ -172,15 +171,15 @@
         <div itemprop="articleBody">
             <p>Nothing breaks competitive focus faster than a subtitle overlay that disappears exactly when a teammate calls a critical position. If your live-caption window is missing, flickering, or unresponsive during gameplay, random settings changes waste precious queue time. This playbook provides a structured, evidence-first diagnosis path that isolates the real root cause — rendering mode, focus ownership, overlay stack conflict, or composition pipeline — so you fix the right thing on the first attempt.</p>
 
-            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">Why "subtitles don't show in fullscreen" is almost never a subtitle bug</a></li><li><a href="#sec-2">Step 1: Verify the game's rendering mode</a></li><li><a href="#sec-3">Step 2: Enable Lock Mode to prevent focus loss</a></li><li><a href="#sec-4">Step 3: Diagnose the full overlay stack</a></li><li><a href="#sec-5">Step 4: Address HDR composition issues</a></li><li><a href="#sec-6">Step 5: Resolve multi-monitor focus issues</a></li><li><a href="#sec-7">Per-cause fix reference table</a></li><li><a href="#sec-8">Anti-cheat and intentional overlay blocks</a></li><li><a href="#sec-9">Why overlay reliability matters for ranked performance</a></li><li><a href="#sec-10">Complete recovery checklist</a></li><li><a href="#sec-11">The 5 questions every bug report needs</a></li><li><a href="#sec-12">Frequently asked questions</a></li><li><a href="#sec-13">Related resources</a></li></ol></details>
+            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">Why "subtitles don't show in fullscreen" is almost never a subtitle bug</a></li><li><a href="#sec-2">Step 1: Verify the game's rendering mode</a></li><li><a href="#sec-3">Step 2: Enable Lock Mode to prevent focus loss</a></li><li><a href="#sec-4">Step 3: Diagnose the full overlay stack</a></li><li><a href="#sec-5">Step 4: Address HDR composition issues</a></li><li><a href="#sec-6">Step 5: Resolve multi-monitor focus issues</a></li><li><a href="#sec-7">Per-cause fix reference table</a></li><li><a href="#sec-9">Why overlay reliability matters for ranked performance</a></li><li><a href="#sec-10">Complete recovery checklist</a></li><li><a href="#sec-11">The 5 questions every bug report needs</a></li><li><a href="#sec-12">Frequently asked questions</a></li><li><a href="#sec-13">Related resources</a></li></ol></details>
             <h2 id="sec-1">Why "subtitles don't show in fullscreen" is almost never a subtitle bug</h2>
             <p>When a player reports that captions are missing during a session, the instinct is to blame the subtitle engine or microphone capture. In practice, more than 80% of the cases we triage trace back to one of three causes that have nothing to do with the caption pipeline at all: <strong>exclusive swap chain rendering</strong>, <strong>HDR composition path mismatches</strong>, or <strong>third-party overlay collisions</strong>. Until each of those is ruled out, changing subtitle font size or re-authorizing microphone access makes the problem move, not disappear.</p>
-            <p>Windows uses a compositor called Desktop Window Manager (DWM) to layer windows on screen. When a game runs in <em>exclusive fullscreen</em>, it bypasses DWM entirely and writes pixels directly to the display adapter. Any application that depends on DWM layering — including the Live Subtitles overlay — becomes invisible, because DWM is not compositing the frame. Switching to <strong>Borderless Fullscreen</strong> hands composition back to DWM and restores the overlay. That is why the very first step in any diagnosis is the game's own display settings, not the subtitle application.</p>
+            <p>Windows uses a compositor called Desktop Window Manager (DWM) to layer windows on screen. When a game runs in <em>exclusive fullscreen</em>, it bypasses DWM entirely and writes pixels directly to the display adapter. Switching to <strong>Borderless Fullscreen</strong> hands composition back to DWM, which keeps the Live Subtitles overlay on screen. That is why the very first step in any diagnosis is the game's own display settings, not the subtitle application.</p>
 
             <h2 id="sec-2">Step 1: Verify the game's rendering mode</h2>
             <p>Before touching any subtitle setting, open the game's graphics or video options. Look for a "Window Mode" or "Display Mode" selector. The three values you typically encounter are:</p>
             <ul>
-                <li><strong>Exclusive Fullscreen (or "Fullscreen"):</strong> bypasses DWM, overlays invisible.</li>
+                <li><strong>Exclusive Fullscreen (or "Fullscreen"):</strong> bypasses DWM.</li>
                 <li><strong>Borderless Fullscreen (or "Borderless Window"):</strong> DWM-composited, overlays work.</li>
                 <li><strong>Windowed:</strong> DWM-composited, overlays work, but resolution scaling may differ.</li>
             </ul>
@@ -237,10 +236,6 @@
                 <li><strong>Overlay visible in menu but vanishes mid-match:</strong> disable Discord and Steam overlays — competing hook is the cause.</li>
             </ul>
 
-            <h2 id="sec-8">Anti-cheat and intentional overlay blocks</h2>
-            <p>A small subset of titles actively block compositor overlays during ranked matches as an anti-cheat measure. Games like certain ranked modes in Valorant, FACEIT-anti-cheat lobbies in CS2, and some battle-royale titles lock the swap chain specifically to prevent screen-reading tools. In these cases, no overlay application — subtitle, FPS counter, or otherwise — can display in exclusive fullscreen. This is by design, not a bug.</p>
-            <p>The practical answer: switch to Borderless Fullscreen for that specific title. The performance difference is negligible, the anti-cheat system does not block borderless mode, and your subtitle overlay functions normally. Keep a short text file (or a pinned message in your team's Discord) that lists each title and its required mode. Example entries: "Valorant ranked — Borderless required," "CS2 Premier — works in both modes since 2026-03 patch." That document is more accurate than any troubleshooting forum because it reflects your actual hardware and driver combination.</p>
-
             <h2 id="sec-9">Why overlay reliability matters for ranked performance</h2>
             <p>A subtitle overlay that works 90% of the time is objectively worse than one that fails completely and predictably. When failure is total, you adapt your communication strategy to compensate. When failure is intermittent, you keep reaching for a callout that is not there. You hesitate, miss the window, and the round is lost. The goal of this troubleshooting process is not "make it work most of the time" — it is "make it deterministic enough that you stop thinking about it and play."</p>
             <p>If you play competitively with <a href="article-21.html" style="color:#0b6ad1;">international squads using Discord voice</a>, a reliable subtitle overlay is not a convenience feature — it is the communication layer that lets players with different native languages compete as a cohesive unit without slowing down for repetition or clarification. Every second spent wondering whether a callout was spoken or missed is a second the enemy team is using. Reliable captions eliminate that uncertainty.</p>
@@ -275,8 +270,7 @@
             <h3>Does switching to Borderless Fullscreen hurt performance?</h3>
             <p>On Windows 11 with driver versions from 2024 onward, the average frame-time overhead is under 1 ms at 1440p and essentially zero at 1080p. Microsoft's "Optimizations for windowed games" feature, introduced in Windows 11 22H2, closes nearly all of the remaining latency gap. For most players, frame rates are identical between exclusive and borderless modes on modern hardware.</p>
 
-            <h3>Can I use Live Subtitles in exclusive fullscreen without switching modes?</h3>
-            <p>No. Exclusive fullscreen bypasses the Windows compositor entirely, so any application relying on DWM layering is invisible. This is a Windows architectural limitation that applies to all overlay tools, not just subtitle applications. The only way to show a DWM-based overlay in that context is to force the game out of exclusive mode.</p>
+
 
             <h3>Why does Lock Mode use Ctrl+Shift+L instead of a simpler shortcut?</h3>
             <p>The three-key chord is intentional. A two-key shortcut has a higher chance of collision with in-game key bindings, especially in games that use Ctrl or Shift as movement modifiers. The three-key combination is rare enough in default game keymaps that accidental toggling during play is effectively eliminated. You can rebind it in Live Subtitles settings if your game uses Ctrl+Shift+L for another function.</p>

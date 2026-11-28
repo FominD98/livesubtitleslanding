@@ -266,7 +266,7 @@
                         <td>Live Subtitles</td>
                         <td>OS-level + dual-language</td>
                         <td>Cross-app captions across all Windows apps; real-time translation to a second language simultaneously; 50+ language pairs</td>
-                        <td>Third-party install; Windows-focused (no native macOS build yet)</td>
+                        <td>Installed app for Windows, iPhone/iPad, Mac and Android</td>
                     </tr>
                 </tbody>
             </table>
@@ -276,10 +276,10 @@
             <p>You move between multiple apps during the day — morning standup in Teams, an afternoon of web research, an evening podcast or YouTube session. A single OS-level layer follows you through all of it. OS-level is also the correct choice for privacy-sensitive workflows: on Windows 11 and macOS, the ASR runs entirely on-device; audio never leaves your machine. This matters for healthcare professionals, legal teams, and anyone dealing with confidential conversations.</p>
 
             <h3>App-level is the right choice when</h3>
-            <p>You spend most of your day inside one platform and that platform's captions are excellent. Zoom's transcript, for instance, associates captions with speaker names from the attendee list — something no OS-level captioner can do. Teams translated captions can render a German colleague's speech as English text simultaneously, which is a killer feature for international teams. If your admin has provisioned those features, use them — they are deeply integrated and require no extra install.</p>
+            <p>You spend most of your day inside one platform and that platform's captions are excellent. Zoom's transcript, for instance, associates captions with speaker names from the attendee list — something no OS-level captioner can do. Teams translated captions can render a German colleague's speech as English text simultaneously, which is a killer feature for international teams.</p>
 
             <h3>Browser-level is the right choice when</h3>
-            <p>Your audio primarily lives in browser tabs: YouTube tutorials, web-based conference rooms, streaming video. Chrome Live Caption requires zero configuration and works immediately. For casual, browser-heavy use it is often the highest-value lowest-effort option.</p>
+            <p>Your audio primarily lives in browser tabs: YouTube tutorials, web-based conference rooms, streaming video. Chrome Live Caption requires zero configuration and works immediately.</p>
 
             <h3>A third-party cross-app layer wins when</h3>
             <p>You need something that native OS captioners do not provide: translation into a second language simultaneously displayed on screen, support for apps that have no built-in captions (Discord voice, OBS Studio, VLC, recorded lecture videos), or caption overlay pinned to a specific monitor position regardless of which app is in focus. This is the gap that <strong>Live Subtitles</strong> fills. It captions every Windows app and simultaneously translates to your chosen language — useful for language learners, ESL professionals, international meetings, and anyone whose workflow crosses multiple platforms in a single day. You can download it from the <a href="https://apps.microsoft.com/store/detail/9PH1R9DJG47S" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;" class="js-store-cta" data-os-label="1">Download free</a>
@@ -295,10 +295,6 @@
             </ul>
             <p>The consistent practical advice from these numbers: invest in audio quality before investing in a more powerful caption tool. A wired USB headset improves accuracy more reliably than upgrading between captioning services.</p>
 
-            <div style="background: rgba(255,200,0,0.07); border-left: 4px solid #ffc800; padding: 1.2rem; border-radius: 0 8px 8px 0; margin: 2rem 0;">
-                <strong style="color:#9a6700;">Note on language accuracy:</strong> Word error rates for languages other than English, Spanish, and Mandarin are substantially higher — often 15–25 percentage points worse — on most publicly available models. If your primary use case involves Hindi, Arabic, Portuguese, or another language, test each captioner's accuracy on your specific dialect before committing.
-            </div>
-
             <h2 id="sec-7">Privacy: on-device vs. cloud captioning</h2>
             <p>In 2026, the on-device vs. cloud distinction is more important than ever because live captions now process everything you say in real time. Key points:</p>
             <ul>
@@ -306,7 +302,6 @@
                 <li><strong>macOS Live Captions</strong> on Apple Silicon is fully on-device. Intel Macs fall back to iCloud processing, which means audio leaves the device.</li>
                 <li><strong>Android Live Caption</strong> (on Pixel) is on-device.</li>
                 <li><strong>App-level captions (Zoom, Teams, Meet)</strong> process audio on the vendor's cloud infrastructure. Check your organization's data processing agreements.</li>
-                <li><strong>Live Subtitles</strong> uses on-device ASR for the source-language recognition step; the translation step involves a secure API call.</li>
             </ul>
             <p>For HIPAA-covered entities or organizations with strict data residency requirements, confirm the vendor's data processing agreement before deploying any cloud-based captioner in meetings that include protected information.</p>
 

@@ -193,7 +193,7 @@
                     <tr><td>Android Live Caption</td><td>Niveau OS (d'abord sur Pixel)</td><td>Sous-titre tout audio du téléphone, sur l'appareil</td><td>Mobile uniquement ; inadapté aux flux de travail sur ordinateur</td></tr>
                     <tr><td>Chrome Live Caption</td><td>Niveau navigateur</td><td>Fonctionne sur tout onglet diffusant de l'audio ; s'exécute localement</td><td>Limité à l'onglet ; anglais seul dans de nombreuses régions</td></tr>
                     <tr><td>Sous-titres Zoom / Teams / Meet</td><td>Niveau app</td><td>Meilleur étiquetage des locuteurs et contexte de réunion</td><td>La couverture et la politique d'admin diffèrent selon la plateforme</td></tr>
-                    <tr><td>Live Subtitles</td><td>Niveau OS + bilingue</td><td>Sous-titres inter-apps plus traduction en temps réel ; fonctionne dans les apps Windows et macOS</td><td>Installation tierce requise ; non pré-intégré au système</td></tr>
+                    <tr><td>Live Subtitles</td><td>Niveau OS + bilingue</td><td>Sous-titres inter-apps plus traduction en temps réel ; fonctionne dans les apps Windows et macOS</td><td>Application pour Windows, iPhone/iPad, Mac et Android</td></tr>
                 </tbody>
             </table>
             <p>Pour aller plus loin sur les sous-titres traduits propres aux plateformes de visioconférence, comparez les approches dans notre analyse <a href="article-18.html" style="color:#0b6ad1;">Google Meet vs Zoom vs Teams : sous-titres traduits en 2026</a>, ou consultez directement la page dédiée aux <a href="/fr/zoom-live-captions.html" style="color:#0b6ad1;">sous-titres en direct sur Zoom</a>.</p>
@@ -204,35 +204,27 @@
 
             <h2 id="sec-5">Quand chaque couche l'emporte</h2>
             <h3>Le niveau OS gagne quand…</h3>
-            <p>Vous passez d'une application à l'autre au fil de la journée — réunion le matin, Netflix à midi, podcast l'après-midi. Une seule couche OS vous suit partout, sans avoir à reconfigurer chaque application. Les usages sensibles à la confidentialité privilégient également le niveau OS, car l'audio ne quitte jamais l'appareil lorsque le moteur s'exécute localement.</p>
+            <p>Vous passez d'une application à l'autre au fil de la journée — réunion le matin, Netflix à midi, podcast l'après-midi. Une seule couche OS vous suit partout, sans avoir à reconfigurer chaque application.</p>
             <h3>Le niveau application gagne quand…</h3>
             <p>Vous restez dans une seule plateforme de réunion toute la journée, vous avez besoin d'étiquettes de locuteurs portant les noms de la liste des participants, ou votre administrateur a déployé des sous-titres traduits directement dans Teams, Meet ou Zoom. Les sous-titres natifs épousent alors parfaitement l'interface de la plateforme et bénéficient de son contexte de réunion.</p>
             <h3>Le niveau navigateur gagne quand…</h3>
-            <p>La plus grande partie de votre audio vit dans des onglets : tutoriels YouTube, réunions web, lecteurs en ligne. Chrome Live Caption sous-titre n'importe quel onglet sans installation supplémentaire, ce qui en fait l'option la plus rapide à activer pour un usage centré sur le web.</p>
+            <p>La plus grande partie de votre audio vit dans des onglets : tutoriels YouTube, réunions web, lecteurs en ligne. Chrome Live Caption sous-titre n'importe quel onglet.</p>
             <h3>La couche tierce inter-apps gagne quand…</h3>
             <p>Vous avez besoin de <strong>traduction</strong> en plus du sous-titrage (les solutions natives OS restent le plus souvent monolingues), d'un affichage bilingue pour apprendre une langue, ou de sous-titres sur des plateformes qui n'en proposent aucun : chat vocal Discord, flux OBS, fichiers vidéo enregistrés. C'est précisément la lacune que comble l'application <strong>Live Subtitles</strong>, en superposant des sous-titres traduits à n'importe quelle source audio.</p>
 
             <h2 id="sec-6">Liste de vérification pour la configuration</h2>
             <ol>
                 <li>Identifiez votre contexte dominant : ordinateur de bureau, mobile, navigateur ou application précise.</li>
-                <li>Essayez d'abord les sous-titres natifs du système — ils sont gratuits et ne demandent aucune installation.</li>
                 <li>Si vous avez besoin de traduction ou d'une couverture multi-applications, ajoutez une couche tierce.</li>
                 <li>Évitez d'empiler deux couches de sous-titres dans le même contexte : elles se désynchronisent visuellement et fatiguent l'œil.</li>
             </ol>
 
-            <div style="background: rgba(0,184,255,0.08); border-left: 4px solid #0b6ad1; padding: 1.2rem; border-radius: 0 8px 8px 0; margin: 2rem 0;">
-                <p style="margin:0;"><strong style="color:#0b6ad1;">Conseil :</strong> avant une réunion importante, faites un test de 30 secondes avec votre source audio réelle. La précision affichée par un moteur sur de l'audio propre n'est pas représentative d'une salle bruyante avec plusieurs intervenants.</p>
-            </div>
-
             <h2 id="sec-7">Idées reçues sur les sous-titres en direct en 2026</h2>
             <ul>
-                <li><strong>« Les sous-titres IA sont exacts à 99 % » :</strong> uniquement sur un audio de studio impeccable. Dans de vraies réunions avec chevauchements de voix, la précision se situe entre 75 et 90 %, quel que soit le fournisseur.</li>
-                <li><strong>« Les sous-titres en direct nécessitent Internet » :</strong> ce n'est plus vrai. La plupart des moteurs de sous-titrage au niveau OS en 2026 s'exécutent sur l'appareil, sans connexion.</li>
                 <li><strong>« Sous-titres en direct et sous-titres classiques, c'est pareil » :</strong> les sous-titres classiques sont des traductions de dialogues pré-rédigées ; les sous-titres en direct sont générés par l'IA et incluent les changements de locuteur et certains repères sonores.</li>
             </ul>
 
             <h2 id="sec-8">Questions fréquentes</h2>
-            <p><strong>Les sous-titres en direct fonctionnent-ils hors ligne ?</strong><br>Les sous-titres au niveau OS sur Windows 11, macOS et Android récent sont traités sur l'appareil et fonctionnent donc sans connexion. Les sous-titres au niveau application nécessitent généralement un serveur. Vérifiez la documentation de chaque fournisseur.</p>
             <p><strong>Puis-je obtenir des sous-titres en direct dans deux langues à la fois ?</strong><br>Les sous-titres natifs du système sont en général uniquement dans la langue source. L'affichage bilingue requiert une couche tierce comme Live Subtitles.</p>
             <p><strong>Les sous-titres en direct vont-ils remplacer les sous-titres classiques ?</strong><br>Pour l'audio en direct, oui ; pour le cinéma et la télévision préenregistrés, non — les sous-titres scriptés battent encore l'ASR sur le plan du soin éditorial et de la qualité.</p>
 

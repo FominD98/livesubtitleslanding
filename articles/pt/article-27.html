@@ -191,7 +191,7 @@
                     <tr><td>Twitch Closed Captions nativas</td><td>Apenas player Twitch</td><td>Integrado ao Twitch, visível para espectadores que ativam CC; funciona no player mobile</td><td>Requer fluxo CEA-608/708; nem todos os encoders suportam; cobertura linguística limitada</td></tr>
                     <tr><td>Legendas automáticas YouTube Live</td><td>Apenas player YouTube</td><td>Grátis, autoativadas em muitos idiomas, persistem no VOD</td><td>Latência de 5–15 s; podem cair em fala rápida</td></tr>
                     <tr><td>Overlay OBS + fonte de legendas IA</td><td>Queimadas na saída do stream</td><td>Legendas persistem independentemente da plataforma; mesma legenda na tela de cada espectador; controle total de estilo</td><td>Legendas permanentes na gravação; espectador não pode desativar</td></tr>
-                    <tr><td>Live Subtitles (janela overlay de desktop)</td><td>Na sua tela, capturável pelo OBS</td><td>Legendas de áudio do sistema + tradução; captura jogo + voz; entre plataformas</td><td>Você deve capturar a janela explicitamente no OBS para compartilhar</td></tr>
+                    <tr><td>Live Subtitles (janela overlay de desktop)</td><td>Na sua tela, capturável pelo OBS</td><td>Legendas de áudio do sistema + tradução; captura jogo + voz; entre plataformas</td><td>Capturada no OBS como fonte de Captura de Janela e posicionada na cena</td></tr>
                 </tbody>
             </table>
 
@@ -227,7 +227,6 @@
             <p>A maioria dos problemas de legendas ao vivo não vem do modelo de IA, e sim de pequenos erros de configuração que só aparecem ao vivo. Os três mais frequentes:</p>
             <ul>
                 <li><strong>Sobreposição com o HUD:</strong> bem no momento decisivo, a legenda cobre o kill feed, o minimapa ou a barra de vida. Posicione o texto fora das zonas permanentes do HUD de cada jogo — o que muda de título para título, daí a importância de testar antes.</li>
-                <li><strong>Deriva de latência em streams longos:</strong> após mais de três horas, alguns legendadores de IA começam a atrasar progressivamente em relação ao áudio. Em maratonas, reinicie a ferramenta de legendas a cada duas horas para zerar o acúmulo.</li>
                 <li><strong>Setup só-microfone captando áudio do jogo:</strong> acontece quando a interface de áudio devolve o mix para a entrada (loopback). Verifique nas configurações de áudio do OBS que a fonte do microfone é exclusiva e não inclui o áudio do desktop.</li>
                 <li><strong>Texto rápido demais para ler:</strong> legendas que trocam a cada palavra cansam. Prefira ferramentas que mantêm uma ou duas linhas estáveis por alguns segundos antes de rolar.</li>
             </ul>
@@ -238,7 +237,6 @@
 
             <h2 id="sec-7">Perguntas frequentes</h2>
             <p><strong>Os espectadores do Twitch veem as legendas automaticamente?</strong><br>Apenas se o seu encoder enviar um fluxo de legendas CEA-608/708 E o espectador ativar o CC no player. Como nem todo encoder suporta isso e poucos viewers clicam para ligar, a maioria dos streamers prefere o overlay queimado no OBS, que aparece para todos sem nenhuma ação.</p>
-            <p><strong>As legendas prejudicam o desempenho do stream?</strong><br>A legendagem roda na CPU ou na GPU. Em sistemas modernos, o custo costuma ficar abaixo de 5% de CPU. Com orçamento de codificação apertado, use um modelo de ASR menor ou descarregue o processamento para uma segunda máquina dedicada.</p>
             <p><strong>Posso legendar um stream em duas línguas ao mesmo tempo?</strong><br>Sim, com uma camada de legendagem de desktop que suporte idioma de origem + idioma de destino. Basta queimar as legendas bilíngues no OBS para alcançar uma audiência global. Para entender melhor como funciona a geração automática, leia nosso artigo sobre <a href="article-25.html" style="color:#0b6ad1;">como funcionam as legendas com IA</a>.</p>
             <p><strong>Vale mais a pena legenda nativa da plataforma ou overlay próprio?</strong><br>Para alcance máximo e controle de estilo, o overlay no OBS vence. Para acessibilidade no player mobile e persistência no VOD sem trabalho extra, as legendas nativas do YouTube Live ajudam. Muitos streamers profissionais usam os dois em conjunto.</p>
 

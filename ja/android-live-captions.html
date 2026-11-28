@@ -31,6 +31,11 @@
     <link rel="alternate" hreflang="pt" href="https://live-subtitles.com/pt/android-live-captions.html" />
     <link rel="alternate" hreflang="pl" href="https://live-subtitles.com/pl/android-live-captions.html" />
     <link rel="alternate" hreflang="nl" href="https://live-subtitles.com/nl/android-live-captions.html" />
+    <link rel="alternate" hreflang="ar" href="https://live-subtitles.com/ar/android-live-captions.html" />
+    <link rel="alternate" hreflang="hi" href="https://live-subtitles.com/hi/android-live-captions.html" />
+    <link rel="alternate" hreflang="tr" href="https://live-subtitles.com/tr/android-live-captions.html" />
+    <link rel="alternate" hreflang="uk" href="https://live-subtitles.com/uk/android-live-captions.html" />
+    <link rel="alternate" hreflang="zh" href="https://live-subtitles.com/zh/android-live-captions.html" />
     <meta property="og:type" content="website">
     <meta property="og:title" content="Android向けライブ字幕とデュアル字幕 — AI翻訳アプリ | Live Subtitles">
     <meta property="og:description" content="あらゆるAndroidアプリの上にAIライブ字幕とバイリンガル字幕を表示。50以上の言語、システム音声またはマイク、無料でお試し。">
@@ -46,7 +51,8 @@
     {
       "@context": "https://schema.org",
       "@type": "MobileApplication",
-      "name": "Live Subtitles: AI Translator",
+      "name": "Live Subtitles: 音声翻訳・字幕",
+      "alternateName": ["Live Subtitles", "Live Subtitles: Live Translate"],
       "operatingSystem": "Android 10 以降",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Live Captioning and Translation",
@@ -82,7 +88,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Live Subtitlesをインストール",
-          "text": "Google Playから「Live Subtitles: AI Translator」を入手して開きます。無料で試すのにサインアップは不要です。"
+          "text": "Google Playから「Live Subtitles: 音声翻訳・字幕」を入手して開きます。無料で試すのにサインアップは不要です。"
         },
         {
           "@type": "HowToStep",
@@ -94,7 +100,7 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "音声ソースを選択",
-          "text": "端末が再生している音声（動画、配信、ポッドキャスト、ゲームなど）を字幕化するには「システム音声」、部屋での会話を字幕化・翻訳するには「マイク」を選択します。通話や音声チャットもマイクの対象です。Androidの仕様上、システム音声モードは通話の音声を読み取れないためです。システム音声は毎セッション、Android標準の画面/音声キャプチャ確認を一度求めます — これはLive Subtitlesではなく、Androidからの確認です。"
+          "text": "端末が再生している音声（動画、配信、ポッドキャスト、ゲームなど）を字幕化するには「システム音声」、部屋での会話を字幕化・翻訳するには「マイク」を選択します。通話はスピーカーにしてマイクを選びます。システム音声は毎セッション、Android標準の画面/音声キャプチャ確認を一度求めます — これはLive Subtitlesではなく、Androidからの確認です。"
         },
         {
           "@type": "HowToStep",
@@ -134,18 +140,8 @@
         },
         {
           "@type": "Question",
-          "name": "インターネット接続は必要ですか？",
-          "acceptedAnswer": { "@type": "Answer", "text": "はい。音声認識と翻訳はクラウド上で実行されるため、安定したモバイルデータまたはWi-Fi接続が必要です。オフラインモードはありません。" }
-        },
-        {
-          "@type": "Question",
-          "name": "Netflix、Prime Videoなどのストリーミングアプリでも使えますか？",
-          "acceptedAnswer": { "@type": "Answer", "text": "システム音声モードはYouTube、ブラウザ、ゲーム、ポッドキャスト、ライブ配信などほとんどのアプリの音声をキャプチャできます。Netflix、Prime Video、Disney+などのDRM保護されたストリーミング音声は、設計上Androidによりキャプチャ時にミュートされるため、システム音声モードでは読み取れません。これらのアプリにはマイクモードに切り替えてください。端末のマイクがスピーカーの音を拾い、Live Subtitlesがそれを字幕化・翻訳します。" }
-        },
-        {
-          "@type": "Question",
           "name": "WhatsApp、Zoom、Teams、通常の電話の通話は翻訳できますか？",
-          "acceptedAnswer": { "@type": "Answer", "text": "システム音声モードでは翻訳できません。Androidは通話や音声チャットの音声をメディア再生とは別に扱うため、通常の電話であっても、WhatsApp、Telegram、Zoom、Google Meet、Microsoft Teams、Discordなどのアプリ経由の通話であっても、システム音声モードはそれを読み取れません。通話にはマイクモードに切り替え、代わりに端末のマイクで聞き取らせてください。" }
+          "acceptedAnswer": { "@type": "Answer", "text": "通話をスピーカーにして、マイクモードに切り替えてください。端末のマイクが音を拾い、Live Subtitlesが字幕化・翻訳します。" }
         },
         {
           "@type": "Question",
@@ -166,11 +162,6 @@
           "@type": "Question",
           "name": "使用中にAndroidが通知を表示するのはなぜですか？",
           "acceptedAnswer": { "@type": "Answer", "text": "バックグラウンドでの音声キャプチャはフォアグラウンドサービスを通じてのみ許可されており、Androidはそれが実行中である間、常時通知を表示します。これは標準的なAndroidの表示であり、追加の録音が行われていることを示すものではありません。" }
-        },
-        {
-          "@type": "Question",
-          "name": "話者を区別できますか？",
-          "acceptedAnswer": { "@type": "Answer", "text": "いいえ。Live Subtitlesは原文の発話とその翻訳を表示しますが、話者をラベル付けしたり区別したりはしません。" }
         }
       ]
     }
@@ -241,7 +232,7 @@
             <p>オーバーレイ許可を与えると、字幕はいま操作している画面の上に表示され続けます。YouTube、配信、ゲームの間を切り替えても、字幕は表示されたまま、ドラッグやリサイズも可能です。</p>
 
             <h3>2つの音声キャプチャ方法</h3>
-            <p><strong>システム音声</strong>は、Androidの画面/音声キャプチャAPIを通じて端末が再生しているもの（動画、ゲーム、ポッドキャスト、ライブ配信）を読み取ります。通話や音声チャットは読み取れません。通常の電話であっても、WhatsApp、Zoom、Google Meet、Microsoft Teams、Discordなどのアプリ経由の通話であっても、Androidはその音声をメディア再生とは意図的に区別して扱うためです。<strong>マイク</strong>モードはこのケースに対応します — 端末のマイクで音を拾い、スピーカー通話、対面会話、レッスン、言語の異なるガイドの説明などに使えます。</p>
+            <p><strong>システム音声</strong>は、Androidの画面/音声キャプチャAPIを通じて端末が再生しているもの（動画、ゲーム、ポッドキャスト、ライブ配信）を読み取ります。<strong>マイク</strong>モードは端末のマイクで音を拾い、スピーカー通話、対面会話、レッスン、言語の異なるガイドの説明などに使えます。</p>
 
             <h3>デュアル字幕、50以上の言語</h3>
             <p>原文の発話行と選択した翻訳行を画面上に同時に表示し、翻訳された瞬間に原文の文言が失われることがありません。実際の意味を追うのにも、言語を自然に学んでいくのにも役立ちます。</p>
@@ -257,10 +248,6 @@
                 <li><strong>言語を選んで開始します。</strong> 話されている言語（または自動検出）と翻訳先の言語を選び、デュアル字幕をオンにすると、オーバーレイが表示されます。</li>
             </ol>
 
-            <div class="callout">
-                <strong>システム音声が取得できないもの：</strong>WhatsApp、Telegram、Zoom、Google Meet、Microsoft Teams、Discord、端末標準の電話アプリなどでの通話・音声チャットです。Androidは通話音声をメディア再生とは別経路で処理するため、システム音声モードでは読み取れません。Netflix、Prime Video、Disney+などのDRM保護されたストリーミング音声も同様です。どちらの場合もマイクモードに切り替え、端末をスピーカー（または話している相手）に向けてください。Live Subtitlesが代わりに聞き取った内容を字幕化・翻訳します。
-            </div>
-
             <h2>Android標準の字幕機能とLive Subtitlesの比較</h2>
             <table class="cmp">
                 <thead>
@@ -272,7 +259,6 @@
                     <tr><td>対面でのライブ会話の字幕化</td><td class="no">非搭載</td><td class="yes">マイクモード</td></tr>
                     <tr><td>あらゆるアプリの上でオーバーレイ動作</td><td class="yes">あり</td><td class="yes">あり</td></tr>
                     <tr><td>フォント・色・不透明度・位置のカスタマイズ</td><td class="no">限定的</td><td class="yes">完全にカスタマイズ可能</td></tr>
-                    <tr><td>インターネット必須</td><td class="yes">不要 — 端末内処理</td><td class="no">必要 — クラウドでの音声認識と翻訳</td></tr>
                 </tbody>
             </table>
 
@@ -294,11 +280,10 @@
                 <li><strong>オーバーレイ許可は事前に一度与えておく</strong> — アプリは自動的に求めますが、先に設定で手動許可しておけばセッション途中の余分な手順を避けられます。</li>
                 <li><strong>話されている言語が分かっている場合は明示的に指定する</strong> — 自動検出は少し時間がかかり、近い言語同士を取り違えることがあります。</li>
                 <li><strong>バックグラウンドのフォアグラウンドサービスを強く制限する端末（一部メーカーのAndroidカスタマイズで多い）では、アプリをバッテリー最適化の対象から外す</strong> — セッションが途中で切れるのを防げます。</li>
-                <li><strong>DRM保護されたストリーミングアプリにはシステム音声の代わりにマイクモードを使う</strong> — それらの音声は直接キャプチャできないためです。</li>
             </ul>
 
             <h2>価格と無料で始める方法</h2>
-            <p>Live Subtitlesのインストールは無料で、新規インストールはすぐに使える無料の分数が付与されます — クレジットカードは不要です。その後はアプリ内で直接サブスクリプションや分数パックを購入できます。現在の価格とプランはアプリ内およびGoogle Playの商品ページに表示されます。同じアカウントでWindows、macOS、iOS版もカバーされます。</p>
+            <p>Live Subtitlesのインストールは無料で、新規インストールはすぐに使える無料の分数が付与されます — クレジットカードは不要です。その後はアプリ内で直接サブスクリプションや分数パックを購入できます。現在の価格とプランはアプリ内およびGoogle Playの商品ページに表示されます。</p>
 
             <a class="cta" href="https://play.google.com/store/apps/details?id=com.livesubtitles.android" target="_blank" rel="noopener">Google Playで入手</a>
 
@@ -307,20 +292,17 @@
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google PlayでLive Subtitlesを入手" width="646" height="250" style="height: 48px; width: auto;">
                 </a>
             </div>
-            <p class="muted" style="margin-top:10px;"><a href="https://apps.microsoft.com/detail/9ph1r9djg47s" style="color:#0b6ad1;">Windows</a>版と<a href="https://apps.apple.com/app/live-captions-translator/id6760197210" style="color:#0b6ad1;">iOS / macOS</a>版も利用可能です。</p>
+            <p class="muted" style="margin-top:10px;"><a href="/translate-any-audio-in-real-time-pc.html" style="color:#0b6ad1;">Windows</a>（Microsoft Store: Live Subtitles）、<a href="/ja/iphone-live-captions.html" style="color:#0b6ad1;">iPhoneとiPad</a>、<a href="/mac-live-captions.html" style="color:#0b6ad1;">Mac</a>（App Store: Live Translator: AI Subtitles）でも利用できます。すべてのバージョン: <a href="/ja/download.html" style="color:#0b6ad1;">ダウンロードページ</a>。</p>
 
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
                 <p><strong>他のアプリの上に字幕を表示する許可はどう与えますか？</strong><br>Live Subtitlesはセッションを初めて開始する際に「他のアプリの上に表示」の許可画面を自動的に開きます。トグルをオンにするだけです。Androidの設定 &gt; アプリ &gt; Live Subtitles &gt; 他のアプリの上に表示 からも手動で設定できます（表記は端末メーカーにより多少異なります）。</p>
                 <p><strong>対応しているAndroidのバージョンと端末は？</strong><br>Android 10（APIレベル29）以降、どのメーカーの端末でも対応しています。使用しているオーバーレイと音声キャプチャのAPIは標準のAndroid APIで、特定メーカー固有の機能ではありません。</p>
-                <p><strong>インターネット接続は必要ですか？</strong><br>はい。音声認識と翻訳はクラウドで実行されるため、安定した接続が必要です。オフラインモードはありません。</p>
-                <p><strong>Netflix、Prime Videoなどのストリーミングアプリでも使えますか？</strong><br>システム音声モードはYouTube、ブラウザ、ゲーム、ポッドキャスト、ライブ配信などほとんどのアプリをキャプチャできます。Netflix、Prime Video、Disney+などのDRM保護された音声は、設計上Androidによりキャプチャ時にミュートされます。これらのサービスにはマイクモードに切り替え、端末をスピーカーに向けてください。</p>
-                <p><strong>WhatsApp、Zoom、Teams、通常の電話の通話は翻訳できますか？</strong><br>システム音声モードでは翻訳できません。Androidは通話や音声チャットの音声をメディア再生とは別に扱うため、通常の電話でもWhatsApp、Telegram、Zoom、Google Meet、Microsoft Teams、Discord経由の通話でも、システム音声モードは読み取れません。マイクモードに切り替えて、端末のマイクで聞き取らせてください。</p>
+                <p><strong>WhatsApp、Zoom、Teams、通常の電話の通話は翻訳できますか？</strong><br>通話をスピーカーにして、マイクモードに切り替えてください。端末のマイクが音を拾い、Live Subtitlesが字幕化・翻訳します。</p>
                 <p><strong>対面でのライブ会話を字幕化できますか？</strong><br>はい — マイクモードが部屋での会話を文字起こしして翻訳します。旅行中や、スピーカー通話、言語の異なる相手との会話に便利です。</p>
                 <p><strong>何言語に対応していますか？</strong><br>翻訳は50以上の言語に対応し、デュアル字幕で原文と翻訳文を同時に表示します。</p>
                 <p><strong>無料で試せますか？</strong><br>はい。新規インストールはクレジットカード不要の無料の分数が付与されます。サブスクリプションや分数パックは、その後アプリ内およびGoogle Playの商品ページから購入できます。</p>
                 <p><strong>使用中にAndroidが通知を表示するのはなぜですか？</strong><br>バックグラウンドでの音声キャプチャはフォアグラウンドサービスを通じてのみ許可され、Androidは実行中常に通知を表示します。これは標準的な表示であり、追加の録音を示すものではありません。</p>
-                <p><strong>話者を区別できますか？</strong><br>いいえ。原文の発話とその翻訳を表示しますが、個々の話者をラベル付けすることはありません。</p>
             </div>
 
             <h2>関連リソース</h2>

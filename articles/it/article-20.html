@@ -147,7 +147,6 @@
             <a href="#sec-7">Ricette di correzione per ogni causa</a>
             <a href="#sec-8">Checklist rapida di ripristino</a>
             <a href="#sec-9">Le 5 domande da porre in ogni segn…</a>
-            <a href="#sec-10">Quando la cosa giusta da fare è "n…</a>
             <a href="#sec-11">Quando serve un'escalation</a>
             <a href="#sec-12">Perché conta per le prestazioni in…</a>
             <a href="#sec-13">Modelli per documentare i problemi…</a>
@@ -166,7 +165,7 @@
         <div itemprop="articleBody">
             <p>Quando l'overlay dei sottotitoli diventa instabile mentre giochi, applicare correzioni a caso fa solo perdere tempo. Questo manuale operativo propone un ordine di diagnosi preciso per isolare la causa reale: modalità di rendering, modalità di interazione o disallineamento del flusso di lavoro. L'obiettivo non è "farlo funzionare quasi sempre", ma renderlo abbastanza prevedibile da poterlo dimenticare durante la partita.</p>
 
-            <details class="toc-mobile"><summary>Indice</summary><ol><li><a href="#sec-1">Perché "i sottotitoli non compaiono in fullscreen" è raramente un bug dei sottotitoli</a></li><li><a href="#sec-2">Passo 1: verifica per prima cosa la modalità di rendering</a></li><li><a href="#sec-3">Passo 2: convalida il comportamento della modalità di blocco/gioco</a></li><li><a href="#sec-4">Passo 3: controlla layout e densità dei sottotitoli</a></li><li><a href="#sec-5">Passo 4: allinea il formato di comunicazione del team</a></li><li><a href="#sec-6">Ordine diagnostico che fa risparmiare tempo</a></li><li><a href="#sec-7">Ricette di correzione per ogni causa</a></li><li><a href="#sec-8">Checklist rapida di ripristino</a></li><li><a href="#sec-9">Le 5 domande da porre in ogni segnalazione di bug</a></li><li><a href="#sec-10">Quando la cosa giusta da fare è "non fare nulla"</a></li><li><a href="#sec-11">Quando serve un'escalation</a></li><li><a href="#sec-12">Perché conta per le prestazioni in classificata</a></li><li><a href="#sec-13">Modelli per documentare i problemi ricorrenti</a></li><li><a href="#sec-14">Risorse correlate</a></li></ol></details>
+            <details class="toc-mobile"><summary>Indice</summary><ol><li><a href="#sec-1">Perché "i sottotitoli non compaiono in fullscreen" è raramente un bug dei sottotitoli</a></li><li><a href="#sec-2">Passo 1: verifica per prima cosa la modalità di rendering</a></li><li><a href="#sec-3">Passo 2: convalida il comportamento della modalità di blocco/gioco</a></li><li><a href="#sec-4">Passo 3: controlla layout e densità dei sottotitoli</a></li><li><a href="#sec-5">Passo 4: allinea il formato di comunicazione del team</a></li><li><a href="#sec-6">Ordine diagnostico che fa risparmiare tempo</a></li><li><a href="#sec-7">Ricette di correzione per ogni causa</a></li><li><a href="#sec-8">Checklist rapida di ripristino</a></li><li><a href="#sec-9">Le 5 domande da porre in ogni segnalazione di bug</a></li><li><a href="#sec-11">Quando serve un'escalation</a></li><li><a href="#sec-12">Perché conta per le prestazioni in classificata</a></li><li><a href="#sec-13">Modelli per documentare i problemi ricorrenti</a></li><li><a href="#sec-14">Risorse correlate</a></li></ol></details>
             <h2 id="sec-1">Perché "i sottotitoli non compaiono in fullscreen" è raramente un bug dei sottotitoli</h2>
             <p>Quando un giocatore segnala che i sottotitoli mancano durante la sessione, l'istinto è incolpare il motore dei sottotitoli. Nella pratica, oltre l'80% dei casi che analizziamo si riconduce a una di tre cause che non hanno nulla a che vedere con la pipeline delle didascalie: <strong>il rendering tramite swap chain esclusiva</strong>, <strong>il percorso di composizione HDR</strong> oppure <strong>i conflitti con overlay di terze parti</strong>. Finché non escludi questi fattori, cambiare le impostazioni dei sottotitoli sposta il problema, non lo elimina.</p>
 
@@ -231,10 +230,6 @@
                 <li>Il bug era presente subito all'avvio o dopo un cambio di finestra?</li>
             </ol>
             <p>Senza queste risposte stai tirando a indovinare. Con esse, la causa è di solito evidente in meno di cinque minuti.</p>
-
-            <h2 id="sec-10">Quando la cosa giusta da fare è "non fare nulla"</h2>
-            <p>Un piccolo gruppo di titoli blocca volutamente gli overlay del compositore durante i controlli anti-cheat. È il caso di alcune modalità classificate che bloccano la swap chain per impedire trucchi basati sulla cattura dello schermo. In quei giochi nessuno stack di sottotitoli verrà mostrato in fullscreen esclusivo. La risposta onesta è: usa la modalità senza bordi per quel titolo specifico e accetta il trascurabile compromesso sulle prestazioni.</p>
-
             <h2 id="sec-11">Quando serve un'escalation</h2>
             <p>Se l'overlay resta nascosto in titoli specifici, documenta il gioco esatto, la modalità API e il percorso di visualizzazione. Questo aiuta a distinguere i vincoli di rendering propri del titolo dai problemi generici di configurazione dei sottotitoli, evitando di rifare gli stessi test a ogni partita.</p>
 

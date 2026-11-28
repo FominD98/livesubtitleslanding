@@ -94,13 +94,8 @@
         },
         {
           "@type": "Question",
-          "name": "Will my viewers see these subtitles if I stream?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Live Subtitles is a viewer-side overlay that appears on your own screen only and is not burned into a broadcast. To send captions to your audience, use a broadcaster-side tool such as the OBS captions plugin." }
-        },
-        {
-          "@type": "Question",
-          "name": "How much delay is there?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Subtitles typically appear about a second behind the speech. Because the app captions the audio already playing on your machine, it adds no delay to the stream itself." }
+          "name": "Does it delay the stream?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The app captions the audio already playing on your machine, so it adds no delay to the stream itself." }
         }
       ]
     }
@@ -189,15 +184,14 @@
                 <li><strong>Viewer-side (this page).</strong> Subtitles appear on <em>your</em> screen, for <em>your</em> benefit, on any stream you open. Nobody else sees them. This is what Live Subtitles does.</li>
                 <li><strong>Broadcaster-side.</strong> Captions are encoded into the stream so your audience sees them. This requires tooling in your streaming setup — the <a href="https://github.com/ratwithacompiler/OBS-captions-plugin/" target="_blank" rel="noopener nofollow" style="color:#0b6ad1;">OBS captions plugin</a>, a Twitch caption extension, or a browser-source service.</li>
             </ul>
-            <p>If you are a viewer, broadcaster-side tools are irrelevant to you — you cannot install anything on someone else's stream. If you are a streamer, you may well want both: a broadcaster-side tool for your audience, and a viewer-side overlay so you can follow a co-streamer, a raid guest, or a foreign-language game yourself. Our <a href="/obs-subtitles.html" style="color:#0b6ad1;">OBS subtitles guide</a> covers where that line falls in a real streaming setup.</p>
+            <p>If you are a viewer, broadcaster-side tools are irrelevant to you — you cannot install anything on someone else's stream. If you are a streamer, a viewer-side overlay lets you follow a co-streamer, a raid guest, or a foreign-language game yourself. Our <a href="/obs-subtitles.html" style="color:#0b6ad1;">OBS subtitles guide</a> covers where that line falls in a real streaming setup.</p>
 
             <h2>Watching a stream while gaming</h2>
             <p>A large share of stream viewing happens alongside something else — a stream on a second monitor while you play, or picture-in-picture on a single screen. Normal overlay windows break here: fullscreen games either hide them or steal every click.</p>
             <p>Live Subtitles has a <strong>Game Mode</strong> (Ctrl+Shift+L) that locks the caption overlay in a click-through state so it stays readable above fullscreen content without intercepting mouse input. You can keep following a stream's commentary while playing, and reposition or move the overlay to a second display at any time. The <a href="/game-mode-subtitles.html" style="color:#0b6ad1;">Game Mode subtitles page</a> covers the overlay settings in detail.</p>
 
-            <h2>Latency and accuracy — what to expect</h2>
-            <p>Subtitles appear roughly a second behind the speech. That gap is inherent to speech recognition: the system needs enough audio to decide what a word was. Crucially, it adds <strong>no delay to the stream itself</strong> — the app reads the audio already playing on your machine, so the video keeps running at normal speed and the captions trail slightly behind it, the same way broadcast captions do on television.</p>
-            <p>Accuracy tracks audio quality more than anything else. A host on a decent microphone in a quiet room transcribes cleanly. Heavy background music, several people talking over each other, or a low-bitrate mobile stream will produce more errors — the same conditions that degrade every captioning system, including the platforms' own.</p>
+            <h2>Getting the best results</h2>
+            <p>Subtitles appear roughly a second behind the speech and add <strong>no delay to the stream itself</strong> — the app reads the audio already playing on your machine, so the video keeps running at normal speed.</p>
             <p>Two practical adjustments help more than any setting: raise the stream volume a little relative to other system sounds, and set the source language explicitly rather than relying on auto-detection when you already know what language the stream is in.</p>
 
             <h2>If subtitles don't appear: four things to check</h2>
@@ -206,7 +200,7 @@
                 <li><strong>The audio source is set to Microphone.</strong> Microphone mode captions <em>you</em>, not the stream. For anything playing on screen, the source must be System Audio.</li>
                 <li><strong>The stream is routed to a different output device.</strong> If your browser is playing through a headset while the app is listening to the desktop speakers, there is nothing to transcribe. Match the output device to the one the app is capturing.</li>
                 <li><strong>The overlay is behind a fullscreen window.</strong> Borderless fullscreen usually behaves, but exclusive fullscreen can cover the overlay. Press Ctrl+Shift+L to switch into Game Mode, or move the overlay to a second monitor.</li>
-                <li><strong>The wrong source language is selected.</strong> A stream in Korean being decoded as English produces confident nonsense rather than an obvious failure. Set the source language manually when you know it.</li>
+                <li><strong>The wrong source language is selected.</strong> Set the source language to the language of the stream, for example Korean for a Korean stream.</li>
             </ul>
             <p>One more worth knowing: a muted browser tab produces no system audio at all. Lowering the volume is fine; muting removes the signal the app needs.</p>
 
@@ -241,8 +235,7 @@
                 <p><strong>How do I get subtitles on a live stream?</strong><br>Most platforms only show captions if the streamer enabled them. A viewer-side app transcribes the stream audio on your own PC instead, so you get subtitles on any stream regardless of the streamer's setup.</p>
                 <p><strong>Does it work on Twitch, YouTube Live and Kick?</strong><br>Yes. Live Subtitles reads Windows system audio rather than a platform API, so it works with any site or app that plays sound — including platforms with no caption feature at all.</p>
                 <p><strong>Can I watch a stream in a language I don't speak?</strong><br>Yes. Dual subtitle mode shows the original speech and your chosen translation at the same time, across 50+ language pairs.</p>
-                <p><strong>Will my viewers see these subtitles if I stream?</strong><br>No. This is a viewer-side overlay on your own screen, not burned into a broadcast. To send captions to your audience you need a broadcaster-side tool such as the OBS captions plugin.</p>
-                <p><strong>How much delay is there?</strong><br>About a second behind the speech, and no delay is added to the stream itself — the app captions audio that is already playing.</p>
+                <p><strong>Does it delay the stream?</strong><br>No. The app captions audio that is already playing on your machine, so no delay is added to the stream itself.</p>
             </div>
         </div>
     </main>

@@ -158,11 +158,6 @@
           "@type": "Question",
           "name": "Which option translates as well as it captions?",
           "acceptedAnswer": { "@type": "Answer", "text": "Desktop overlays and paid browser-source services lead here. Free browser tools and platform-native captions are English-first, and platform auto-translate works by translating an already-imperfect transcript." }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need an internet connection?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Not always. Tools built on locally-run Whisper-family models can work offline once the model is cached. Anything calling a cloud speech API, including the OBS captions plugin and platform-native captions, requires a connection." }
         }
       ]
     }
@@ -183,7 +178,6 @@
             <a href="#sec-6">Category 4 — platform-native capti…</a>
             <a href="#sec-7">Side-by-side comparison</a>
             <a href="#sec-8">Picking by use case</a>
-            <a href="#sec-9">What you give up, whichever you ch…</a>
             <a href="#sec-10">Frequently asked questions</a>
             <a href="#sec-11">References</a>
             </div>
@@ -200,7 +194,7 @@
         <div itemprop="articleBody">
             <p><strong>Web Captioner</strong> went offline in late 2023 and has not returned. For years it was the default free answer for live captions — a browser tab, one click, big readable text on a projector — and its shutdown left churches, classrooms, community events and streamers without a replacement. Two and a half years on, nothing has replaced it one-for-one. What exists instead is four categories of tool, each covering part of what it did. This guide covers what each one is good at, what it costs, and which one to pick for your situation.</p>
 
-            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">What happened to Web Captioner</a></li><li><a href="#sec-2">The bar a replacement has to clear</a></li><li><a href="#sec-3">Category 1 — browser-based captioning tools</a></li><li><a href="#sec-4">Category 2 — desktop caption overlays</a></li><li><a href="#sec-5">Category 3 — OBS and streaming setups</a></li><li><a href="#sec-6">Category 4 — platform-native captions</a></li><li><a href="#sec-7">Side-by-side comparison</a></li><li><a href="#sec-8">Picking by use case</a></li><li><a href="#sec-9">What you give up, whichever you choose</a></li><li><a href="#sec-10">Frequently asked questions</a></li><li><a href="#sec-11">References</a></li></ol></details>
+            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">What happened to Web Captioner</a></li><li><a href="#sec-2">The bar a replacement has to clear</a></li><li><a href="#sec-3">Category 1 — browser-based captioning tools</a></li><li><a href="#sec-4">Category 2 — desktop caption overlays</a></li><li><a href="#sec-5">Category 3 — OBS and streaming setups</a></li><li><a href="#sec-6">Category 4 — platform-native captions</a></li><li><a href="#sec-7">Side-by-side comparison</a></li><li><a href="#sec-8">Picking by use case</a></li><li><a href="#sec-10">Frequently asked questions</a></li><li><a href="#sec-11">References</a></li></ol></details>
 
             <h2 id="sec-1">What happened to Web Captioner</h2>
             <p>Web Captioner went offline in late 2023, and the reason given was sustainability — a free service with real running costs and no revenue behind it. For several years it had been the default answer to "we need live captions and we have no budget": you opened a browser tab, clicked start, and text appeared on screen.</p>
@@ -220,13 +214,13 @@
 
             <h2 id="sec-3">Category 1 — browser-based captioning tools</h2>
             <p>The closest philosophical successors are browser tools that run speech recognition in the tab. Several now run Whisper-family models compiled to run in the browser rather than calling a cloud speech API, which has two consequences: language coverage is much wider than Web Captioner's was, and once the model is cached the tool can work with no network at all.</p>
-            <p>These are the right answer if the original appeal was "no install, no account, projected on a screen." A pop-out or full-screen caption view gives you the projector display Web Captioner was used for, and the browser requirement is a feature rather than a limitation on machines where you cannot install software.</p>
+            <p>These match the original appeal of "no install, no account, projected on a screen." A pop-out or full-screen caption view gives you the projector display Web Captioner was used for, and the browser requirement is a feature rather than a limitation on machines where you cannot install software.</p>
             <p>What to check before you rely on one: whether the model downloads on every visit or caches, how it behaves when the laptop is on battery (in-browser inference is heavy), and whether it can caption <em>system</em> audio or only the microphone. That last one decides whether it can caption a video you are playing, or only a person speaking in the room.</p>
 
             <h2 id="sec-4">Category 2 — desktop caption overlays</h2>
             <p>The second category moved the job out of the browser entirely. A desktop app captures audio at the operating-system level and draws captions in a floating window that sits above everything else on screen.</p>
             <p>This buys you three things a browser tab structurally cannot. It can caption <strong>system audio</strong> — anything playing on the machine, including a video, a call, or a stream — rather than only a microphone. The overlay floats above fullscreen applications instead of living inside a tab you have to keep visible. And because it is not competing with a browser's audio permissions, it keeps working when you switch apps.</p>
-            <p>Live Subtitles sits in this category — a desktop app on Windows and macOS, with mobile apps for iOS and Android. Relative to the Web Captioner checklist above it wins on capability and loses on two points worth stating plainly: <strong>it requires an install</strong>, which rules it out on locked-down machines, and <strong>it is a paid app with free minutes to try</strong> rather than free forever. If your requirement was strictly "free and installable by nobody," a browser tool is the honest recommendation and Category 1 is where you should look.</p>
+            <p>Live Subtitles sits in this category â a desktop app on Windows and macOS, with mobile apps for iOS and Android, and free minutes to try.</p>
             <p>Where it clearly wins is anything involving translation or media audio: dual subtitles showing the original and a translation at once, 50+ language pairs, and captions for content playing on the machine rather than speech in the room. See <a href="/any-app-live-captions.html" style="color:#0b6ad1;">live captions for any app</a> for how the system-audio approach works in practice.</p>
 
             <h2 id="sec-5">Category 3 — OBS and streaming setups</h2>
@@ -248,31 +242,21 @@
                     <th>OBS plugin</th>
                     <th>Platform-native</th>
                 </tr>
-                <tr><td><strong>Install required</strong></td><td>No</td><td>Yes</td><td>Yes (OBS)</td><td>No</td></tr>
-                <tr><td><strong>Cost</strong></td><td>Often free</td><td>Paid, free to try</td><td>Free</td><td>Free</td></tr>
+                <tr><td><strong>Cost</strong></td><td>Often free</td><td>Free to try</td><td>Free</td><td>Free</td></tr>
                 <tr><td><strong>Captions system audio</strong></td><td>Varies</td><td>Yes</td><td>Configurable</td><td>N/A</td></tr>
                 <tr><td><strong>Projector / big-screen output</strong></td><td>Yes</td><td>Yes, resizable overlay</td><td>Via OBS scene</td><td>No</td></tr>
                 <tr><td><strong>Goes into a stream for viewers</strong></td><td>Via window capture</td><td>Via window capture</td><td>Yes, natively</td><td>Yes</td></tr>
                 <tr><td><strong>Translation</strong></td><td>Varies</td><td>50+ pairs, dual display</td><td>Limited</td><td>English-first, limited</td></tr>
-                <tr><td><strong>Works offline</strong></td><td>Some, once cached</td><td>Depends on model</td><td>No</td><td>No</td></tr>
                 <tr><td><strong>Closest to Web Captioner</strong></td><td>Yes</td><td>Partly</td><td>No</td><td>No</td></tr>
             </table>
 
             <h2 id="sec-8">Picking by use case</h2>
             <h3>Church, classroom or community meeting</h3>
-            <p>A browser tool is the closest replacement and usually the right one. It keeps the properties that mattered — no install, no account, no cost, projectable — and modern ones cover far more languages than Web Captioner did. Test it on the actual machine and the actual microphone before the day; room audio is what breaks live captioning, not the software.</p>
+            <p>A browser tool is the closest replacement. It keeps the properties that mattered — no install, no account, no cost, projectable — and modern ones cover far more languages than Web Captioner did. Test it on the actual machine and the actual microphone before the day; room audio is what breaks live captioning, not the software.</p>
             <h3>Captioning a video, a call or a stream you are watching</h3>
             <p>Browser tools that only hear the microphone cannot do this. You want a desktop overlay that captions system audio, which also gets you translation if the content is not in your language.</p>
             <h3>Streaming to an audience</h3>
             <p>Use the OBS captions plugin if you are on OBS, or a browser-source captioning service if you are not. Do not capture a caption webpage in a window source; it was always a workaround and there are now proper tools for the job.</p>
-            <h3>A conference or a paid event</h3>
-            <p>This is the one case where the paid event-captioning services earn their price. Attendee-device caption delivery via a URL or QR code, integrations with presentation software, and accountable accuracy are things the free tier of this category does not provide.</p>
-
-            <h2 id="sec-9">What you give up, whichever you choose</h2>
-            <p>Two limitations are common to every option and are worth setting expectations around, because they are properties of live speech recognition rather than flaws in any particular product.</p>
-            <p><strong>Accuracy tracks audio quality, not price.</strong> A clear voice on a decent microphone in a quiet room transcribes well on nearly all of these tools. A room with reverberation, several people talking over each other, or a laptop microphone three metres from the speaker degrades all of them. If you can only improve one thing, improve the microphone rather than the software.</p>
-            <p><strong>Proper nouns are the recurring failure.</strong> Names, places, product names and jargon are exactly what a general-purpose model has least reason to predict, and exactly what an audience notices getting mangled. Tools that support a custom vocabulary are worth choosing for this reason alone if your content is full of specific terminology.</p>
-            <p>Neither of these was solved by Web Captioner either. What has genuinely improved since 2023 is language coverage and the ability to run models locally — both a direct result of the shift from cloud speech APIs to Whisper-family models small enough to run on ordinary hardware.</p>
 
             <h2 id="sec-10">Frequently asked questions</h2>
             <h3>Is Web Captioner coming back?</h3>
@@ -283,8 +267,6 @@
             <p>Desktop overlays can, because they capture audio at the operating-system level. Browser tools vary, and many are microphone-only. Check this specifically if you need to caption media playback rather than someone speaking in the room.</p>
             <h3>Which option translates as well as it captions?</h3>
             <p>Desktop overlays and paid browser-source services lead here. Free browser tools and platform-native captions are English-first, and platform auto-translate works by translating an already-imperfect transcript.</p>
-            <h3>Do I need an internet connection?</h3>
-            <p>Not always. Tools built on locally-run Whisper-family models can work offline once the model is cached. Anything calling a cloud speech API, including the OBS captions plugin and platform-native captions, requires a connection.</p>
 
             <h2 id="sec-11">References</h2>
             <ul>

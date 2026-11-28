@@ -148,7 +148,6 @@
             <a href="#sec-4">Das 3-Schichten-Modell: rendern, i…</a>
             <a href="#sec-5">Team-Workflow zur Verbesserung der…</a>
             <a href="#sec-6">Genre-Basiswerte, die ab Tag eins …</a>
-            <a href="#sec-7">Sichtbarkeitsgrenzen, die Sie klar…</a>
             <a href="#sec-8">Pre-Queue-Checkliste (90 Sekunden,…</a>
             <a href="#sec-9">Typische Drift-Muster und wie Sie …</a>
             <a href="#sec-10">Wichtige KPIs zur Verfolgung</a>
@@ -171,7 +170,7 @@
         <div itemprop="articleBody">
             <p>In Ranked-Matches verlieren Teams selten, weil Untertitel "schlecht" aussehen. Sie verlieren, weil die Kommunikation instabil ist: versehentliche Overlay-Interaktionen, unklare schnelle Callouts und fehlender Kontext im mehrsprachigen Voice-Chat. Dieser Leitfaden konzentriert sich auf eine zuverlässige Einrichtung von <strong>Game-Mode-Untertiteln</strong>, die auch in der Clutch-Situation hält. Es geht weniger um Optik und mehr darum, dass der Overlay im entscheidenden Moment nicht im Weg steht.</p>
 
-            <details class="toc-mobile"><summary>Inhalt</summary><ol><li><a href="#sec-1">Kernprinzip: Stabilität vor visuellen Tweaks</a></li><li><a href="#sec-2">Empfohlene Basiskonfiguration</a></li><li><a href="#sec-3">Warum die meisten Spieler nie ein stabiles Setup erreichen</a></li><li><a href="#sec-4">Das 3-Schichten-Modell: rendern, interagieren, kommunizieren</a></li><li><a href="#sec-5">Team-Workflow zur Verbesserung der Callout-Qualität</a></li><li><a href="#sec-6">Genre-Basiswerte, die ab Tag eins funktionieren</a></li><li><a href="#sec-7">Sichtbarkeitsgrenzen, die Sie klar kommunizieren sollten</a></li><li><a href="#sec-8">Pre-Queue-Checkliste (90 Sekunden, bevor Sie auf Spielen klicken)</a></li><li><a href="#sec-9">Typische Drift-Muster und wie Sie sie verhindern</a></li><li><a href="#sec-10">Wichtige KPIs zur Verfolgung</a></li><li><a href="#sec-11">Was Ranked-Spieler nach dem Wechsel auf ein eingefrorenes Setup berichten</a></li><li><a href="#sec-12">Sonderfall: Streamen und Ranked gleichzeitig</a></li><li><a href="#sec-13">Wenn das Match trotz perfekter Untertitel chaotisch bleibt</a></li><li><a href="#sec-14">Mit der Live-Subtitles-App starten</a></li><li><a href="#sec-15">Verwandte Ressourcen</a></li></ol></details>
+            <details class="toc-mobile"><summary>Inhalt</summary><ol><li><a href="#sec-1">Kernprinzip: Stabilität vor visuellen Tweaks</a></li><li><a href="#sec-2">Empfohlene Basiskonfiguration</a></li><li><a href="#sec-3">Warum die meisten Spieler nie ein stabiles Setup erreichen</a></li><li><a href="#sec-4">Das 3-Schichten-Modell: rendern, interagieren, kommunizieren</a></li><li><a href="#sec-5">Team-Workflow zur Verbesserung der Callout-Qualität</a></li><li><a href="#sec-6">Genre-Basiswerte, die ab Tag eins funktionieren</a></li><li><a href="#sec-8">Pre-Queue-Checkliste (90 Sekunden, bevor Sie auf Spielen klicken)</a></li><li><a href="#sec-9">Typische Drift-Muster und wie Sie sie verhindern</a></li><li><a href="#sec-10">Wichtige KPIs zur Verfolgung</a></li><li><a href="#sec-11">Was Ranked-Spieler nach dem Wechsel auf ein eingefrorenes Setup berichten</a></li><li><a href="#sec-12">Sonderfall: Streamen und Ranked gleichzeitig</a></li><li><a href="#sec-13">Wenn das Match trotz perfekter Untertitel chaotisch bleibt</a></li><li><a href="#sec-14">Mit der Live-Subtitles-App starten</a></li><li><a href="#sec-15">Verwandte Ressourcen</a></li></ol></details>
             <h2 id="sec-1">Kernprinzip: Stabilität vor visuellen Tweaks</h2>
             <p>Der Schriftstil ist weniger wichtig als das Interaktionsverhalten. Wenn das Overlay in einem Clutch-Moment die Aufmerksamkeit abzieht oder den Fokus stiehlt, scheitert das gesamte System – unabhängig davon, wie schön der Untertitel aussieht. Priorisieren Sie deshalb in dieser Reihenfolge: zuverlässiges Lock-Verhalten, klare Hotkey-Steuerung und vorhersehbares Fullscreen-Rendering. Erst danach lohnt es sich, an Schriftgröße, Farbe und Position zu feilen.</p>
 
@@ -191,7 +190,7 @@
             <p>Um Game-Mode-Probleme schnell zu diagnostizieren, trennen Sie den Overlay-Stack in drei unabhängige Schichten. Jede Schicht scheitert aus einem anderen Grund und wird an einem anderen Punkt behoben.</p>
 
             <h3>Schicht 1: Render-Pfad</h3>
-            <p>Ob Ihr Untertitelfenster überhaupt sichtbar ist, hängt vom Anzeigemodus des Spiels ab. <strong>Exklusiver Vollbildmodus</strong> verwendet eine dedizierte Swap-Chain und blendet Desktop-Compositor-Oberflächen aus – deshalb "verlieren" manche Titel das Overlay genau im Clutch. Wechseln Sie zu <strong>Borderless Fullscreen</strong>, damit der Compositor die Kontrolle behält. Unter Windows 11 bleibt so zusätzlich Auto HDR aktiv, ohne dass die Overlay-Sichtbarkeit leidet.</p>
+            <p>Starten Sie das Spiel im <strong>Borderless Fullscreen</strong>, damit der Compositor die Kontrolle behält und das Overlay im Clutch sichtbar bleibt. Unter Windows 11 bleibt so zusätzlich Auto HDR aktiv, ohne dass die Overlay-Sichtbarkeit leidet.</p>
 
             <h3>Schicht 2: Interaktions-Pfad</h3>
             <p>Ist das Overlay sichtbar, stiehlt aber versehentlich den Fokus, landen Ihre Mausklicks im Untertitelfenster statt im Spiel. Der über <strong>Ctrl+Shift+L</strong> umgeschaltete Lock/Game Mode macht das Overlay durchklickbar: Eingabe-Events werden an das Spiel durchgereicht, das Overlay rendert weiter, und Sie verlieren beim Peek nie den Tab.</p>
@@ -239,9 +238,6 @@
                     <tr><td><strong>MMO-Raid</strong> (WoW, FFXIV)</td><td>Borderless Fullscreen</td><td>Oben rechts, nahe den Party-Frames</td><td>3,5&nbsp;s</td></tr>
                 </tbody>
             </table>
-
-            <h2 id="sec-7">Sichtbarkeitsgrenzen, die Sie klar kommunizieren sollten</h2>
-            <p>Einige exklusive Fullscreen-Renderingpfade können Desktop-Overlays ausblenden. Das ist eine Beschränkung des Rendering-Pfads und nicht immer ein Fehler der Untertitel-Engine. Für operative Zuverlässigkeit nutzen Sie nach Möglichkeit Borderless Fullscreen und erklären dem Squad vorab, dass ein verschwindendes Overlay in der Regel am Anzeigemodus liegt – nicht am Tool.</p>
 
             <h2 id="sec-8">Pre-Queue-Checkliste (90 Sekunden, bevor Sie auf Spielen klicken)</h2>
             <ol>

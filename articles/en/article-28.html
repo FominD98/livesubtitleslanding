@@ -147,7 +147,7 @@
         {
           "@type": "Question",
           "name": "Can I get captions on a stream that has no captions?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, but only from your side. A viewer-side app transcribes the audio playing on your own machine, so it works regardless of what the streamer has or has not set up." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. A viewer-side app transcribes the audio playing on your own machine, so it works regardless of what the streamer has or has not set up." }
         },
         {
           "@type": "Question",
@@ -245,7 +245,7 @@
                 <li>It handles translation for the viewer rather than the broadcaster, across 50+ language pairs, with the original and the translation shown at the same time.</li>
                 <li>It has a click-through Game Mode, so captions stay readable over a fullscreen game if you watch a stream while playing.</li>
             </ul>
-            <p>The equally important limitation: <strong>your viewers will never see these captions if you are the one streaming.</strong> A viewer-side overlay solves a viewer's problem. If you want your audience captioned, you need one of Options 1-3. Many streamers end up running both — a broadcaster-side tool for the audience, and a viewer-side overlay so they can follow a foreign-language co-streamer or game themselves.</p>
+            <p>Many streamers run both — a broadcaster-side tool for the audience, and a viewer-side overlay so they can follow a foreign-language co-streamer or game themselves.</p>
 
             <h2 id="sec-6">Side-by-side comparison</h2>
             <table>
@@ -259,19 +259,19 @@
                 <tr><td><strong>Who installs it</strong></td><td>Streamer</td><td>Streamer</td><td>Streamer</td><td>Viewer</td></tr>
                 <tr><td><strong>Delivery route</strong></td><td>Native CC track</td><td>Extension overlay</td><td>Burned into video</td><td>Overlay on your own screen</td></tr>
                 <tr><td><strong>Viewers can toggle off</strong></td><td>Yes</td><td>Yes</td><td>No</td><td>N/A — only you see it</td></tr>
-                <tr><td><strong>Survives into the VOD</strong></td><td>Yes</td><td>No</td><td>Yes, permanently</td><td>No</td></tr>
+                <tr><td><strong>Survives into the VOD</strong></td><td>Yes</td><td>No</td><td>Yes, permanently</td><td>N/A — only you see it</td></tr>
                 <tr><td><strong>Works in Twitch mobile apps</strong></td><td>Yes</td><td>Yes</td><td>Yes</td><td>Desktop and mobile app, viewer-side</td></tr>
                 <tr><td><strong>Encoder requirement</strong></td><td>OBS only, not Streamlabs</td><td>Any</td><td>Any with browser sources</td><td>None</td></tr>
                 <tr><td><strong>Translation</strong></td><td>Limited</td><td>Few languages, Bits-gated</td><td>Broad</td><td>50+ pairs, dual display</td></tr>
                 <tr><td><strong>Works on channels with no setup</strong></td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
-                <tr><td><strong>Typical cost</strong></td><td>Free</td><td>Free; viewers pay Bits for translation</td><td>Subscription</td><td>Paid app, free to try</td></tr>
+                <tr><td><strong>Typical cost</strong></td><td>Free</td><td>Free; viewers pay Bits for translation</td><td>Subscription</td><td>Free to try</td></tr>
             </table>
 
             <h2 id="sec-7">Which option actually fits your situation</h2>
             <h3>You are a viewer</h3>
             <p>Options 1-3 are not available to you in any meaningful sense — you would be waiting for thousands of individual streamers to each set something up. A viewer-side app is the only route that works across the channels you actually watch. If your reason for wanting captions is that the stream is in a language you do not speak, this is doubly true, since broadcaster-side translation is rare and narrow.</p>
             <h3>You stream on OBS to an English-speaking audience</h3>
-            <p>Use the OBS captions plugin. It is free, it takes about ten minutes to set up, it uses the native caption track so viewers keep control, and the captions survive into your VODs and clips. There is little reason to pay for anything else at this stage.</p>
+            <p>Use the OBS captions plugin. It is free, it takes about ten minutes to set up, it uses the native caption track so viewers keep control, and the captions survive into your VODs and clips.</p>
             <h3>You stream on Streamlabs, XSplit or Twitch Studio</h3>
             <p>The OBS plugin is unavailable, so Stream Closed Captioner is the natural default — it runs on Twitch's side and does not care about your encoder. Accept that your VODs will be uncaptioned.</p>
             <h3>You have a genuinely multilingual audience</h3>
@@ -288,7 +288,7 @@
             <h3>Does Twitch have automatic captions?</h3>
             <p>No. Twitch has no first-party automatic captioning. It supports a closed-caption track that broadcaster software can fill, but the platform will not generate captions for you the way YouTube Live does.</p>
             <h3>Can I get captions on a stream that has no captions?</h3>
-            <p>Yes, but only from your side. A viewer-side app transcribes the audio playing on your own machine, so it works regardless of what the streamer has or has not set up.</p>
+            <p>Yes. A viewer-side app transcribes the audio playing on your own machine, so it works regardless of what the streamer has or has not set up.</p>
             <h3>Will captions show up in my VOD?</h3>
             <p>Only with the native caption track (OBS captions plugin) or burned-in captions from a browser source. Extension overlays are rendered by the Twitch player at watch time and are not part of the recorded video.</p>
             <h3>Do captions work in the Twitch mobile app?</h3>

@@ -145,7 +145,7 @@
             <a href="#sec-1">Core principle: stability over vis…</a>
             <a href="#sec-2">Recommended baseline setup</a>
             <a href="#sec-3">Team workflow that improves callou…</a>
-            <a href="#sec-4">Visibility limits you should commu…</a>
+
             <a href="#sec-5">KPIs worth tracking</a>
             <a href="#sec-6">Why most players never reach a sta…</a>
             <a href="#sec-7">The 3-layer mental model: render, …</a>
@@ -170,7 +170,7 @@
         <div itemprop="articleBody">
             <p>In ranked matches, players do not lose rounds because subtitles are "bad." They lose because communication is unstable: accidental overlay interactions, unclear fast callouts, and missed context in multilingual voice chat. This guide focuses on reliable <strong>Game Mode subtitles</strong> setup.</p>
 
-            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">Core principle: stability over visual tweaks</a></li><li><a href="#sec-2">Recommended baseline setup</a></li><li><a href="#sec-3">Team workflow that improves callout quality</a></li><li><a href="#sec-4">Visibility limits you should communicate clearly</a></li><li><a href="#sec-5">KPIs worth tracking</a></li><li><a href="#sec-6">Why most players never reach a stable competitive subtitle setup</a></li><li><a href="#sec-7">The 3-layer mental model: render, interact, communicate</a></li><li><a href="#sec-8">Per-genre baseline that works on day one</a></li><li><a href="#sec-9">Pre-queue checklist (90 seconds before clicking Play)</a></li><li><a href="#sec-10">Common configuration drift patterns and how to prevent them</a></li><li><a href="#sec-11">What ranked players say after switching to a frozen setup</a></li><li><a href="#sec-12">Edge case: streamers and ranked at the same time</a></li><li><a href="#sec-13">If your match still feels chaotic with subtitles working perfectly</a></li><li><a href="#sec-14">Related resources</a></li></ol></details>
+            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">Core principle: stability over visual tweaks</a></li><li><a href="#sec-2">Recommended baseline setup</a></li><li><a href="#sec-3">Team workflow that improves callout quality</a></li><li><a href="#sec-5">KPIs worth tracking</a></li><li><a href="#sec-6">Why most players never reach a stable competitive subtitle setup</a></li><li><a href="#sec-7">The 3-layer mental model: render, interact, communicate</a></li><li><a href="#sec-8">Per-genre baseline that works on day one</a></li><li><a href="#sec-9">Pre-queue checklist (90 seconds before clicking Play)</a></li><li><a href="#sec-10">Common configuration drift patterns and how to prevent them</a></li><li><a href="#sec-11">What ranked players say after switching to a frozen setup</a></li><li><a href="#sec-12">Edge case: streamers and ranked at the same time</a></li><li><a href="#sec-13">If your match still feels chaotic with subtitles working perfectly</a></li><li><a href="#sec-14">Related resources</a></li></ol></details>
             <h2 id="sec-1">Core principle: stability over visual tweaks</h2>
             <p>Font style matters less than interaction behavior. If the overlay can steal attention in a clutch moment, the system fails. Prioritize lock behavior, clear hotkey control, and predictable fullscreen rendering.</p>
 
@@ -205,8 +205,6 @@
                 <li>Pin an updated team glossary in Discord.</li>
             </ul>
 
-            <h2 id="sec-4">Visibility limits you should communicate clearly</h2>
-            <p>Some exclusive fullscreen rendering paths can hide desktop overlays. This is a rendering path constraint, not always a subtitle engine bug. For operational reliability, use borderless fullscreen when possible.</p>
 
             <h2 id="sec-5">KPIs worth tracking</h2>
             <ul>
@@ -223,7 +221,7 @@
             <p>To diagnose Game Mode quickly, separate the overlay stack into three independent layers. Each layer fails for a different reason and is fixed in a different place.</p>
 
             <h3>Layer 1: Render path</h3>
-            <p>Whether your subtitle window is visible at all depends on the game's display mode. <strong>Exclusive fullscreen</strong> uses a dedicated swap chain that hides desktop compositor surfaces; this is why some titles "lose" the subtitle overlay during clutches. Switch to <strong>Borderless Fullscreen</strong> (sometimes labeled "Fullscreen Windowed") to keep the compositor in charge. On Windows 11, this also unlocks Auto HDR for the game without sacrificing overlay visibility.</p>
+            <p>Run the game in <strong>Borderless Fullscreen</strong> (sometimes labeled "Fullscreen Windowed") to keep the compositor in charge and the subtitle window on screen. On Windows 11, this also unlocks Auto HDR for the game without sacrificing overlay visibility.</p>
 
             <h3>Layer 2: Interaction path</h3>
             <p>If the overlay is visible but accidentally steals focus, your mouse clicks land on the subtitle window instead of the game. Lock/Game Mode toggled via <strong>Ctrl+Shift+L</strong> makes the overlay pass-through: input events propagate to the game, the overlay still renders, and you never lose tab during a peek.</p>

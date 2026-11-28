@@ -199,9 +199,9 @@
 
             <h2 id="sec-3">Auswahl nach Stream-Typ</h2>
             <h3>Just Chatting / IRL Streamer</h3>
-            <p>Nutzen Sie Nur-Mikro-Untertitelung mit einem OBS-Overlay. Hier sind eine Latenz unter 1,5 s und die Genauigkeit auf Ihrer spezifischen Stimme entscheidend — letztere verbessert sich spürbar, sobald das Modell nach einigen Sitzungen ein Sprachprofil von Ihnen aufgebaut hat. Twitch-natives CC ist ein ordentlicher Fallback, kostet Sie aber die Styling-Kontrolle und die freie Positionierung. Bei IRL-Streams im Freien lohnt sich zusätzlich ein Richtmikrofon, damit Wind und Umgebungslärm die Erkennung nicht stören.</p>
+            <p>Nutzen Sie Nur-Mikro-Untertitelung mit einem OBS-Overlay. Hier sind eine Latenz unter 1,5 s und die Genauigkeit auf Ihrer spezifischen Stimme entscheidend — letztere verbessert sich spürbar, sobald das Modell nach einigen Sitzungen ein Sprachprofil von Ihnen aufgebaut hat. Bei IRL-Streams im Freien lohnt sich zusätzlich ein Richtmikrofon, damit Wind und Umgebungslärm die Erkennung nicht stören.</p>
             <h3>Vielfältige Gaming-Streamer</h3>
-            <p>Lassen Sie die Untertitelung auf dem System-Audio laufen, damit Game-Dialoge automatisch mit untertitelt werden. Verriegeln Sie die Untertitel-Box in einer Ecke, die weder Ihren Webcam-Frame noch das Spiel-HUD überlappt — die untere Bildmitte über dem Chat-Bereich hat sich bewährt. Testen Sie vor dem Live-Gang mindestens drei verschiedene Game-Genres, denn der Audio-Mix variiert stark: ein ruhiges Adventure klingt völlig anders als ein Shooter mit dauerhaften Soundeffekten, die das Erkennungsmodell verwirren können.</p>
+            <p>Lassen Sie die Untertitelung auf dem System-Audio laufen, damit Game-Dialoge automatisch mit untertitelt werden. Verriegeln Sie die Untertitel-Box in einer Ecke, die weder Ihren Webcam-Frame noch das Spiel-HUD überlappt — die untere Bildmitte über dem Chat-Bereich hat sich bewährt. Testen Sie vor dem Live-Gang mindestens drei verschiedene Game-Genres, denn der Audio-Mix variiert je nach Genre.</p>
             <h3>Mehrsprachige / internationale Zielgruppen</h3>
             <p>Setzen Sie auf einen Desktop-Untertitel-Layer, der die Übersetzung parallel zur Quellsprache anzeigt. Brennen Sie die zweisprachigen Untertitel direkt in OBS ein, damit Zuschauer aus jeder Region sie ohne CC-Toggle lesen können. So erschließen Sie sich Märkte, die Sie sonst nie erreicht hätten — ein deutschsprachiger Stream wird mit englischer Live-Übersetzung schlagartig für ein weltweites Publikum zugänglich. Die Mechanik der Echtzeit-Übersetzung erklärt unser Artikel <a href="article-23.html" style="color:#0b6ad1;">zu Sprachübersetzungs-Apps</a>.</p>
 
@@ -228,7 +228,6 @@
             <h2 id="sec-6">Häufige Streamer-Untertitel-Fallen</h2>
             <ul>
                 <li><strong>Untertitel-Überlappung mit dem HUD:</strong> Genau in dem Moment, in dem ein Clutch passiert, blockieren die Untertitel den Kill-Feed oder die Minimap. Platzieren Sie die Untertitel außerhalb der permanenten HUD-Zonen des jeweiligen Spiels.</li>
-                <li><strong>Latenz-Drift über lange Streams:</strong> Nach mehr als drei Stunden geraten manche KI-Untertitler zunehmend hinter das Audio zurück. Starten Sie das Untertitel-Tool bei Marathon-Streams etwa alle zwei Stunden neu — am besten während einer ohnehin eingeplanten Pause.</li>
                 <li><strong>Nur-Mikro-Setup erfasst trotzdem Game-Audio:</strong> Das passiert, wenn Ihr Audio-Interface das Signal zurückmischt (Monitoring-Loopback). Prüfen Sie in den OBS-Audio-Einstellungen, dass die Mikro-Quelle exklusiv ist.</li>
                 <li><strong>Übersetzung ohne Quelltext:</strong> Wenn Sie nur die übersetzte Spur einblenden und sie hängt, verstehen weder Sie noch Ihre Zuschauer, was schiefging. Lassen Sie bei zweisprachigen Streams immer auch die Quellsprache mitlaufen.</li>
             </ul>

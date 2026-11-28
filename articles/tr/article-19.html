@@ -140,7 +140,6 @@
             <a href="#sec-1">Temel ilke: görsel ince ayar değil…</a>
             <a href="#sec-2">Önerilen başlangıç kurulumu</a>
             <a href="#sec-3">Callout kalitesini artıran takım i…</a>
-            <a href="#sec-4">Açıkça aktarmanız gereken görünürl…</a>
             <a href="#sec-5">Takip etmeye değer KPI'lar</a>
             <a href="#sec-6">Çoğu oyuncu neden istikrarlı bir r…</a>
             <a href="#sec-7">3 katmanlı zihinsel model: render,…</a>
@@ -165,7 +164,7 @@
         <div itemprop="articleBody">
             <p>Dereceli maçlarda oyuncular, altyazılar "kötü" olduğu için round kaybetmez. Asıl kaybın nedeni iletişimin istikrarsız olmasıdır: yanlışlıkla overlay ile etkileşime girmek, hızlı calloutların net anlaşılmaması ve çok dilli sesli sohbette bağlamın kaçırılması. Bu rehber, rekabetçi ortamda güvenilir bir <strong>Game Mode altyazı</strong> kurulumuna odaklanır. Amaç, altyazıyı maçın bir parçası haline getirip ekranda bir dikkat dağıtıcıya dönüşmesini engellemektir.</p>
 
-            <details class="toc-mobile"><summary>İçindekiler</summary><ol><li><a href="#sec-1">Temel ilke: görsel ince ayar değil, istikrar</a></li><li><a href="#sec-2">Önerilen başlangıç kurulumu</a></li><li><a href="#sec-3">Callout kalitesini artıran takım iş akışı</a></li><li><a href="#sec-4">Açıkça aktarmanız gereken görünürlük sınırları</a></li><li><a href="#sec-5">Takip etmeye değer KPI'lar</a></li><li><a href="#sec-6">Çoğu oyuncu neden istikrarlı bir rekabetçi altyazı kurulumuna ulaşamaz</a></li><li><a href="#sec-7">3 katmanlı zihinsel model: render, etkileşim, iletişim</a></li><li><a href="#sec-8">İlk günden işe yarayan tür bazlı başlangıç ayarları</a></li><li><a href="#sec-9">Sıra öncesi kontrol listesi (Oyna'ya basmadan 90 saniye önce)</a></li><li><a href="#sec-10">Sık görülen konfigürasyon kayması kalıpları ve önlenmesi</a></li><li><a href="#sec-11">Dereceli oyuncular donmuş bir kuruluma geçince ne diyor</a></li><li><a href="#sec-12">Özel durum: aynı anda yayın ve dereceli oynamak</a></li><li><a href="#sec-13">Altyazılar kusursuz çalışıyorken maç hâlâ kaotik geliyorsa</a></li><li><a href="#sec-14">İlgili kaynaklar</a></li></ol></details>
+            <details class="toc-mobile"><summary>İçindekiler</summary><ol><li><a href="#sec-1">Temel ilke: görsel ince ayar değil, istikrar</a></li><li><a href="#sec-2">Önerilen başlangıç kurulumu</a></li><li><a href="#sec-3">Callout kalitesini artıran takım iş akışı</a></li><li><a href="#sec-5">Takip etmeye değer KPI'lar</a></li><li><a href="#sec-6">Çoğu oyuncu neden istikrarlı bir rekabetçi altyazı kurulumuna ulaşamaz</a></li><li><a href="#sec-7">3 katmanlı zihinsel model: render, etkileşim, iletişim</a></li><li><a href="#sec-8">İlk günden işe yarayan tür bazlı başlangıç ayarları</a></li><li><a href="#sec-9">Sıra öncesi kontrol listesi (Oyna'ya basmadan 90 saniye önce)</a></li><li><a href="#sec-10">Sık görülen konfigürasyon kayması kalıpları ve önlenmesi</a></li><li><a href="#sec-11">Dereceli oyuncular donmuş bir kuruluma geçince ne diyor</a></li><li><a href="#sec-12">Özel durum: aynı anda yayın ve dereceli oynamak</a></li><li><a href="#sec-13">Altyazılar kusursuz çalışıyorken maç hâlâ kaotik geliyorsa</a></li><li><a href="#sec-14">İlgili kaynaklar</a></li></ol></details>
             <h2 id="sec-1">Temel ilke: görsel ince ayar değil, istikrar</h2>
             <p>Yazı tipi stili, etkileşim davranışından çok daha az önemlidir. Eğer overlay kritik bir anda dikkatinizi çalabiliyorsa sistem başarısız olmuş demektir; render ne kadar şık görünürse görünsün fark etmez. Bu yüzden öncelik sırası nettir: önce kilit (lock) davranışı, sonra net bir kısayol kontrolü, sonra da tahmin edilebilir tam ekran render. Renk, gölge ve font ayarlarını bu üç temel sorun çözüldükten sonra düşünün.</p>
 
@@ -202,8 +201,6 @@
                 <li>Güncellenmiş takım sözlüğünü Discord'da sabitleyin.</li>
             </ul>
 
-            <h2 id="sec-4">Açıkça aktarmanız gereken görünürlük sınırları</h2>
-            <p>Bazı exclusive fullscreen (özel tam ekran) render yolları, masaüstü overlaylerini gizleyebilir. Bu, her zaman bir altyazı motoru hatası değil, render yolundan kaynaklanan bir kısıttır. Operasyonel güvenilirlik için mümkün olduğunda kenarlıksız tam ekranı kullanın ve takıma "altyazı kaybolursa önce ekran modunu kontrol et" alışkanlığını kazandırın.</p>
 
             <h2 id="sec-5">Takip etmeye değer KPI'lar</h2>
             <p>Kurulumun gerçekten işe yarayıp yaramadığını hissiyatla değil, ölçülebilir verilerle değerlendirin. Bir sezon boyunca şu dört metriği not edin:</p>
@@ -221,7 +218,7 @@
             <p>Game Mode sorunlarını hızlıca teşhis etmek için overlay yığınını üç bağımsız katmana ayırın. Her katman farklı bir nedenle bozulur ve farklı bir yerde düzeltilir.</p>
 
             <h3>Katman 1: Render yolu</h3>
-            <p>Altyazı pencerenizin hiç görünüp görünmemesi, oyunun ekran moduna bağlıdır. <strong>Exclusive fullscreen</strong>, masaüstü kompozitör yüzeylerini gizleyen özel bir swap chain kullanır; bazı oyunların kritik anlarda altyazı overlay'ini "kaybetmesinin" nedeni budur. Kompozitörü kontrolde tutmak için <strong>Borderless Fullscreen</strong> (bazen "Fullscreen Windowed" olarak etiketlenir) moduna geçin. Windows 11'de bu mod, overlay görünürlüğünden ödün vermeden oyun için Auto HDR'yi de açar.</p>
+            <p>Oyunu <strong>Borderless Fullscreen</strong> (bazen "Fullscreen Windowed" olarak etiketlenir) modunda çalıştırın; böylece kompozitör kontrolde kalır ve altyazı penceresi ekranda durur. Windows 11'de bu mod, overlay görünürlüğünden ödün vermeden oyun için Auto HDR'yi de açar.</p>
 
             <h3>Katman 2: Etkileşim yolu</h3>
             <p>Overlay görünür ama yanlışlıkla odağı (focus) çalıyorsa, fare tıklamalarınız oyun yerine altyazı penceresine gider. <strong>Ctrl+Shift+L</strong> ile açılan Lock/Game Mode, overlay'i geçişli (pass-through) hale getirir: girdi olayları oyuna iletilir, overlay yine de render edilir ve bir peek sırasında asla sekme (tab) kaybetmezsiniz.</p>

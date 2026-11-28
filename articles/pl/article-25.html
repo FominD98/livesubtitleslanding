@@ -193,29 +193,24 @@
                     <tr><td>Android Live Caption</td><td>Poziom OS (najpierw Pixel)</td><td>Napisy dla dowolnego dźwięku w telefonie, na urządzeniu</td><td>Tylko mobilne; nie dla pracy na pulpicie</td></tr>
                     <tr><td>Chrome Live Caption</td><td>Poziom przeglądarki</td><td>Działa w każdej karcie odtwarzającej dźwięk; lokalnie</td><td>Ograniczone do jednej karty; w wielu regionach tylko angielski</td></tr>
                     <tr><td>Napisy Zoom / Teams / Meet</td><td>Poziom aplikacji</td><td>Najlepsze etykiety mówców i kontekst spotkania</td><td>Zakres i polityka administratora różnią się na każdej platformie</td></tr>
-                    <tr><td>Live Subtitles</td><td>Poziom OS + dwujęzyczne</td><td>Napisy między aplikacjami plus tłumaczenie w czasie rzeczywistym; działa w aplikacjach Windows i macOS</td><td>Wymagana instalacja firmy trzeciej; nie jest wbudowane w system</td></tr>
+                    <tr><td>Live Subtitles</td><td>Poziom OS + dwujęzyczne</td><td>Napisy między aplikacjami plus tłumaczenie w czasie rzeczywistym</td><td>Aplikacja na Windows, iPhone/iPad, Mac i Androida</td></tr>
                 </tbody>
             </table>
 
             <h2 id="sec-4">Jak naprawdę działają napisy AI od podszewki</h2>
             <p>Potok przetwarzania napisów na żywo wykonuje w sposób ciągły pięć kroków: przechwytuje dźwięk ze źródła, uruchamia wykrywanie aktywności głosowej (VAD), przekazuje audio do modelu ASR, post-procesuje tekst pod kątem interpunkcji i wielkości liter, a następnie renderuje wynik na ekranie. W 2026 roku wąskim gardłem rzadko jest dokładność samego modelu — jest nim <strong>źródło dźwięku</strong>.</p>
-            <p>Przechwytywanie dźwięku systemowego (z Zooma, przeglądarki, systemu) jest czyste i stabilne, ponieważ sygnał trafia do modelu bez szumu pomieszczenia. Przechwytywanie tylko z mikrofonu wychwytuje hałas otoczenia i gwałtownie traci jakość, gdy mówi dwóch lub więcej rozmówców jednocześnie. Dlatego ten sam silnik ASR potrafi dać 92% trafności na nagraniu spotkania i ledwie 75% w głośnej, otwartej przestrzeni biurowej. Jeśli chcesz poprawić jakość napisów, najpierw popraw źródło dźwięku, a dopiero potem szukaj „lepszego" narzędzia.</p>
-            <p>Opóźnienie, czyli czas od wypowiedzenia słowa do pojawienia się go na ekranie, to drugi parametr, na który warto zwracać uwagę. Dobre narzędzia z 2026 roku utrzymują je poniżej dwóch sekund, ale osiągają to kosztem korekt: model najpierw wyświetla wstępny tekst, a po chwili poprawia końcówki słów, gdy zbierze więcej kontekstu. Ten efekt „migoczących" napisów jest normalny i świadczy o tym, że silnik aktywnie uściśla transkrypcję, a nie o jego błędzie. W przypadku języka polskiego dodatkowym wyzwaniem jest fleksja i odmiana przez przypadki, więc modele uczone głównie na angielskim częściej mylą się w końcówkach niż w rdzeniach wyrazów.</p>
+            <p>Przechwytywanie dźwięku systemowego (z Zooma, przeglądarki, systemu) jest czyste i stabilne, ponieważ sygnał trafia do modelu bez szumu pomieszczenia. Jeśli chcesz poprawić jakość napisów, najpierw popraw źródło dźwięku, a dopiero potem szukaj „lepszego" narzędzia.</p>
+            <p>Opóźnienie, czyli czas od wypowiedzenia słowa do pojawienia się go na ekranie, to drugi parametr, na który warto zwracać uwagę. Dobre narzędzia z 2026 roku utrzymują je poniżej dwóch sekund, ale osiągają to kosztem korekt: model najpierw wyświetla wstępny tekst, a po chwili poprawia końcówki słów, gdy zbierze więcej kontekstu. Ten efekt „migoczących" napisów jest normalny i świadczy o tym, że silnik aktywnie uściśla transkrypcję, a nie o jego błędzie.</p>
 
             <h2 id="sec-5">Kiedy wygrywa każda warstwa</h2>
             <h3>Poziom OS wygrywa, gdy</h3>
             <p>Poruszasz się między aplikacjami w ciągu dnia — rano spotkanie, w południe odcinek serialu, po południu podcast. Jedna warstwa systemowa podąża za tobą wszędzie, bez przełączania ustawień. Przypadki wrażliwe na prywatność również preferują poziom OS, ponieważ dźwięk nigdy nie opuszcza urządzenia i nie trafia na żaden serwer.</p>
-            <h3>Poziom aplikacji wygrywa, gdy</h3>
-            <p>Cały dzień pozostajesz wewnątrz jednej platformy spotkań, potrzebujesz etykiet mówców z imionami z listy uczestników, lub administrator wdrożył przetłumaczone napisy w Teams, Meet czy Zoomie. Napisy natywne idealnie pasują do interfejsu danej platformy — konfigurację dla konkretnego narzędzia opisujemy na stronie <a href="/pl/zoom-live-captions.html">napisy na żywo w Zoom</a>.</p>
-            <h3>Poziom przeglądarki wygrywa, gdy</h3>
-            <p>Większość twojego dźwięku żyje w kartach przeglądarki — samouczki na YouTube, spotkania webowe, odtwarzacze online. Chrome Live Caption dodaje napisy do dowolnej karty bez dodatkowej instalacji, choć obejmuje tylko aktywną kartę.</p>
             <h3>Warstwa firmy trzeciej między aplikacjami wygrywa, gdy</h3>
             <p>Potrzebujesz tłumaczenia razem z napisami (natywne rozwiązania OS pokazują przeważnie ten sam język), wyświetlania dwujęzycznego do nauki języka, lub napisów na platformach, które nie dostarczają własnych — czat głosowy Discord, strumienie OBS czy nagrane pliki wideo. To dokładnie luka, którą wypełnia aplikacja Live Subtitles. Więcej narzędzi do mowy na żywo porównujemy w artykule <a href="article-23.html">Tłumacz głosowy 2026: narzędzia w czasie rzeczywistym według zastosowania</a>.</p>
 
             <h2 id="sec-6">Lista kontrolna konfiguracji</h2>
             <ol>
                 <li>Zidentyfikuj swój dominujący kontekst: pulpit, urządzenie mobilne, przeglądarka czy konkretna aplikacja.</li>
-                <li>Najpierw wypróbuj natywne napisy systemowe — są darmowe i nie wymagają instalacji.</li>
                 <li>Jeśli potrzebujesz tłumaczenia lub obsługi wielu aplikacji jednocześnie, dodaj warstwę firmy trzeciej.</li>
                 <li>Unikaj nakładania dwóch warstw napisów w tym samym kontekście: rozjeżdżają się wizualnie i męczą wzrok.</li>
             </ol>
@@ -227,13 +222,12 @@
 
             <h2 id="sec-7">Popularne mity o napisach na żywo w 2026</h2>
             <ul>
-                <li><strong>„Napisy AI mają 99% dokładności":</strong> tylko na czystym dźwięku studyjnym. Na realnych spotkaniach z nakładającymi się głosami trafność wynosi 75–90% niezależnie od dostawcy.</li>
                 <li><strong>„Napisy na żywo wymagają internetu":</strong> już nie. Większość systemowych narzędzi z 2026 roku działa lokalnie na urządzeniu.</li>
                 <li><strong>„Napisy i podpisy to to samo":</strong> klasyczne napisy to wcześniej przygotowane tłumaczenia dialogów, podczas gdy napisy na żywo są generowane przez AI i obejmują zmiany mówców oraz wskazówki dźwiękowe.</li>
             </ul>
 
             <h2 id="sec-8">FAQ</h2>
-            <p><strong>Czy napisy na żywo działają offline?</strong><br>Napisy na poziomie systemu w Windows 11, macOS i nowszych wersjach Androida działają na urządzeniu, bez połączenia z siecią. Napisy na poziomie aplikacji zwykle wymagają serwera — sprawdź dokumentację konkretnego dostawcy.</p>
+            <p><strong>Czy napisy na żywo działają offline?</strong><br>Napisy na poziomie systemu w Windows 11, macOS i nowszych wersjach Androida działają na urządzeniu, bez połączenia z siecią.</p>
             <p><strong>Czy mogę otrzymać napisy na żywo w dwóch językach jednocześnie?</strong><br>Natywne napisy systemowe są zazwyczaj wyświetlane tylko w języku źródłowym. Tryb dwujęzyczny wymaga warstwy firmy trzeciej, takiej jak Live Subtitles.</p>
             <p><strong>Czy napisy na żywo zastąpią klasyczne napisy filmowe?</strong><br>W przypadku dźwięku na żywo — tak. W przypadku wcześniej nagranych filmów i seriali — nie: dopracowane napisy ze skryptu nadal przewyższają ASR pod względem jakości rzemiosła.</p>
 

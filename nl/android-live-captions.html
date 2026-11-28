@@ -31,6 +31,11 @@
     <link rel="alternate" hreflang="pt" href="https://live-subtitles.com/pt/android-live-captions.html" />
     <link rel="alternate" hreflang="pl" href="https://live-subtitles.com/pl/android-live-captions.html" />
     <link rel="alternate" hreflang="nl" href="https://live-subtitles.com/nl/android-live-captions.html" />
+    <link rel="alternate" hreflang="ar" href="https://live-subtitles.com/ar/android-live-captions.html" />
+    <link rel="alternate" hreflang="hi" href="https://live-subtitles.com/hi/android-live-captions.html" />
+    <link rel="alternate" hreflang="tr" href="https://live-subtitles.com/tr/android-live-captions.html" />
+    <link rel="alternate" hreflang="uk" href="https://live-subtitles.com/uk/android-live-captions.html" />
+    <link rel="alternate" hreflang="zh" href="https://live-subtitles.com/zh/android-live-captions.html" />
     <meta property="og:type" content="website">
     <meta property="og:title" content="Live ondertiteling en dubbele vertaling op Android — AI-app | Live Subtitles">
     <meta property="og:description" content="Zwevende overlay met live ondertiteling en dubbele vertaling boven elke app op Android. 50+ talen, systeemaudio of microfoon, gratis uitproberen.">
@@ -46,7 +51,8 @@
     {
       "@context": "https://schema.org",
       "@type": "MobileApplication",
-      "name": "Live Subtitles: AI Translator",
+      "name": "Live Subtitles: AI-vertaler",
+      "alternateName": ["Live Subtitles", "Live Subtitles: Live Translate"],
       "operatingSystem": "Android 10 en nieuwer",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Live ondertiteling en vertaling",
@@ -82,7 +88,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Installeer Live Subtitles",
-          "text": "Haal Live Subtitles: AI Translator uit Google Play en open de app. Er is geen registratie nodig om het gratis uit te proberen."
+          "text": "Haal Live Subtitles: AI-vertaler uit Google Play en open de app. Er is geen registratie nodig om het gratis uit te proberen."
         },
         {
           "@type": "HowToStep",
@@ -94,7 +100,7 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Kies een audiobron",
-          "text": "Systeemaudio om te ondertitelen wat de telefoon afspeelt (video, een stream, een podcast, een game), of Microfoon om spraak in de ruimte te herkennen en te vertalen — inclusief gesprekken en voice chats, omdat Android Systeemaudio geen gespreksaudio laat lezen. Systeemaudio vraagt elke sessie om een eenmalige bevestiging voor scherm-/audio-opname — die melding komt van Android, niet van Live Subtitles."
+          "text": "Systeemaudio om te ondertitelen wat de telefoon afspeelt (video, een stream, een podcast, een game), of Microfoon om spraak in de ruimte te herkennen en te vertalen — ook voor een gesprek op de luidspreker. Systeemaudio vraagt elke sessie om een eenmalige bevestiging voor scherm-/audio-opname — die melding komt van Android, niet van Live Subtitles."
         },
         {
           "@type": "HowToStep",
@@ -134,21 +140,6 @@
         },
         {
           "@type": "Question",
-          "name": "Heb ik een internetverbinding nodig?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Ja. Spraakherkenning en vertaling draaien in de cloud, dus er is een stabiele mobiele data- of wifiverbinding nodig. Er is geen offline modus." }
-        },
-        {
-          "@type": "Question",
-          "name": "Werkt het met Netflix, Prime Video of andere streamingdiensten?",
-          "acceptedAnswer": { "@type": "Answer", "text": "De modus Systeemaudio neemt audio op van de meeste apps — YouTube, browsers, games, podcasts, livestreams. DRM-beveiligde streamingaudio van diensten als Netflix, Prime Video of Disney+ wordt door Android bewust gedempt bij elke opnamepoging, waardoor de modus Systeemaudio dit niet kan lezen. Schakel voor die apps over naar de modus Microfoon: de microfoon van de telefoon vangt het geluid van de speaker op, en Live Subtitles ondertitelt en vertaalt dat in plaats daarvan." }
-        },
-        {
-          "@type": "Question",
-          "name": "Vertaalt het WhatsApp, Zoom, Teams of gewone telefoongesprekken?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Niet via Systeemaudio. Android houdt audio van gesprekken en voice chats gescheiden van mediaweergave, dus de modus Systeemaudio kan dit niet lezen — of het nu een gewoon telefoongesprek is of een gesprek via een app als WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams of Discord. Schakel voor een gesprek over naar de modus Microfoon, zodat de app meeluistert via de microfoon van de telefoon." }
-        },
-        {
-          "@type": "Question",
           "name": "Kan het een live gesprek in levenden lijve ondertitelen?",
           "acceptedAnswer": { "@type": "Answer", "text": "Ja — dat is de modus Microfoon. Richt de telefoon op de sprekende persoon en Live Subtitles transcribeert en vertaalt wat het hoort, handig op reis, tijdens een korte les, of in gesprek met iemand die jouw taal niet spreekt." }
         },
@@ -166,11 +157,6 @@
           "@type": "Question",
           "name": "Waarom toont Android een melding terwijl ik de app gebruik?",
           "acceptedAnswer": { "@type": "Answer", "text": "Audio opnemen op de achtergrond mag alleen via een foreground service, en Android toont altijd een permanente melding zolang zo'n service actief is. Dat is een standaardmelding van Android, geen teken dat er extra wordt opgenomen of verzonden." }
-        },
-        {
-          "@type": "Question",
-          "name": "Onderscheidt het verschillende sprekers?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Nee. Live Subtitles toont de originele spraak en de vertaling ervan, maar labelt of onderscheidt geen afzonderlijke sprekers." }
         }
       ]
     }
@@ -241,7 +227,7 @@
             <p>Zodra de overlay-toestemming is verleend, blijft de ondertiteling boven alles wat je doet — wissel tussen YouTube, een stream of een game, en de ondertiteling blijft zichtbaar, versleepbaar en in grootte aan te passen.</p>
 
             <h3>Twee manieren om audio op te nemen</h3>
-            <p><strong>Systeemaudio</strong> leest wat de telefoon afspeelt — video's, games, podcasts, livestreams — via de scherm-/audio-opname-API van Android. Het kan geen gesprekken of voice chats lezen: Android houdt die audio bewust gescheiden van mediaweergave, ongeacht of het een gewoon telefoongesprek is of een gesprek via een app als WhatsApp, Zoom, Google Meet, Microsoft Teams of Discord. De modus <strong>Microfoon</strong> dekt dat geval juist af — die luistert via de microfoon van de telefoon, voor een gesprek op de luidspreker, een gesprek in levenden lijve, een lezing, of een gids die een taal spreekt die jij niet kent.</p>
+            <p><strong>Systeemaudio</strong> leest wat de telefoon afspeelt — video's, games, podcasts, livestreams — via de scherm-/audio-opname-API van Android. Voor gesprekken (een gewoon telefoongesprek of een gesprek via WhatsApp, Zoom, Google Meet, Microsoft Teams of Discord) zet je het gesprek op de luidspreker en gebruik je de modus <strong>Microfoon</strong>: die luistert via de microfoon van de telefoon, ook voor een gesprek in levenden lijve, een lezing, of een gids die een taal spreekt die jij niet kent.</p>
 
             <h3>Dubbele ondertiteling, meer dan 50 talen</h3>
             <p>Zie de originele gesproken regel en je gekozen vertaling samen op het scherm, in plaats van de brontekst kwijt te raken zodra die vertaald is. Handig om de betekenis te volgen én om gaandeweg de taal op te pikken.</p>
@@ -257,10 +243,6 @@
                 <li><strong>Kies je talen en begin.</strong> Kies de gesproken taal (of automatische detectie) en je vertaaltaal, zet dubbele ondertiteling aan, en de overlay verschijnt.</li>
             </ol>
 
-            <div class="callout">
-                <strong>Wat Systeemaudio niet kan opnemen:</strong> gesprekken en voice chats in apps als WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams, Discord, of de telefoon-app zelf — Android routeert gespreksaudio gescheiden van mediaweergave, dus de modus Systeemaudio kan dit niet lezen. Hetzelfde geldt voor DRM-beveiligde streamingaudio van Netflix, Prime Video, Disney+ en vergelijkbare diensten. Schakel in beide gevallen over naar de modus Microfoon: richt de telefoon op de speaker (of op wie er aan het woord is) en Live Subtitles ondertitelt en vertaalt wat het hoort.
-            </div>
-
             <h2>Ingebouwde ondertiteling van Android versus Live Subtitles</h2>
             <table class="cmp">
                 <thead>
@@ -272,7 +254,6 @@
                     <tr><td>Ondertiteling van een live gesprek in levenden lijve</td><td class="no">Niet ingebouwd</td><td class="yes">Modus Microfoon</td></tr>
                     <tr><td>Overlay werkt boven elke app</td><td class="yes">Ja</td><td class="yes">Ja</td></tr>
                     <tr><td>Lettertype, kleur, transparantie, positie aanpassen</td><td class="no">Beperkt</td><td class="yes">Volledige controle</td></tr>
-                    <tr><td>Internet vereist</td><td class="yes">Nee — op het toestel zelf</td><td class="no">Ja — spraakherkenning en vertaling in de cloud</td></tr>
                 </tbody>
             </table>
 
@@ -292,13 +273,12 @@
             <h2>Tips voor betere resultaten</h2>
             <ul>
                 <li><strong>Geef de overlay-toestemming meteen vooraf</strong> — de app vraagt er automatisch om, maar dit handmatig vooraf instellen in de instellingen voorkomt een extra stap midden in een sessie.</li>
-                <li><strong>Stel de brontaal expliciet in</strong> als je die kent; automatische detectie duurt iets langer en kan nauw verwante talen door elkaar halen.</li>
+                <li><strong>Stel de brontaal expliciet in</strong> als je die kent.</li>
                 <li><strong>Sluit de app uit van agressieve batterijoptimalisatie</strong> op telefoons die achtergrond-foreground-services hard afsluiten (vaak bij bepaalde fabrikantschillen), zodat een sessie niet wordt afgebroken.</li>
-                <li><strong>Gebruik de modus Microfoon voor DRM-beveiligde streamingapps</strong> in plaats van Systeemaudio, omdat hun audio niet rechtstreeks kan worden opgenomen.</li>
             </ul>
 
             <h2>Prijs en gratis minuten</h2>
-            <p>Live Subtitles is gratis te installeren, en elke nieuwe installatie krijgt gratis minuten dat je meteen kunt gebruiken — geen creditcard nodig. Daarna kun je direct in de app een abonnement nemen of eenmalige minutenpakketten kopen; de actuele prijzen en plannen staan daar en in de Google Play-vermelding. Hetzelfde account geldt ook voor de Windows-, macOS- en iOS-versies.</p>
+            <p>Live Subtitles is gratis te installeren, en elke nieuwe installatie krijgt gratis minuten dat je meteen kunt gebruiken — geen creditcard nodig. Daarna kun je direct in de app een abonnement nemen of eenmalige minutenpakketten kopen; de actuele prijzen en plannen staan daar en in de Google Play-vermelding.</p>
 
             <a class="cta" href="https://play.google.com/store/apps/details?id=com.livesubtitles.android" target="_blank" rel="noopener">Verkrijgbaar via Google Play</a>
 
@@ -307,20 +287,16 @@
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Download Live Subtitles via Google Play" width="646" height="250" style="height: 48px; width: auto;">
                 </a>
             </div>
-            <p class="muted" style="margin-top:10px;">Ook beschikbaar voor <a href="https://apps.microsoft.com/detail/9ph1r9djg47s" style="color:#0b6ad1;">Windows</a> en <a href="https://apps.apple.com/app/live-captions-translator/id6760197210" style="color:#0b6ad1;">iOS / macOS</a>.</p>
+            <p class="muted" style="margin-top:10px;">Ook beschikbaar voor <a href="/translate-any-audio-in-real-time-pc.html" style="color:#0b6ad1;">Windows</a> (Microsoft Store: Live Subtitles), <a href="/nl/iphone-live-captions.html" style="color:#0b6ad1;">iPhone en iPad</a> en <a href="/mac-live-captions.html" style="color:#0b6ad1;">Mac</a> (App Store: Live Translator: AI Subtitles). Alle versies: <a href="/nl/download.html" style="color:#0b6ad1;">downloadpagina</a>.</p>
 
             <div class="faq">
                 <h2 style="margin-top:0;">Veelgestelde vragen</h2>
                 <p><strong>Hoe laat ik de app ondertiteling tonen over andere apps?</strong><br>Live Subtitles opent zelf het toestemmingsscherm "Weergeven over andere apps" de eerste keer dat je een sessie start — zet de schakelaar aan. Je kunt dit ook handmatig instellen via Android-instellingen &gt; Apps &gt; Live Subtitles &gt; Weergeven over andere apps (naam verschilt licht per telefoonmerk).</p>
                 <p><strong>Welke Android-versies en telefoons worden ondersteund?</strong><br>Android 10 (API-niveau 29) en nieuwer, op telefoons van elk merk — de audio-opname en overlay-toestemming zijn standaard Android-API's, geen merkgebonden functies.</p>
-                <p><strong>Heb ik een internetverbinding nodig?</strong><br>Ja. Spraakherkenning en vertaling draaien in de cloud, dus is een stabiele verbinding nodig. Er is geen offline modus.</p>
-                <p><strong>Werkt het met Netflix, Prime Video of andere streamingdiensten?</strong><br>De modus Systeemaudio neemt audio op van de meeste apps — YouTube, browsers, games, podcasts, livestreams. DRM-beveiligde audio van diensten als Netflix, Prime Video of Disney+ wordt door Android bewust gedempt bij elke opnamepoging. Schakel over naar de modus Microfoon en richt de telefoon op de speaker om daar toch ondertiteling voor te krijgen.</p>
-                <p><strong>Vertaalt het WhatsApp, Zoom, Teams of gewone telefoongesprekken?</strong><br>Niet via Systeemaudio. Android houdt audio van gesprekken en voice chats gescheiden van mediaweergave, dus de modus Systeemaudio kan dit niet lezen — of het nu een gewoon telefoongesprek is of een gesprek via WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams of Discord. Schakel over naar de modus Microfoon, zodat de app meeluistert via de microfoon van de telefoon.</p>
                 <p><strong>Kan het een live gesprek in levenden lijve ondertitelen?</strong><br>Ja — de modus Microfoon transcribeert en vertaalt spraak in de ruimte, handig op reis, bij een gesprek op de speaker, of in gesprek met iemand die jouw taal niet spreekt.</p>
                 <p><strong>Hoeveel talen worden ondersteund?</strong><br>Meer dan 50 talen voor vertaling, met dubbele ondertiteling die origineel en vertaling samen toont.</p>
                 <p><strong>Kan ik het gratis uitproberen?</strong><br>Ja. Nieuwe installaties krijgen gratis minuten, zonder creditcard. Abonnementen en eenmalige minutenpakketten zijn daarna beschikbaar, in de app en in de Google Play-vermelding.</p>
                 <p><strong>Waarom toont Android een melding terwijl ik de app gebruik?</strong><br>Audio opnemen op de achtergrond vereist een foreground service, en Android toont altijd een permanente melding zolang die actief is. Dat is een standaardmelding, geen teken van extra opname.</p>
-                <p><strong>Onderscheidt het verschillende sprekers?</strong><br>Nee. Het toont de originele spraak en de vertaling ervan, maar labelt of onderscheidt geen afzonderlijke sprekers.</p>
             </div>
 
             <h2>Gerelateerde bronnen</h2>

@@ -148,7 +148,6 @@
             <a href="#sec-8">Szybka checklista przywracania</a>
             <a href="#sec-9">5 pytań, które warto zadać w każdy…</a>
             <a href="#sec-10">Kiedy konieczna jest eskalacja</a>
-            <a href="#sec-11">Kiedy najlepszym rozwiązaniem jest…</a>
             <a href="#sec-12">Dlaczego ma to znaczenie dla gry r…</a>
             <a href="#sec-13">Szablony do dokumentowania powtarz…</a>
             <a href="#sec-14">Powiązane materiały</a>
@@ -166,12 +165,12 @@
         <div itemprop="articleBody">
             <p>Kiedy nakładka napisów zaczyna zachowywać się niestabilnie podczas grania, przypadkowe zmiany ustawień zwykle tylko marnują czas. Ten przewodnik podaje konkretną kolejność diagnozy, która pozwala odizolować prawdziwą przyczynę problemu: tryb renderowania gry, sposób interakcji okna napisów z systemem albo niedopasowanie samego sposobu pracy z napisami. Zamiast zgadywać, przechodzisz przez kolejne warstwy i zatrzymujesz się na tej, która faktycznie odtwarza usterkę.</p>
 
-            <details class="toc-mobile"><summary>Spis treści</summary><ol><li><a href="#sec-1">Dlaczego „napisy nie pokazują się w trybie pełnoekranowym” rzadko jest błędem napisów</a></li><li><a href="#sec-2">Krok 1: najpierw sprawdź tryb renderowania</a></li><li><a href="#sec-3">Krok 2: zweryfikuj działanie trybu Lock/Game Mode</a></li><li><a href="#sec-4">Kolejność diagnozy, która oszczędza czas</a></li><li><a href="#sec-5">Przepisy naprawcze dla każdej przyczyny</a></li><li><a href="#sec-6">Krok 3: sprawdź układ i gęstość napisów</a></li><li><a href="#sec-7">Krok 4: ujednolić format komunikacji w drużynie</a></li><li><a href="#sec-8">Szybka checklista przywracania</a></li><li><a href="#sec-9">5 pytań, które warto zadać w każdym zgłoszeniu błędu</a></li><li><a href="#sec-10">Kiedy konieczna jest eskalacja</a></li><li><a href="#sec-11">Kiedy najlepszym rozwiązaniem jest „nic nie rób”</a></li><li><a href="#sec-12">Dlaczego ma to znaczenie dla gry rankingowej</a></li><li><a href="#sec-13">Szablony do dokumentowania powtarzających się problemów</a></li><li><a href="#sec-14">Powiązane materiały</a></li></ol></details>
+            <details class="toc-mobile"><summary>Spis treści</summary><ol><li><a href="#sec-1">Dlaczego „napisy nie pokazują się w trybie pełnoekranowym” rzadko jest błędem napisów</a></li><li><a href="#sec-2">Krok 1: najpierw sprawdź tryb renderowania</a></li><li><a href="#sec-3">Krok 2: zweryfikuj działanie trybu Lock/Game Mode</a></li><li><a href="#sec-4">Kolejność diagnozy, która oszczędza czas</a></li><li><a href="#sec-5">Przepisy naprawcze dla każdej przyczyny</a></li><li><a href="#sec-6">Krok 3: sprawdź układ i gęstość napisów</a></li><li><a href="#sec-7">Krok 4: ujednolić format komunikacji w drużynie</a></li><li><a href="#sec-8">Szybka checklista przywracania</a></li><li><a href="#sec-9">5 pytań, które warto zadać w każdym zgłoszeniu błędu</a></li><li><a href="#sec-10">Kiedy konieczna jest eskalacja</a></li><li><a href="#sec-12">Dlaczego ma to znaczenie dla gry rankingowej</a></li><li><a href="#sec-13">Szablony do dokumentowania powtarzających się problemów</a></li><li><a href="#sec-14">Powiązane materiały</a></li></ol></details>
             <h2 id="sec-1">Dlaczego „napisy nie pokazują się w trybie pełnoekranowym” rzadko jest błędem napisów</h2>
             <p>Gdy gracz zgłasza, że napisy znikają podczas rozgrywki, pierwszym odruchem jest obwinianie silnika napisów. W praktyce ponad 80% przypadków, które analizujemy, sprowadza się do jednej z trzech przyczyn niemających nic wspólnego z samym potokiem napisów: <strong>renderowania przez wyłączny swap chain</strong>, <strong>ścieżki kompozycji HDR</strong> lub <strong>kolizji z nakładkami innych programów</strong>. Dopóki te trzy elementy nie zostaną wykluczone, zmiana ustawień napisów sprawia, że problem się przesuwa, a nie znika. To dlatego warto najpierw zatrzymać się na warstwie systemowej, zanim ktokolwiek dotknie suwaków czcionki czy koloru.</p>
 
             <h2 id="sec-2">Krok 1: najpierw sprawdź tryb renderowania</h2>
-            <p>Zanim zmienisz jakiekolwiek ustawienia napisów, zweryfikuj tryb wyświetlania gry. Jeśli grasz w trybie pełnoekranowym wyłącznym (exclusive fullscreen), a napisów brakuje, przełącz się na <strong>pełny ekran w oknie bez ramki</strong> (Borderless Fullscreen). To rozwiązuje większość problemów z widocznością nakładek desktopowych, ponieważ tryb bez ramki pozwala kompozytorowi Windows rysować okno napisów nad obrazem gry. W trybie wyłącznym gra przejmuje pełną kontrolę nad łańcuchem renderowania i każda zewnętrzna nakładka po prostu nie ma gdzie się pojawić.</p>
+            <p>Zanim zmienisz jakiekolwiek ustawienia napisów, zweryfikuj tryb wyświetlania gry. Jeśli grasz w trybie pełnoekranowym wyłącznym (exclusive fullscreen), a napisów brakuje, przełącz się na <strong>pełny ekran w oknie bez ramki</strong> (Borderless Fullscreen). To rozwiązuje większość problemów z widocznością nakładek desktopowych, ponieważ tryb bez ramki pozwala kompozytorowi Windows rysować okno napisów nad obrazem gry.</p>
 
             <h2 id="sec-3">Krok 2: zweryfikuj działanie trybu Lock/Game Mode</h2>
             <ul>
@@ -194,7 +193,7 @@
             <h2 id="sec-5">Przepisy naprawcze dla każdej przyczyny</h2>
 
             <h3>Przyczyna A: wyłączny swap chain</h3>
-            <p>Rozpoznasz ją, gdy napisy działają na pulpicie i w trybie bez ramki, ale znikają w pełnoekranowym wyłącznym. Rozwiązanie: przełącz grę na pełny ekran w oknie bez ramki. Współczesne sterowniki kart graficznych komponują ten tryb niemal identycznie jak wyłączny — różnica w wydajności zwykle nie przekracza 2%, a na Windows 11 często jest zerowa.</p>
+            <p>Rozwiązanie: przełącz grę na pełny ekran w oknie bez ramki. Współczesne sterowniki kart graficznych komponują ten tryb niemal identycznie jak wyłączny, a na Windows 11 różnica w wydajności jest zwykle znikoma.</p>
 
             <h3>Przyczyna B: kompozycja HDR</h3>
             <p>Rozpoznasz ją, gdy nakładka jest widoczna, ale nieczytelna: czarne na czarnym, białe na białym lub z przesuniętymi kolorami. Rozwiązanie: uruchom kalibrację HDR Windows (Ustawienia → System → Ekran → HDR), ustaw jasność treści SDR na 30–40 i przełącz motyw nakładki na „wysoki kontrast, ciemny”.</p>
@@ -237,9 +236,6 @@
 
             <h2 id="sec-10">Kiedy konieczna jest eskalacja</h2>
             <p>Jeśli nakładka nadal pozostaje ukryta w konkretnych tytułach, udokumentuj dokładną grę, tryb API graficznego i ścieżkę wyświetlania. To pomaga oddzielić ograniczenia renderowania specyficzne dla danego tytułu od ogólnych problemów z konfiguracją napisów, które dotyczą całego systemu.</p>
-
-            <h2 id="sec-11">Kiedy najlepszym rozwiązaniem jest „nic nie rób”</h2>
-            <p>Niewielki podzbiór gier celowo blokuje nakładki kompozytora podczas kontroli antycheat. Przykładem są niektóre tryby rankingowe, które blokują swap chain, aby zapobiec oszustwom opartym na przechwytywaniu ekranu. W takich grach żaden stos napisów nie wyświetli się w trybie pełnoekranowym wyłącznym. Uczciwa odpowiedź brzmi: dla tego konkretnego tytułu używaj pełnego ekranu w oknie bez ramki i zaakceptuj znikomy kompromis wydajnościowy.</p>
 
             <h2 id="sec-12">Dlaczego ma to znaczenie dla gry rankingowej</h2>
             <p>Niestabilna nakładka, która działa w 90% przypadków, jest gorsza od takiej, która zawodzi konsekwentnie. Przy stałej awarii potrafisz się dostosować. Przy awarii sporadycznej wciąż sięgasz po wezwanie, którego nie ma na ekranie, i tracisz rytm. Celem diagnozy nie jest „żeby działało przez większość czasu” — celem jest „żeby było na tyle przewidywalne, że przestajesz o tym myśleć”.</p>

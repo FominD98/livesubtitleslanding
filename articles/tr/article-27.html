@@ -188,7 +188,7 @@
                     <tr><td>Twitch yerel Closed Captions</td><td>Sadece Twitch oynatıcı</td><td>Twitch'e gömülü, CC'yi açan izleyiciler için görünür; mobil oynatıcıda çalışır</td><td>CEA-608/708 altyazı akışı gerektirir; tüm kodlayıcılar desteklemez; sınırlı dil kapsamı</td></tr>
                     <tr><td>YouTube Live otomatik altyazılar</td><td>Sadece YouTube oynatıcı</td><td>Ücretsiz, birçok dil için otomatik etkin, VOD'da kalıcı</td><td>5–15 saniye gecikme; hızlı konuşma sırasında düşebilir</td></tr>
                     <tr><td>OBS overlay + AI altyazı kaynağı</td><td>Yayın çıktınıza yakıldı</td><td>Altyazılar platformdan bağımsız kalır; her izleyicinin ekranında aynı altyazı görünür; tam stil kontrolü</td><td>Altyazılar kayıtta kalıcı; izleyiciler kapatamaz</td></tr>
-                    <tr><td>Live Subtitles (masaüstü overlay penceresi)</td><td>Ekranınızda, OBS tarafından yakalanabilir</td><td>Sistem sesi altyazıları + çeviri; oyun + sesi yakalar; platformlar arası</td><td>İzleyicilerle paylaşmak için pencereyi OBS'de açıkça yakalamanız gerekir</td></tr>
+                    <tr><td>Live Subtitles (masaüstü overlay penceresi)</td><td>Ekranınızda, OBS tarafından yakalanabilir</td><td>Sistem sesi altyazıları + çeviri; oyun + sesi yakalar; platformlar arası</td><td>OBS'de pencere yakalama kaynağı olarak sahneye eklenir</td></tr>
                 </tbody>
             </table>
 
@@ -219,7 +219,6 @@
             <h2 id="sec-5">Yaygın streamer altyazı tuzakları</h2>
             <ul>
                 <li><strong>HUD ile altyazı çakışması:</strong> tam bir clutch anında altyazılarınız öldürme akışını veya skor tablosunu kapatır. Altyazıları oyun HUD'unun kalıcı bölgelerinin dışına yerleştirin ve farklı oyunlarda test edin.</li>
-                <li><strong>Uzun yayınlarda gecikme kayması:</strong> 3 saati aşan oturumlarda bazı AI altyazıcıları yavaş yavaş sesin gerisine düşer. Maraton yayınlarında aracı her 2 saatte bir yeniden başlatın veya otomatik kurtarma özelliği olan bir araç seçin.</li>
                 <li><strong>Sadece mikrofon kurulumunun oyun sesini yakalaması:</strong> ses arayüzünüz sinyali geri karıştırdığında (monitoring/loopback) olur. OBS ses ayarlarında mikrofon kaynağının izole olduğunu doğrulayın.</li>
                 <li><strong>Okunamayan stil:</strong> ince yazı tipi, gölgesiz beyaz metin veya aşırı küçük punto, hareketli bir oyun arka planında kaybolur. Kalın yazı tipi, koyu yarı saydam arka plan kutusu ve yeterli punto kullanın.</li>
             </ul>
@@ -234,7 +233,6 @@
 
             <h2 id="sec-7">SSS</h2>
             <p><strong>Twitch izleyicileri altyazıları otomatik olarak görüyor mu?</strong><br>Hayır, otomatik değil. Sadece kodlayıcınız CEA-608/708 altyazı akışı gönderiyorsa VE izleyiciler oynatıcıda CC düğmesini açtıysa görünür. Pratikte çoğu izleyici bu düğmeye dokunmadığı için, birçok streamer altyazıların herkes için her zaman görünür olmasını sağlamak adına OBS overlay'i tercih eder.</p>
-            <p><strong>Altyazılar yayın performansımı etkiler mi?</strong><br>Altyazı işleme, CPU veya GPU üzerinde küçük bir yük oluşturur. Modern sistemlerde maliyet genellikle %5 CPU'nun altındadır; kodlayıcı bütçeniz sıkışıksa daha küçük bir ASR (otomatik konuşma tanıma) modeli kullanın veya altyazıyı ikinci bir makineye taşıyın.</p>
             <p><strong>Bir yayını aynı anda iki dilde altyazılayabilir miyim?</strong><br>Evet. Kaynak ve hedef dili birlikte destekleyen bir masaüstü altyazı katmanı, hem orijinal konuşmayı hem de çeviriyi aynı anda gösterebilir. Küresel kitle için bu iki dilli altyazıyı OBS çıktısına gömün; böylece izleyiciler hiçbir ayar yapmadan kendi dillerinde okur.</p>
             <p><strong>Altyazılar VOD ve klipler için de kalır mı?</strong><br>Altyazıyı OBS overlay olarak gömerseniz, kayıt ve klipler de altyazılı olur — bu, sessiz oynatılan klipler için büyük bir avantajdır. Platform CC'si ise yalnızca o platformun arşivinde ve oynatıcının CC düğmesi açıkken görünür.</p>
             <p>Altyazıların teknik olarak nasıl üretildiğini daha ayrıntılı merak ediyorsanız, <a href="article-25.html" style="color:#0b6ad1;">AI tarafından üretilen canlı altyazıların nasıl çalıştığını</a> anlatan rehberimiz iyi bir devam noktasıdır.</p>

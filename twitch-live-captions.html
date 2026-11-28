@@ -96,7 +96,7 @@
         {
           "@type": "Question",
           "name": "Can streamers use this to caption their own streams?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Only for themselves. Live Subtitles is a viewer-side overlay on your own screen and is not sent to your audience. To caption your broadcast for viewers, use a broadcaster-side tool such as the OBS captions plugin or a Twitch caption extension." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, for themselves. Live Subtitles is a viewer-side overlay on your own screen. Use it to follow a co-streamer or a foreign-language game." }
         },
         {
           "@type": "Question",
@@ -177,7 +177,7 @@
                 <li>Follow voice calls with raid guests or co-streamers in other languages.</li>
                 <li>Use microphone mode to caption your own speech as a personal prompter.</li>
             </ul>
-            <p>To be clear about the limit: this is a <strong>viewer-side</strong> overlay on your own screen. Your audience does not see it. For captions your viewers can read, you need a broadcaster-side tool — see the <a href="/obs-subtitles.html" style="color:#0b6ad1;">OBS subtitles guide</a> and our comparison of <a href="/articles/en/article-28.html" style="color:#0b6ad1;">every Twitch closed-caption option</a>.</p>
+            <p>This is a <strong>viewer-side</strong> overlay on your own screen. For captions on your own broadcast, see the <a href="/obs-subtitles.html" style="color:#0b6ad1;">OBS subtitles guide</a> and our comparison of <a href="/articles/en/article-28.html" style="color:#0b6ad1;">every Twitch closed-caption option</a>.</p>
 
             <h2>Watching streamers who don't speak your language</h2>
             <p>Twitch discovery is heavily regional — the front page you see is shaped by your language settings, and most viewers never leave it. But the interesting parts of a category are often somewhere else entirely: the Korean and Chinese scenes in competitive titles, the Japanese art and music streams, the Brazilian variety channels that run when your own timezone is asleep.</p>
@@ -197,15 +197,9 @@
             </ul>
             <p>The practical consequence for a viewer is simple: on the overwhelming majority of channels, none of the above is running. You cannot install anything on someone else's stream, and waiting for thousands of individual streamers to each set up captioning is not a plan. That is the entire reason viewer-side captioning exists.</p>
 
-            <h2>Latency and accuracy on stream audio</h2>
-            <p>Captions appear roughly a second behind the speech. That delay is inherent to speech recognition — the system needs enough audio to commit to a word — and it does <strong>not</strong> slow the stream down. Live Subtitles reads audio that is already playing on your machine, so the video runs at normal speed with the text trailing slightly behind, the way broadcast captions work on television.</p>
-            <p>Accuracy on Twitch audio depends less on the app than on what the streamer's mix looks like. A host on a decent microphone in a quiet room transcribes cleanly. What degrades it is specific and predictable:</p>
-            <ul>
-                <li>Loud game audio or music sitting close to voice level in the mix.</li>
-                <li>Several people talking over each other during a collab or a raid.</li>
-                <li>Heavy stream compression on a low-bitrate mobile broadcast.</li>
-                <li>Dense in-game jargon and proper nouns — champion names, map callouts, emote spellings — which every speech model handles worst.</li>
-            </ul>
+            <h2>Getting the best results on stream audio</h2>
+            <p>Captions appear roughly a second behind the speech and do <strong>not</strong> slow the stream down. Live Subtitles reads audio that is already playing on your machine, so the video runs at normal speed.</p>
+
             <p>Two adjustments help more than any setting: nudge the stream volume up relative to other system sounds, and set the source language explicitly instead of leaving auto-detection on when you already know what the streamer speaks.</p>
 
             <h2>Does the streamer or chat see anything?</h2>
@@ -251,7 +245,7 @@
                 <p><strong>Can I add live captions to Twitch streams on Windows?</strong><br>Yes — Live Subtitles captures system audio and works with any Twitch stream in a browser or the Twitch app. No Twitch Extension needed.</p>
                 <p><strong>Can I translate a Twitch stream into my language?</strong><br>Yes. Dual subtitle mode shows the original speech and your chosen translation simultaneously in 50+ language pairs.</p>
                 <p><strong>Does Game Mode work with fullscreen Twitch streams?</strong><br>Yes — use Ctrl+Shift+L to lock captions in a click-through overlay over any fullscreen content.</p>
-                <p><strong>Can streamers use this to caption their own streams?</strong><br>Only for themselves — it is a viewer-side overlay your audience never sees. Use it to follow a co-streamer or a foreign-language game; to caption the broadcast for viewers you need a broadcaster-side tool such as the OBS captions plugin.</p>
+                <p><strong>Can streamers use this to caption their own streams?</strong><br>Yes, for themselves — it is a viewer-side overlay on your own screen. Use it to follow a co-streamer or a foreign-language game.</p>
                 <p><strong>Does Twitch have automatic captions?</strong><br>No. Twitch has no first-party automatic captioning — every caption on Twitch comes from a third-party tool the streamer installed.</p>
             </div>
         </div>

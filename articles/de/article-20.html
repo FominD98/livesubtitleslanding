@@ -155,7 +155,6 @@
             <a href="#sec-8">Schnelle Recovery-Checkliste</a>
             <a href="#sec-9">Die 5 Fragen für jeden Fehlerbericht</a>
             <a href="#sec-10">Wann Eskalation erforderlich ist</a>
-            <a href="#sec-11">Wenn die Lösung lautet: „nichts tun“</a>
             <a href="#sec-12">Warum das für die Ranglisten-Leist…</a>
             <a href="#sec-13">Vorlagen zur Dokumentation wiederk…</a>
             <a href="#sec-14">Verwandte Ressourcen</a>
@@ -173,7 +172,7 @@
         <div itemprop="articleBody">
             <p>Wenn das Untertitel-Overlay während des Spielens instabil wird, kosten planlose Reparaturversuche meist nur Zeit. Dieses Playbook gibt Ihnen eine feste Diagnose-Reihenfolge an die Hand, mit der Sie die eigentliche Ursache isolieren: Rendering-Modus, Interaktionsmodus oder ein Workflow-Mismatch im Team. Statt blind an Einstellungen zu drehen, arbeiten Sie sich Schicht für Schicht vor und stoppen bei der ersten Ebene, die das Problem reproduziert.</p>
 
-            <details class="toc-mobile"><summary>Inhalt</summary><ol><li><a href="#sec-1">Schritt 1: zuerst den Rendering-Modus prüfen</a></li><li><a href="#sec-2">Schritt 2: Lock/Game-Mode-Verhalten validieren</a></li><li><a href="#sec-3">Schritt 3: Untertitel-Layout und Dichte prüfen</a></li><li><a href="#sec-4">Schritt 4: Team-Kommunikationsformat abstimmen</a></li><li><a href="#sec-5">Warum „Untertitel erscheinen im Vollbild nicht“ selten ein Untertitel-Bug ist</a></li><li><a href="#sec-6">Diagnose-Reihenfolge, die Zeit spart</a></li><li><a href="#sec-7">Lösungsrezepte je Ursache</a></li><li><a href="#sec-8">Schnelle Recovery-Checkliste</a></li><li><a href="#sec-9">Die 5 Fragen für jeden Fehlerbericht</a></li><li><a href="#sec-10">Wann Eskalation erforderlich ist</a></li><li><a href="#sec-11">Wenn die Lösung lautet: „nichts tun“</a></li><li><a href="#sec-12">Warum das für die Ranglisten-Leistung zählt</a></li><li><a href="#sec-13">Vorlagen zur Dokumentation wiederkehrender Probleme</a></li><li><a href="#sec-14">Verwandte Ressourcen</a></li></ol></details>
+            <details class="toc-mobile"><summary>Inhalt</summary><ol><li><a href="#sec-1">Schritt 1: zuerst den Rendering-Modus prüfen</a></li><li><a href="#sec-2">Schritt 2: Lock/Game-Mode-Verhalten validieren</a></li><li><a href="#sec-3">Schritt 3: Untertitel-Layout und Dichte prüfen</a></li><li><a href="#sec-4">Schritt 4: Team-Kommunikationsformat abstimmen</a></li><li><a href="#sec-5">Warum „Untertitel erscheinen im Vollbild nicht“ selten ein Untertitel-Bug ist</a></li><li><a href="#sec-6">Diagnose-Reihenfolge, die Zeit spart</a></li><li><a href="#sec-7">Lösungsrezepte je Ursache</a></li><li><a href="#sec-8">Schnelle Recovery-Checkliste</a></li><li><a href="#sec-9">Die 5 Fragen für jeden Fehlerbericht</a></li><li><a href="#sec-10">Wann Eskalation erforderlich ist</a></li><li><a href="#sec-12">Warum das für die Ranglisten-Leistung zählt</a></li><li><a href="#sec-13">Vorlagen zur Dokumentation wiederkehrender Probleme</a></li><li><a href="#sec-14">Verwandte Ressourcen</a></li></ol></details>
             <h2 id="sec-1">Schritt 1: zuerst den Rendering-Modus prüfen</h2>
             <p>Bevor Sie überhaupt eine Untertitel-Einstellung anfassen, prüfen Sie den Anzeigemodus des Spiels. Wenn Sie sich im exklusiven Vollbild befinden und die Untertitel fehlen, wechseln Sie zu <strong>Borderless Fullscreen</strong> (randloses Vollbild). Dieser eine Schritt löst die große Mehrheit aller Sichtbarkeitsprobleme bei Desktop-Overlays, weil das Overlay im Compositor von Windows korrekt über dem Spielbild gezeichnet wird.</p>
 
@@ -244,9 +243,6 @@
 
             <h2 id="sec-10">Wann Eskalation erforderlich ist</h2>
             <p>Wenn das Overlay in bestimmten Titeln weiterhin verborgen bleibt, dokumentieren Sie das genaue Spiel, den API-Modus und den Display-Pfad. So lassen sich titelspezifische Rendering-Beschränkungen sauber von generischen Untertitel-Konfigurationsproblemen trennen und gezielt an das Support-Team weitergeben.</p>
-
-            <h2 id="sec-11">Wenn die Lösung lautet: „nichts tun“</h2>
-            <p>Eine kleine Gruppe von Titeln blockiert Compositor-Overlays bewusst während der Anti-Cheat-Prüfungen. Beispiele sind bestimmte Ranglisten-Modi, die die Swap Chain sperren, um Screen-Capture-Cheats zu verhindern. In diesen Spielen zeigt kein Untertitel-Stack im exklusiven Vollbild etwas an. Die ehrliche Antwort lautet: Nutzen Sie für genau diesen Titel Borderless Fullscreen und akzeptieren Sie den vernachlässigbaren Performance-Kompromiss.</p>
 
             <h2 id="sec-12">Warum das für die Ranglisten-Leistung zählt</h2>
             <p>Ein unzuverlässiges Overlay, das zu 90 % funktioniert, ist schlimmer als eines, das konsistent versagt. Bei konsistentem Versagen passen Sie sich an. Bei sporadischem Versagen greifen Sie immer wieder nach einem Callout, der nicht da ist, und verlieren den Rhythmus. Das Ziel der Fehlerbehebung ist nicht „läuft meistens“, sondern „läuft vorhersehbar genug, dass Sie nicht mehr darüber nachdenken müssen“.</p>

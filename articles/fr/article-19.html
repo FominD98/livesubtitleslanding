@@ -145,7 +145,6 @@
             <a href="#sec-6">Réglage de base par genre, opérati…</a>
             <a href="#sec-7">Checklist d'avant-file (90 seconde…</a>
             <a href="#sec-8">Schémas de dérive de configuration…</a>
-            <a href="#sec-9">Limites de visibilité à communique…</a>
             <a href="#sec-10">KPI à suivre</a>
             <a href="#sec-11">Ce que disent les joueurs classés …</a>
             <a href="#sec-12">Cas limite : streamer et jouer en …</a>
@@ -165,7 +164,7 @@
         <div itemprop="articleBody">
             <p>Dans les matchs classés, les équipes ne perdent pas parce que les sous-titres seraient « mauvais ». Elles perdent quand la communication devient instable : clics accidentels sur l'overlay, callouts rapides illisibles, contexte manqué dans un chat vocal multilingue. Ce guide se concentre sur une configuration fiable des <strong>sous-titres Game Mode</strong> : un overlay qui reste à sa place, ne vole jamais le focus et transforme la voix de l'équipe en lignes lisibles d'un coup d'œil, même au milieu d'un clutch.</p>
 
-            <details class="toc-mobile"><summary>Sommaire</summary><ol><li><a href="#sec-1">Principe central : la stabilité avant les retouches visuelles</a></li><li><a href="#sec-2">Configuration de base recommandée</a></li><li><a href="#sec-3">Pourquoi la plupart des joueurs n'atteignent jamais une config compétitive stable</a></li><li><a href="#sec-4">Le modèle mental à 3 couches : rendu, interaction, communication</a></li><li><a href="#sec-5">Workflow d'équipe qui améliore la qualité des callouts</a></li><li><a href="#sec-6">Réglage de base par genre, opérationnel dès le premier jour</a></li><li><a href="#sec-7">Checklist d'avant-file (90 secondes avant de cliquer sur Jouer)</a></li><li><a href="#sec-8">Schémas de dérive de configuration et comment les éviter</a></li><li><a href="#sec-9">Limites de visibilité à communiquer clairement</a></li><li><a href="#sec-10">KPI à suivre</a></li><li><a href="#sec-11">Ce que disent les joueurs classés après être passés à une config figée</a></li><li><a href="#sec-12">Cas limite : streamer et jouer en classé en même temps</a></li><li><a href="#sec-13">Si le match reste chaotique alors que les sous-titres fonctionnent parfaitement</a></li><li><a href="#sec-14">Ressources associées</a></li></ol></details>
+            <details class="toc-mobile"><summary>Sommaire</summary><ol><li><a href="#sec-1">Principe central : la stabilité avant les retouches visuelles</a></li><li><a href="#sec-2">Configuration de base recommandée</a></li><li><a href="#sec-3">Pourquoi la plupart des joueurs n'atteignent jamais une config compétitive stable</a></li><li><a href="#sec-4">Le modèle mental à 3 couches : rendu, interaction, communication</a></li><li><a href="#sec-5">Workflow d'équipe qui améliore la qualité des callouts</a></li><li><a href="#sec-6">Réglage de base par genre, opérationnel dès le premier jour</a></li><li><a href="#sec-7">Checklist d'avant-file (90 secondes avant de cliquer sur Jouer)</a></li><li><a href="#sec-8">Schémas de dérive de configuration et comment les éviter</a></li><li><a href="#sec-10">KPI à suivre</a></li><li><a href="#sec-11">Ce que disent les joueurs classés après être passés à une config figée</a></li><li><a href="#sec-12">Cas limite : streamer et jouer en classé en même temps</a></li><li><a href="#sec-13">Si le match reste chaotique alors que les sous-titres fonctionnent parfaitement</a></li><li><a href="#sec-14">Ressources associées</a></li></ol></details>
             <h2 id="sec-1">Principe central : la stabilité avant les retouches visuelles</h2>
             <p>Le style de police compte beaucoup moins que le comportement d'interaction. Si l'overlay peut détourner l'attention ou capter un clic dans un moment décisif, le système échoue — quelle que soit la beauté de la typographie. Priorisez trois choses dans cet ordre : le verrouillage (Lock/Game Mode), un hotkey unique et clair, puis un rendu plein écran prévisible. Tout le reste — couleur, taille, ombrage — n'est qu'un réglage cosmétique qui ne doit jamais introduire d'instabilité.</p>
 
@@ -186,7 +185,7 @@
             <p>Pour diagnostiquer le Game Mode rapidement, séparez la pile d'overlay en trois couches indépendantes. Chaque couche échoue pour une raison différente et se corrige à un endroit différent.</p>
 
             <h3>Couche 1 : le chemin de rendu</h3>
-            <p>La visibilité même de votre fenêtre de sous-titres dépend du mode d'affichage du jeu. Le <strong>plein écran exclusif</strong> utilise une swap chain dédiée qui masque les surfaces du compositeur de bureau ; c'est pourquoi certains titres « perdent » l'overlay pendant les phases tendues. Passez en <strong>Borderless Fullscreen</strong> (parfois nommé « Plein écran fenêtré ») pour laisser le compositeur de Windows aux commandes. Sous Windows 11, ce mode débloque aussi l'Auto HDR sans sacrifier la visibilité de l'overlay.</p>
+            <p>La visibilité même de votre fenêtre de sous-titres dépend du mode d'affichage du jeu. Le <strong>plein écran exclusif</strong> utilise une swap chain dédiée qui masque les surfaces du compositeur de bureau . Passez en <strong>Borderless Fullscreen</strong> (parfois nommé « Plein écran fenêtré ») pour laisser le compositeur de Windows aux commandes et garder la fenêtre de sous-titres à l'écran. Sous Windows 11, ce mode débloque aussi l'Auto HDR sans sacrifier la visibilité de l'overlay.</p>
 
             <h3>Couche 2 : le chemin d'interaction</h3>
             <p>Si l'overlay est visible mais capte accidentellement le focus, vos clics atterrissent sur la fenêtre de sous-titres au lieu du jeu. Le Lock/Game Mode activé via <strong>Ctrl+Shift+L</strong> rend l'overlay « pass-through » : les événements d'entrée se propagent au jeu, l'overlay continue de s'afficher, et vous ne perdez jamais le contrôle pendant un peek.</p>
@@ -250,9 +249,6 @@
                 <li><strong>Le « nouveau hotkey à chaque réinstallation ».</strong> Les pilotes se mettent à jour, les raccourcis se réinitialisent. Gardez une note d'une ligne en message épinglé Discord : « Ctrl+Shift+L = bascule du verrou de sous-titres ». Revérifiez après chaque mise à jour de fonctionnalités Windows.</li>
                 <li><strong>L'« overlay baladeur ».</strong> Tirer l'overlay vers une nouvelle position avant chaque changement de genre fait fuiter des pixels fractionnaires sur le mauvais écran en configuration multi-moniteurs. Choisissez une position par profil de jeu et ne le déplacez jamais à la main.</li>
             </ul>
-
-            <h2 id="sec-9">Limites de visibilité à communiquer clairement</h2>
-            <p>Certains chemins de rendu plein écran exclusif peuvent masquer les overlays de bureau. C'est une contrainte du chemin de rendu, pas forcément un bug du moteur de sous-titres. Pour une fiabilité opérationnelle, privilégiez le borderless fullscreen dès que le titre le permet.</p>
 
             <h2 id="sec-10">KPI à suivre</h2>
             <ul>

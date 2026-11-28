@@ -155,7 +155,6 @@
             <a href="#sec-8">Checklist de recuperação rápida</a>
             <a href="#sec-9">As 5 perguntas de todo relatório d…</a>
             <a href="#sec-10">Quando é necessário escalar</a>
-            <a href="#sec-11">Quando a "correção" é não fazer nada</a>
             <a href="#sec-12">Por que isso importa para o desemp…</a>
             <a href="#sec-13">Modelos para documentar problemas …</a>
             <a href="#sec-14">Recursos relacionados</a>
@@ -173,7 +172,7 @@
         <div itemprop="articleBody">
             <p>Quando o overlay de legendas fica instável durante o jogo, tentar correções aleatórias quase sempre desperdiça tempo. Este guia define uma ordem objetiva de diagnóstico para isolar a causa-raiz em poucos minutos: ela pode estar no modo de renderização, no modo de interação ou em um conflito de fluxo de trabalho. Em vez de mexer cegamente nas opções da legenda, você segue uma sequência que elimina hipóteses uma a uma até que o problema reapareça de forma reproduzível.</p>
 
-            <details class="toc-mobile"><summary>Conteúdo</summary><ol><li><a href="#sec-1">Por que "as legendas não aparecem em tela cheia" raramente é um bug de legenda</a></li><li><a href="#sec-2">Etapa 1: verifique primeiro o modo de renderização</a></li><li><a href="#sec-3">Etapa 2: valide o comportamento do Lock/Game Mode</a></li><li><a href="#sec-4">Etapa 3: verifique o layout e a densidade das legendas</a></li><li><a href="#sec-5">Etapa 4: alinhe o formato de comunicação da equipe</a></li><li><a href="#sec-6">Ordem de diagnóstico que economiza tempo</a></li><li><a href="#sec-7">Receitas de correção por causa</a></li><li><a href="#sec-8">Checklist de recuperação rápida</a></li><li><a href="#sec-9">As 5 perguntas de todo relatório de bug</a></li><li><a href="#sec-10">Quando é necessário escalar</a></li><li><a href="#sec-11">Quando a "correção" é não fazer nada</a></li><li><a href="#sec-12">Por que isso importa para o desempenho ranqueado</a></li><li><a href="#sec-13">Modelos para documentar problemas recorrentes</a></li><li><a href="#sec-14">Recursos relacionados</a></li></ol></details>
+            <details class="toc-mobile"><summary>Conteúdo</summary><ol><li><a href="#sec-1">Por que "as legendas não aparecem em tela cheia" raramente é um bug de legenda</a></li><li><a href="#sec-2">Etapa 1: verifique primeiro o modo de renderização</a></li><li><a href="#sec-3">Etapa 2: valide o comportamento do Lock/Game Mode</a></li><li><a href="#sec-4">Etapa 3: verifique o layout e a densidade das legendas</a></li><li><a href="#sec-5">Etapa 4: alinhe o formato de comunicação da equipe</a></li><li><a href="#sec-6">Ordem de diagnóstico que economiza tempo</a></li><li><a href="#sec-7">Receitas de correção por causa</a></li><li><a href="#sec-8">Checklist de recuperação rápida</a></li><li><a href="#sec-9">As 5 perguntas de todo relatório de bug</a></li><li><a href="#sec-10">Quando é necessário escalar</a></li><li><a href="#sec-12">Por que isso importa para o desempenho ranqueado</a></li><li><a href="#sec-13">Modelos para documentar problemas recorrentes</a></li><li><a href="#sec-14">Recursos relacionados</a></li></ol></details>
             <h2 id="sec-1">Por que "as legendas não aparecem em tela cheia" raramente é um bug de legenda</h2>
             <p>Quando um jogador relata que as legendas somem durante a partida, o instinto é culpar o motor de legendas. Na prática, mais de 80% dos casos que analisamos têm origem em uma de três causas que nada têm a ver com o pipeline de legendas: <strong>renderização por swap chain exclusiva</strong>, <strong>caminho de composição HDR</strong> ou <strong>colisão entre overlays de terceiros</strong>. Enquanto essas três não forem descartadas, mexer nas configurações de legenda só faz o problema mudar de lugar, não desaparecer. É por isso que o primeiro passo nunca é abrir o painel da legenda, e sim confirmar como o jogo está desenhando a imagem na tela.</p>
 
@@ -241,9 +240,6 @@
 
             <h2 id="sec-10">Quando é necessário escalar</h2>
             <p>Se o overlay continuar oculto em títulos específicos, documente o jogo exato, o modo de API e o caminho de exibição. Isso ajuda a separar limitações de renderização próprias daquele título de problemas genéricos de configuração de legenda, e dá ao suporte um caso reproduzível em vez de um relato vago.</p>
-
-            <h2 id="sec-11">Quando a "correção" é não fazer nada</h2>
-            <p>Um pequeno conjunto de títulos bloqueia propositalmente overlays do compositor durante verificações anticheat. É o caso de certos modos ranqueados que travam a swap chain para impedir trapaças de captura de tela. Nesses jogos, nenhuma pilha de legendas será exibida em fullscreen exclusivo. A resposta honesta é: use Borderless Fullscreen naquele título específico e aceite a troca de desempenho desprezível.</p>
 
             <h2 id="sec-12">Por que isso importa para o desempenho ranqueado</h2>
             <p>Um overlay instável que funciona em 90% das vezes é pior do que um que falha sempre. Com uma falha consistente, você se adapta. Com uma falha intermitente, você continua buscando um callout que não está lá e perde o ritmo. O objetivo do diagnóstico não é "fazer funcionar na maioria das vezes" — é "torná-lo previsível o suficiente para você parar de pensar nele".</p>

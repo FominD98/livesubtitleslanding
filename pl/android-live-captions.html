@@ -31,6 +31,11 @@
     <link rel="alternate" hreflang="pt" href="https://live-subtitles.com/pt/android-live-captions.html" />
     <link rel="alternate" hreflang="pl" href="https://live-subtitles.com/pl/android-live-captions.html" />
     <link rel="alternate" hreflang="nl" href="https://live-subtitles.com/nl/android-live-captions.html" />
+    <link rel="alternate" hreflang="ar" href="https://live-subtitles.com/ar/android-live-captions.html" />
+    <link rel="alternate" hreflang="hi" href="https://live-subtitles.com/hi/android-live-captions.html" />
+    <link rel="alternate" hreflang="tr" href="https://live-subtitles.com/tr/android-live-captions.html" />
+    <link rel="alternate" hreflang="uk" href="https://live-subtitles.com/uk/android-live-captions.html" />
+    <link rel="alternate" hreflang="zh" href="https://live-subtitles.com/zh/android-live-captions.html" />
     <meta property="og:type" content="website">
     <meta property="og:title" content="Napisy na żywo i podwójne tłumaczenie na Androidzie — aplikacja AI | Live Subtitles">
     <meta property="og:description" content="Pływająca nakładka z napisami na żywo i podwójnym tłumaczeniem nad dowolną aplikacją na Androidzie. 50+ języków, dźwięk systemowy lub mikrofon, wypróbuj bezpłatnie.">
@@ -46,7 +51,8 @@
     {
       "@context": "https://schema.org",
       "@type": "MobileApplication",
-      "name": "Live Subtitles: AI Translator",
+      "name": "Live Subtitles: Tłumacz AI",
+      "alternateName": ["Live Subtitles", "Live Subtitles: Live Translate"],
       "operatingSystem": "Android 10 i nowszy",
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Napisy na żywo i tłumaczenie",
@@ -82,7 +88,7 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Zainstaluj Live Subtitles",
-          "text": "Pobierz Live Subtitles: AI Translator z Google Play i otwórz aplikację. Rejestracja nie jest wymagana, możesz od razu wypróbować aplikację bezpłatnie."
+          "text": "Pobierz Live Subtitles: Tłumacz AI z Google Play i otwórz aplikację. Rejestracja nie jest wymagana, możesz od razu wypróbować aplikację bezpłatnie."
         },
         {
           "@type": "HowToStep",
@@ -94,7 +100,7 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Wybierz źródło dźwięku",
-          "text": "Dźwięk systemowy — aby tworzyć napisy do wszystkiego, co odtwarza telefon (wideo, transmisja, podcast, gra), lub Mikrofon — aby rozpoznawać i tłumaczyć mowę w pomieszczeniu, w tym rozmowy telefoniczne i czaty głosowe, ponieważ Android nie pozwala Dźwiękowi systemowemu odczytywać dźwięku połączeń. Dźwięk systemowy przy każdej sesji prosi o jednorazowe potwierdzenie przechwytywania ekranu/dźwięku — to prośba systemu Android, a nie aplikacji Live Subtitles."
+          "text": "Dźwięk systemowy — aby tworzyć napisy do wszystkiego, co odtwarza telefon (wideo, transmisja, podcast, gra), lub Mikrofon — aby rozpoznawać i tłumaczyć mowę w pomieszczeniu, w tym rozmowy telefoniczne i czaty głosowe (ustaw rozmowę na głośnik). Dźwięk systemowy przy każdej sesji prosi o jednorazowe potwierdzenie przechwytywania ekranu/dźwięku — to prośba systemu Android, a nie aplikacji Live Subtitles."
         },
         {
           "@type": "HowToStep",
@@ -134,18 +140,8 @@
         },
         {
           "@type": "Question",
-          "name": "Czy potrzebne jest połączenie z internetem?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Tak. Rozpoznawanie mowy i tłumaczenie działają w chmurze, więc potrzebne jest stabilne połączenie z internetem mobilnym lub Wi-Fi. Nie ma trybu offline." }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy działa z Netflixem, Prime Video lub innymi serwisami streamingowymi?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Tryb dźwięku systemowego przechwytuje dźwięk z większości aplikacji — YouTube, przeglądarek, gier, podcastów, transmisji na żywo. Dźwięk chroniony DRM z usług takich jak Netflix, Prime Video czy Disney+ jest celowo wyciszany przez Androida przy każdej próbie przechwycenia, więc tryb dźwięku systemowego nie może go odczytać. W takich aplikacjach przełącz się na tryb Mikrofon: mikrofon telefonu odbiera dźwięk z głośnika, a Live Subtitles tworzy napisy i tłumaczenie na tej podstawie." }
-        },
-        {
-          "@type": "Question",
           "name": "Czy tłumaczy rozmowy w WhatsApp, Zoom, Teams lub zwykłe połączenia telefoniczne?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Nie przez tryb dźwięku systemowego. Android oddziela dźwięk połączeń i czatów głosowych od odtwarzania mediów, więc tryb dźwięku systemowego nie może go odczytać — niezależnie od tego, czy to zwykłe połączenie telefoniczne, czy rozmowa przez aplikację taką jak WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams lub Discord. Do rozmowy przełącz się na tryb Mikrofon, aby aplikacja nasłuchiwała przez mikrofon telefonu." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Tak, przez tryb Mikrofon. Do rozmowy telefonicznej lub przez WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams albo Discord ustaw rozmowę na głośnik i włącz tryb Mikrofon: aplikacja nasłuchuje przez mikrofon telefonu i tworzy napisy oraz tłumaczenie." }
         },
         {
           "@type": "Question",
@@ -166,11 +162,6 @@
           "@type": "Question",
           "name": "Dlaczego Android pokazuje powiadomienie podczas korzystania z aplikacji?",
           "acceptedAnswer": { "@type": "Answer", "text": "Przechwytywanie dźwięku w tle jest możliwe tylko przez usługę pierwszoplanową (foreground service), a Android zawsze pokazuje trwałe powiadomienie, gdy taka usługa działa. To standardowe powiadomienie systemowe, a nie oznaka dodatkowego nagrywania." }
-        },
-        {
-          "@type": "Question",
-          "name": "Czy aplikacja rozróżnia różnych mówców?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Nie. Live Subtitles pokazuje oryginalną wypowiedź i jej tłumaczenie, ale nie oznacza ani nie rozróżnia poszczególnych mówców." }
         }
       ]
     }
@@ -241,7 +232,7 @@
             <p>Po przyznaniu uprawnienia do nakładki napisy pozostają na wierzchu niezależnie od tego, czego używasz — przełączaj się między YouTube, transmisją lub grą, a napisy pozostaną widoczne, da się je przeciągać i zmieniać ich rozmiar.</p>
 
             <h3>Dwa sposoby przechwytywania dźwięku</h3>
-            <p><strong>Dźwięk systemowy</strong> odczytuje to, co odtwarza telefon — filmy, gry, podcasty, transmisje na żywo — za pomocą systemowego API przechwytywania ekranu/dźwięku Androida. Nie może odczytywać rozmów ani czatów głosowych: Android celowo oddziela ten dźwięk od odtwarzania mediów, niezależnie od tego, czy to zwykłe połączenie telefoniczne, czy rozmowa przez aplikację taką jak WhatsApp, Zoom, Google Meet, Microsoft Teams lub Discord. Ten przypadek obejmuje tryb <strong>Mikrofon</strong> — nasłuchuje przez mikrofon telefonu: podczas rozmowy na głośniku, rozmowy na żywo, wykładu lub przewodnika mówiącego w nieznanym ci języku.</p>
+            <p><strong>Dźwięk systemowy</strong> odczytuje to, co odtwarza telefon — filmy, gry, podcasty, transmisje na żywo — za pomocą systemowego API przechwytywania ekranu/dźwięku Androida. Tryb <strong>Mikrofon</strong> nasłuchuje przez mikrofon telefonu: podczas rozmowy na głośniku, rozmowy na żywo, wykładu lub przewodnika mówiącego w nieznanym ci języku.</p>
 
             <h3>Podwójne napisy, ponad 50 języków</h3>
             <p>Oryginalna wypowiedź i wybrane tłumaczenie są pokazywane razem na ekranie, dzięki czemu oryginalne sformułowanie nie ginie w momencie tłumaczenia. Przydaje się to zarówno do śledzenia znaczenia, jak i do stopniowej nauki języka.</p>
@@ -257,10 +248,6 @@
                 <li><strong>Wybierz języki i zacznij.</strong> Wybierz język mówiony (lub automatyczne wykrywanie) i język tłumaczenia, włącz podwójne napisy — pojawi się nakładka.</li>
             </ol>
 
-            <div class="callout">
-                <strong>Czego nie przechwyci Dźwięk systemowy:</strong> rozmów i czatów głosowych w aplikacjach takich jak WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams, Discord, czy w zwykłym telefonie — Android kieruje dźwięk połączeń osobno od odtwarzania mediów, więc tryb dźwięku systemowego nie może go odczytać. To samo dotyczy dźwięku chronionego DRM z serwisów Netflix, Prime Video, Disney+ i podobnych. W obu przypadkach przełącz się na tryb Mikrofon: skieruj telefon na głośnik (lub na osobę mówiącą) — a Live Subtitles stworzy napisy i przetłumaczy to, co usłyszy.
-            </div>
-
             <h2>Wbudowane napisy Androida kontra Live Subtitles</h2>
             <table class="cmp">
                 <thead>
@@ -272,7 +259,6 @@
                     <tr><td>Napisy do rozmowy na żywo w pomieszczeniu</td><td class="no">Brak takiej funkcji</td><td class="yes">Tryb Mikrofon</td></tr>
                     <tr><td>Nakładka działa nad dowolną aplikacją</td><td class="yes">Tak</td><td class="yes">Tak</td></tr>
                     <tr><td>Dostosowanie czcionki, koloru, przezroczystości, pozycji</td><td class="no">Ograniczone</td><td class="yes">Pełna kontrola</td></tr>
-                    <tr><td>Wymagany internet</td><td class="yes">Nie — działa na urządzeniu</td><td class="no">Tak — rozpoznawanie i tłumaczenie w chmurze</td></tr>
                 </tbody>
             </table>
 
@@ -292,13 +278,12 @@
             <h2>Wskazówki dla lepszych efektów</h2>
             <ul>
                 <li><strong>Przyznaj uprawnienie do nakładki od razu</strong> — aplikacja poprosi o nie automatycznie, ale zrobienie tego ręcznie w ustawieniach wcześniej oszczędza dodatkowy krok w trakcie sesji.</li>
-                <li><strong>Ustaw język mówiony jawnie</strong>, jeśli go znasz; automatyczne wykrywanie trwa nieco dłużej i może pomylić blisko spokrewnione języki.</li>
+                <li><strong>Ustaw język mówiony jawnie</strong>, jeśli go znasz.</li>
                 <li><strong>Wyłącz agresywną optymalizację baterii dla aplikacji</strong> na telefonach, które agresywnie zamykają usługi pierwszoplanowe działające w tle (częste w niektórych nakładkach producentów), aby sesja się nie przerwała.</li>
-                <li><strong>Do aplikacji streamingowych z DRM używaj trybu Mikrofon</strong> zamiast dźwięku systemowego, ponieważ ich dźwięku nie da się przechwycić bezpośrednio.</li>
             </ul>
 
             <h2>Cena i bezpłatne minuty</h2>
-            <p>Live Subtitles jest bezpłatny do zainstalowania, a każda nowa instalacja od razu otrzymuje bezpłatne minuty — bez karty kredytowej. Potem można wykupić subskrypcję lub jednorazowe pakiety minut bezpośrednio w aplikacji; aktualne ceny i plany są pokazane tam oraz w ofercie Google Play. To samo konto obejmuje również wersje na Windows, macOS i iOS.</p>
+            <p>Live Subtitles jest bezpłatny do zainstalowania, a każda nowa instalacja od razu otrzymuje bezpłatne minuty — bez karty kredytowej. Potem można wykupić subskrypcję lub jednorazowe pakiety minut bezpośrednio w aplikacji; aktualne ceny i plany są pokazane tam oraz w ofercie Google Play.</p>
 
             <a class="cta" href="https://play.google.com/store/apps/details?id=com.livesubtitles.android" target="_blank" rel="noopener">Pobierz z Google Play</a>
 
@@ -307,20 +292,17 @@
                     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Pobierz Live Subtitles z Google Play" width="646" height="250" style="height: 48px; width: auto;">
                 </a>
             </div>
-            <p class="muted" style="margin-top:10px;">Dostępne również na <a href="https://apps.microsoft.com/detail/9ph1r9djg47s" style="color:#0b6ad1;">Windows</a> oraz <a href="https://apps.apple.com/app/live-captions-translator/id6760197210" style="color:#0b6ad1;">iOS / macOS</a>.</p>
+            <p class="muted" style="margin-top:10px;">Dostępne również na <a href="/translate-any-audio-in-real-time-pc.html" style="color:#0b6ad1;">Windows</a> (Microsoft Store: Live Subtitles), <a href="/pl/iphone-live-captions.html" style="color:#0b6ad1;">iPhone i iPad</a> oraz <a href="/mac-live-captions.html" style="color:#0b6ad1;">Mac</a> (App Store: Live Translator: AI Subtitles). Wszystkie wersje: <a href="/pl/download.html" style="color:#0b6ad1;">strona pobierania</a>.</p>
 
             <div class="faq">
                 <h2 style="margin-top:0;">Najczęstsze pytania</h2>
                 <p><strong>Jak pozwolić aplikacji na wyświetlanie napisów nad innymi aplikacjami?</strong><br>Live Subtitles samo otwiera ekran uprawnienia „Wyświetlanie nad innymi aplikacjami” przy pierwszym uruchomieniu sesji — wystarczy włączyć przełącznik. Można to też zrobić ręcznie: Ustawienia Androida &gt; Aplikacje &gt; Live Subtitles &gt; Wyświetlanie nad innymi aplikacjami (nazwa różni się nieznacznie w zależności od producenta telefonu).</p>
                 <p><strong>Jakie wersje Androida i telefony są obsługiwane?</strong><br>Android 10 (poziom API 29) i nowszy, na telefonach dowolnego producenta — przechwytywanie dźwięku i uprawnienie do nakładki to standardowe API Androida, a nie funkcje konkretnej marki.</p>
-                <p><strong>Czy potrzebne jest połączenie z internetem?</strong><br>Tak. Rozpoznawanie mowy i tłumaczenie działają w chmurze, więc potrzebne jest stabilne połączenie. Nie ma trybu offline.</p>
-                <p><strong>Czy działa z Netflixem, Prime Video lub innymi serwisami streamingowymi?</strong><br>Tryb dźwięku systemowego przechwytuje dźwięk z większości aplikacji — YouTube, przeglądarek, gier, podcastów, transmisji na żywo. Dźwięk chroniony DRM z usług takich jak Netflix, Prime Video czy Disney+ jest celowo wyciszany przez Androida przy każdej próbie przechwycenia. Przełącz się na tryb Mikrofon i skieruj telefon na głośnik, aby mimo to uzyskać napisy.</p>
-                <p><strong>Czy tłumaczy rozmowy w WhatsApp, Zoom, Teams lub zwykłe połączenia telefoniczne?</strong><br>Nie przez tryb dźwięku systemowego. Android oddziela dźwięk połączeń i czatów głosowych od odtwarzania mediów, więc tryb dźwięku systemowego nie może go odczytać — niezależnie od tego, czy to zwykłe połączenie, czy rozmowa przez WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams lub Discord. Przełącz się na tryb Mikrofon, aby aplikacja nasłuchiwała przez mikrofon telefonu.</p>
+                <p><strong>Czy tłumaczy rozmowy w WhatsApp, Zoom, Teams lub zwykłe połączenia telefoniczne?</strong><br>Tak, przez tryb Mikrofon. Do rozmowy telefonicznej lub przez WhatsApp, Telegram, Zoom, Google Meet, Microsoft Teams albo Discord ustaw rozmowę na głośnik i włącz tryb Mikrofon: aplikacja nasłuchuje przez mikrofon telefonu i tworzy napisy oraz tłumaczenie.</p>
                 <p><strong>Czy można tworzyć napisy do rozmowy na żywo w pomieszczeniu?</strong><br>Tak — tryb Mikrofon rozpoznaje i tłumaczy mowę w pomieszczeniu, przydatne w podróży, podczas rozmowy na głośniku, lub w rozmowie z kimś, kto nie mówi w twoim języku.</p>
                 <p><strong>Ile języków jest obsługiwanych?</strong><br>Ponad 50 języków tłumaczenia, z podwójnymi napisami pokazującymi razem oryginał i tłumaczenie.</p>
                 <p><strong>Czy można wypróbować bezpłatnie?</strong><br>Tak. Każda nowa instalacja otrzymuje bezpłatne minuty, bez karty kredytowej. Subskrypcje i jednorazowe pakiety minut są dostępne później — w aplikacji i w ofercie Google Play.</p>
                 <p><strong>Dlaczego Android pokazuje powiadomienie podczas korzystania z aplikacji?</strong><br>Przechwytywanie dźwięku w tle wymaga usługi pierwszoplanowej, a Android zawsze pokazuje trwałe powiadomienie, gdy taka usługa działa. To standardowe powiadomienie, a nie oznaka dodatkowego nagrywania.</p>
-                <p><strong>Czy aplikacja rozróżnia różnych mówców?</strong><br>Nie. Pokazuje oryginalną wypowiedź i jej tłumaczenie, ale nie oznacza ani nie rozróżnia poszczególnych mówców.</p>
             </div>
 
             <h2>Powiązane materiały</h2>
