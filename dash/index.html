@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://dash-api.live-subtitles.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>Dashboard</title>
-<link rel="stylesheet" href="dash.css?v=07a83bf116">
+<link rel="stylesheet" href="dash.css?v=656be4ce0b">
 </head>
 <body>
 <div class="viz-root">
@@ -21,6 +21,7 @@
         <button role="tab" data-tab="sales" aria-selected="true">Sales</button>
         <button role="tab" data-tab="aso" aria-selected="false">ASO</button>
         <button role="tab" data-tab="search" aria-selected="false">Google</button>
+        <button role="tab" data-tab="geo" aria-selected="false">GEO</button>
         <button role="tab" data-tab="weekly" aria-selected="false">Weekly</button>
         <button role="tab" data-tab="funnel" aria-selected="false">Funnel</button>
         <button role="tab" data-tab="subs" aria-selected="false">Subscriptions</button>
@@ -166,6 +167,69 @@
         <div class="scroll wide"><table class="tbl" id="tbl-search"></table></div>
         <p class="muted small">Rank among regular Google results, first page only (&gt;10 = not on page 1). Arrows: change vs 7 days ago. AI answer: ✓ cites us, ✗ answer shown but not citing us, · no AI answer for this query. Keywords: Live Subtitles from docs/seo/rank-tracking.md (P1/P2), Live Captions from its Store listing.</p>
       </section>
+    </main>
+
+    <main id="tab-geo" class="tab-panel" hidden>
+      <p class="muted small" id="geo-unsupported" hidden>GEO is tracked for Live Subtitles only.</p>
+      <section class="tiles" id="geo-tiles"></section>
+      <p class="muted small" id="geo-note"></p>
+
+      <div class="grid2">
+        <section class="card">
+          <div class="card-head">
+            <h2>Android installs from AI assistants</h2>
+            <span class="muted" id="geo-play-note"></span>
+          </div>
+          <div class="chart"><canvas id="chart-geo-play"></canvas></div>
+        </section>
+        <section class="card">
+          <div class="card-head">
+            <h2>Website visits from AI assistants</h2>
+            <span class="muted" id="geo-site-note"></span>
+          </div>
+          <div class="chart"><canvas id="chart-geo-site"></canvas></div>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="card-head"><h2>By assistant</h2></div>
+        <div class="scroll wide"><table class="tbl" id="tbl-geo-engines"></table></div>
+        <p class="muted small">Android: Google Play counts visitors and installs by the utm_source an assistant adds to its link (ChatGPT adds chatgpt.com); small sources are folded into "Other" by Play. Website: GA4 sessions on live-subtitles.com by session source; store clicks are clicks on store buttons during those visits. Microsoft Store and App Store don't report which visits came from an assistant.</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>What AI assistants answer</h2>
+          <div class="filters"><select id="geo-engine" aria-label="Assistant"></select></div>
+        </div>
+        <p class="muted small" id="geo-probe-note"></p>
+        <div class="scroll wide"><table class="tbl" id="tbl-geo-probe"></table></div>
+        <div class="grid2 geo-probe-detail">
+          <div>
+            <h3>Apps most often listed in the top 3 (questions about apps)</h3>
+            <div class="scroll"><table class="tbl" id="tbl-geo-rivals"></table></div>
+          </div>
+          <div>
+            <h3 id="geo-answer-title">Answer</h3>
+            <pre class="geo-answer" id="geo-answer">Click a cell in the table to read that answer.</pre>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid2">
+        <section class="card">
+          <div class="card-head"><h2>Pages people land on from AI</h2></div>
+          <div class="scroll"><table class="tbl" id="tbl-geo-pages"></table></div>
+        </section>
+        <section class="card">
+          <div class="card-head">
+            <h2>Google AI answers: do they link to us?</h2>
+            <span class="muted" id="geo-ai-note"></span>
+          </div>
+          <div class="chart short"><canvas id="chart-geo-ai"></canvas></div>
+          <div class="scroll"><table class="tbl" id="tbl-geo-ai"></table></div>
+        </section>
+      </div>
     </main>
 
     <main id="tab-aso" class="tab-panel" hidden>
@@ -553,6 +617,6 @@
   </div>
 </div>
 <script src="chart.umd.min.js?v=9653a0813d"></script>
-<script src="app.js?v=98113a43dd"></script>
+<script src="app.js?v=3115e0e19c"></script>
 </body>
 </html>

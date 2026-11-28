@@ -117,6 +117,10 @@ h3 { font-size: 13px; margin: 0 0 8px; font-weight: 500; }
 
 .chart { position: relative; height: 280px; }
 .chart.tall { height: 420px; }
+.chart.short { height: 190px; margin-bottom: 12px; }
+.geo-probe-detail { margin-top: 16px; }
+.geo-answer { white-space: pre-wrap; max-height: 440px; overflow: auto; margin: 0; font-family: inherit; font-size: 13px; line-height: 1.5; color: var(--text-secondary); }
+.tbl td.geo-cell { cursor: pointer; }
 .scroll { max-height: 440px; overflow: auto; }
 
 .tbl { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin-top: 12px; }

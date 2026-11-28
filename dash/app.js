@@ -1094,6 +1094,245 @@ function renderSearch() {
         "No checks yet");
 }
 
+/* ---------- GEO: traffic from AI assistants ---------- */
+
+const ENGINES = [
+    { id: "chatgpt", name: "ChatGPT", color: "--series-1" },
+    { id: "perplexity", name: "Perplexity", color: "--series-2" },
+    { id: "gemini", name: "Gemini", color: "--series-3" },
+    { id: "copilot", name: "Copilot", color: "--series-4" },
+    { id: "claude", name: "Claude", color: "--series-5" },
+    { id: "deepseek", name: "DeepSeek", color: "--series-6" },
+    { id: "grok", name: "Grok", color: "--series-7" },
+    { id: "meta", name: "Meta AI", color: "--text-muted" },
+    { id: "mistral", name: "Mistral", color: "--text-muted" },
+    { id: "other", name: "Other AI", color: "--text-muted" },
+];
+
+function renderGeo() {
+    const d = state.geo;
+    const unsupported = Boolean(d.unsupported);
+    document.querySelectorAll("#tab-geo > :not(#geo-unsupported)").forEach((n) => { n.hidden = unsupported; });
+    document.getElementById("geo-unsupported").hidden = !unsupported;
+    if (unsupported) return;
+
+    const src = d.sources.find((s) => s.name === "geo");
+    const R = d.range;
+    const playTo = (src?.note?.match(/play to (\d{4}-\d{2}-\d{2})/) || [])[1] || shiftDay(R.from, -1);
+    const siteTo = src?.covered_to || shiftDay(isoDay(new Date()), -1);
+    const compare = R.compare !== "none";
+    // одинаковое число покрытых дней в обоих периодах: последние дни ещё не пришли в отчёты
+    const covered = (to) => {
+        const end = to < R.to ? to : R.to;
+        return end < R.from ? 0 : dayDiff(R.from, end) + 1;
+    };
+    const within = (r, start, days) => r.day >= start && r.day < shiftDay(start, days);
+    const total = (rows, start, days, channel, test) => sum(rows.filter((r) => r.channel === channel && test(r) && within(r, start, days)), (r) => r.value);
+    const ai = (metric) => (r) => r.metric === metric && r.engine !== "_all";
+    const all = (metric) => (r) => r.metric === metric && r.engine === "_all";
+    const click = (r) => r.metric.startsWith("click_");
+    const pair = (channel, test, to) => {
+        const days = covered(to);
+        return [total(d.daily, R.from, days, channel, test), compare ? total(d.prev, R.cFrom, days, channel, test) : null];
+    };
+
+    const [aiInstalls, aiInstallsPrev] = pair("play", ai("installs"), playTo);
+    const [allInstalls] = pair("play", all("installs"), playTo);
+    const [aiVisits, aiVisitsPrev] = pair("site", ai("sessions"), siteTo);
+    const [allVisits] = pair("site", all("sessions"), siteTo);
+    const [aiClicks, aiClicksPrev] = pair("site", click, siteTo);
+    const lastAi = d.aiTrend[d.aiTrend.length - 1] || {};
+    const daySeries = (channel, metric, to) => {
+        const by = {};
+        for (const r of d.daily) if (r.channel === channel && r.metric === metric && r.engine !== "_all" && r.day <= to) by[r.day] = (by[r.day] || 0) + r.value;
+        return Object.keys(by).sort().map((k) => by[k]);
+    };
+    renderTileRow("geo-tiles", [
+        { label: "Android installs from AI assistants", value: aiInstalls, fmt: int, spark: daySeries("play", "installs", playTo),
+          delta: compare ? deltaPct(aiInstalls, aiInstallsPrev) : "" },
+        { label: "Share of all Android installs", value: allInstalls ? aiInstalls / allInstalls * 100 : 0, fmt: (v) => `${v.toFixed(v < 10 ? 1 : 0)}%`,
+          delta: el("span", { class: "muted" }, `of ${int(allInstalls)} installs`) },
+        { label: "Website visits from AI assistants", value: aiVisits, fmt: int, spark: daySeries("site", "sessions", siteTo),
+          delta: compare ? deltaPct(aiVisits, aiVisitsPrev)
+              : el("span", { class: "muted" }, `${allVisits ? (aiVisits / allVisits * 100).toFixed(1) : 0}% of site visits`) },
+        { label: "Store clicks from AI visits", value: aiClicks, fmt: int, delta: compare ? deltaPct(aiClicks, aiClicksPrev) : "" },
+        ...PROBE_ENGINES.filter((e) => d.probe.some((p) => p.engine === e.id)).map((e) => {
+            const rows = d.probe.filter((p) => p.engine === e.id);
+            const named = rows.filter((p) => p.mentioned).length;
+            const trend = d.probeTrend.filter((t) => t.engine === e.id);
+            return { label: `Named in ${e.name} answers`, value: rows.length ? named / rows.length * 100 : 0, fmt: (x) => `${x.toFixed(0)}%`,
+                spark: trend.length > 1 ? trend.map((t) => (t.answers ? t.mentioned / t.answers * 100 : 0)) : null,
+                delta: el("span", { class: "muted" }, `${named} of ${rows.length} answers · latest weekly check ${rows[0].day}`) };
+        }),
+        { label: "Cited in Google's AI answers", value: lastAi.cited || 0, fmt: int,
+          delta: el("span", { class: "muted" }, `of ${int(lastAi.with_ai || 0)} queries with an AI answer`) },
+    ]);
+    document.getElementById("geo-note").textContent =
+        `Android: Google Play traffic report to ${playTo} (it lags about 6 days). Website: GA4 to ${siteTo}.`
+        + (compare ? " Changes compare the same number of reported days in both periods." : "")
+        + (src ? ` Updated ${new Date(src.updated_at).toLocaleString("en-GB")}.` : "");
+
+    const present = (channel, metric) => ENGINES.filter((e) => d.daily.some((r) => r.channel === channel && r.metric === metric && r.engine === e.id && r.value));
+    const gl = grain() === "day" ? "daily" : grain() === "week" ? "weekly" : "monthly";
+    const xAxis = { ...timeX, stacked: true, ticks: { ...timeX.ticks, callback(v) { return bucketLabel(this.getLabelForValue(v)); } } };
+    const bars = (engines, s) => engines.map((e) => ({ label: e.name, data: s.labels.map((l) => s.value(e.id, l)),
+        backgroundColor: css(e.color), borderRadius: 3, maxBarThickness: 40, stack: "ai", yAxisID: "y" }));
+
+    const ps = series(d.daily.filter((r) => r.channel === "play" && r.metric === "installs" && r.day <= playTo), (r) => r.engine, (r) => r.value);
+    const playEngines = present("play", "installs");
+    document.getElementById("geo-play-note").textContent = `${gl} · bars: installs, line: share of all installs`;
+    draw("chart-geo-play", {
+        type: "bar",
+        data: { labels: ps.labels, datasets: [
+            ...bars(playEngines, ps),
+            { ...lineDataset("Share of all installs", ps.labels.map((l) => {
+                const whole = ps.value("_all", l);
+                return whole ? Math.round(playEngines.reduce((a, e) => a + ps.value(e.id, l), 0) / whole * 1000) / 10 : null;
+            }), css("--text-secondary")), type: "line", yAxisID: "y2" },
+        ] },
+        options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+            scales: {
+                x: xAxis,
+                y: { stacked: true, beginAtZero: true, ticks: { precision: 0 } },
+                y2: { position: "right", beginAtZero: true, max: 100, grid: { display: false }, ticks: { callback: (v) => `${v}%` } },
+            },
+            plugins: { legend, tooltip: { callbacks: { title: (items) => bucketTitle(items[0].label),
+                label: (c) => (c.dataset.yAxisID === "y2" ? `${c.dataset.label}: ${c.parsed.y ?? "—"}%` : `${c.dataset.label}: ${int(c.parsed.y)}`) } } } },
+    });
+
+    const site = d.daily.filter((r) => r.channel === "site" && r.day <= siteTo);
+    const ss = series(site.filter((r) => r.metric === "sessions"), (r) => r.engine, (r) => r.value);
+    const cs = series(site.filter(click), () => "clicks", (r) => r.value);
+    document.getElementById("geo-site-note").textContent = `${gl} · bars: visits, line: store clicks`;
+    draw("chart-geo-site", {
+        type: "bar",
+        data: { labels: ss.labels, datasets: [
+            ...bars(present("site", "sessions"), ss),
+            { ...lineDataset("Store clicks", ss.labels.map((l) => cs.value("clicks", l)), css("--text-secondary")), type: "line", yAxisID: "y" },
+        ] },
+        options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+            scales: { x: xAxis, y: { stacked: true, beginAtZero: true, ticks: { precision: 0 } } },
+            plugins: { legend, tooltip: { callbacks: { title: (items) => bucketTitle(items[0].label) } } } },
+    });
+
+    const agg = {};
+    for (const r of d.daily) {
+        const a = (agg[r.engine] ??= {});
+        a[`${r.channel}:${r.metric}`] = (a[`${r.channel}:${r.metric}`] || 0) + r.value;
+    }
+    const shown = ENGINES.filter((e) => agg[e.id]);
+    agg._ai = {};
+    for (const e of shown) for (const [k, x] of Object.entries(agg[e.id])) agg._ai[k] = (agg._ai[k] || 0) + x;
+    const v = (e, k) => agg[e]?.[k] || 0;
+    const engineRow = (id, name, cls = "") => {
+        const visitors = v(id, "play:visitors"), installs = v(id, "play:installs");
+        return el("tr", cls ? { class: cls } : {}, td(name), td(int(visitors), true), td(int(installs), true),
+            td(visitors ? pct(installs / visitors, 0) : "—", true, "muted"), td(int(v(id, "site:sessions")), true),
+            ...["msstore", "appstore", "play", "cws"].map((s) => (id === "_all" ? td("—", true, "muted") : td(int(v(id, `site:click_${s}`)), true))));
+    };
+    table("tbl-geo-engines", [["Assistant"], ["Play visitors", 1], ["Play installs", 1], ["Install rate", 1], ["Site visits", 1],
+        ["MS Store clicks", 1], ["App Store clicks", 1], ["Play clicks", 1], ["Chrome ext. clicks", 1]],
+        shown.length ? [...shown.map((e) => engineRow(e.id, e.name)), ...(shown.length > 1 ? [engineRow("_ai", "All AI assistants")] : []),
+            engineRow("_all", "All sources, for scale", "muted")] : [],
+        "No traffic from AI assistants in this period");
+
+    const engineName = (id) => ENGINES.find((e) => e.id === id)?.name || id;
+    table("tbl-geo-pages", [["Page"], ["Assistant"], ["Visits", 1]],
+        d.pages.map((p) => el("tr", {},
+            td(el("a", { href: `https://live-subtitles.com${p.page.startsWith("/") ? p.page : `/${p.page}`}`, target: "_blank", rel: "noopener" }, p.page)),
+            td(engineName(p.engine)), td(int(p.sessions), true))),
+        "No visits from AI assistants in this period");
+
+    document.getElementById("geo-ai-note").textContent = lastAi.day ? `latest check ${lastAi.day}` : "";
+    draw("chart-geo-ai", {
+        type: "line",
+        data: { labels: d.aiTrend.map((t) => t.day), datasets: [
+            lineDataset("Link to us", d.aiTrend.map((t) => t.cited), css("--series-1"), true),
+            lineDataset("Queries with an AI answer", d.aiTrend.map((t) => t.with_ai), css("--series-3")),
+        ] },
+        options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+            scales: { x: timeX, y: { beginAtZero: true, ticks: { precision: 0 } } }, plugins: { legend } },
+    });
+    table("tbl-geo-ai", [["Keyword"], ["Country"], ["Links to us", 1]],
+        d.aiList.map((r) => el("tr", {}, td(r.keyword), td(withFlag(r.country)),
+            td(r.rank === 1 ? el("span", { class: "up" }, "✓") : el("span", { class: "muted" }, "✗"), true))),
+        "No Google AI answers for our keywords on the latest check");
+    renderGeoProbe();
+}
+
+const PROBE_ENGINES = [{ id: "chatgpt", name: "ChatGPT" }, { id: "gemini", name: "Gemini" }];
+const PROBE_QUESTIONS = {
+    android: "Android: translate any video",
+    iphone: "iPhone: subtitles for any video",
+    pc: "Windows PC: subtitles for any video",
+    series: "Series with subtitles on a computer",
+    calls: "Zoom / Teams call subtitles",
+    mac: "Mac: any audio to subtitles",
+};
+const PROBE_LANGS = ["en", "es", "pt", "de", "fr", "ja", "ko", "tr", "ar", "hi"];
+// в ответах на «как сделать» нумерованный список — шаги, а не приложения: место и «кого называют» считаем только тут
+const PRODUCT_QUESTIONS = new Set(["android", "iphone", "pc", "mac"]);
+state.geoSel = { engine: "chatgpt" };
+
+function renderGeoProbe() {
+    const d = state.geo;
+    const engines = PROBE_ENGINES.filter((e) => d.probe.some((p) => p.engine === e.id));
+    const sel = document.getElementById("geo-engine");
+    if (!engines.some((e) => e.id === state.geoSel.engine)) state.geoSel.engine = engines[0]?.id || "chatgpt";
+    sel.replaceChildren(...(engines.length ? engines : PROBE_ENGINES.slice(0, 1)).map((e) => el("option", { value: e.id }, e.name)));
+    sel.value = state.geoSel.engine;
+    sel.onchange = (e) => { state.geoSel.engine = e.target.value; renderGeoProbe(); };
+
+    const rows = d.probe.filter((p) => p.engine === state.geoSel.engine);
+    const src = d.sources.find((s) => s.name === "geoprobe");
+    const engineName = PROBE_ENGINES.find((e) => e.id === state.geoSel.engine)?.name || "";
+    document.getElementById("geo-probe-note").textContent = rows.length
+        ? `The same ${Object.keys(PROBE_QUESTIONS).length} questions in ${PROBE_LANGS.length} languages, asked weekly on ${engineName} `
+          + `without logging in, from the language's main country (Bright Data). Latest check ${rows[0].day}. `
+          + "Each question is asked twice. ✓ 1/2 = Live Subtitles named in 1 of 2 answers, #3 = our best place in the answer's "
+          + "list of apps, ✗ = not named, · = no answer. Hover a cell to see who was listed first, click it to read the answer."
+        : `No answers yet${src ? ` (${src.note})` : ""}. Questions are sent weekly; answers arrive within hours.`;
+
+    const items = (p) => { try { return JSON.parse(p.items || "[]"); } catch { return []; } };
+    const countryOf = {};
+    for (const p of rows) countryOf[p.lang] = p.country;
+    const head = [["Question"], ...PROBE_LANGS.map((l) => [l.toUpperCase(), 1])];
+    table("tbl-geo-probe", head, rows.length ? Object.entries(PROBE_QUESTIONS).map(([q, label]) => el("tr", {}, td(label),
+        PROBE_LANGS.map((lang) => {
+            const runs = rows.filter((p) => p.question === q && p.lang === lang).sort((a, b) => a.run - b.run);
+            if (!runs.length) return td(el("span", { class: "muted" }, "·"), true);
+            const named = runs.filter((p) => p.mentioned);
+            const best = PRODUCT_QUESTIONS.has(q) ? Math.min(...runs.map((p) => p.position || 99)) : 99;
+            const cell = td(named.length
+                ? el("span", { class: "up" }, `✓ ${named.length}/${runs.length}${best < 99 ? ` · #${best}` : ""}`)
+                : el("span", { class: "muted" }, "✗"), true, "geo-cell");
+            cell.title = items(runs[0]).slice(0, 3).join(" · ") || "no list in the answer";
+            const pick = named[0] || runs[0];
+            cell.addEventListener("click", () => showGeoAnswer(pick, `${label} · ${lang.toUpperCase()} (${countryOf[lang]})`));
+            return cell;
+        }))) : [], "No answers yet");
+
+    const rivals = {};
+    for (const p of rows.filter((x) => PRODUCT_QUESTIONS.has(x.question))) {
+        for (const name of items(p).slice(0, 3)) {
+            if (/live subtitles/i.test(name)) continue;
+            rivals[name] = (rivals[name] || 0) + 1;
+        }
+    }
+    table("tbl-geo-rivals", [["App"], ["Times in top 3", 1]],
+        Object.entries(rivals).sort((a, b) => b[1] - a[1]).slice(0, 15).map(([name, n]) => el("tr", {}, td(name), td(int(n), true))),
+        "No answers yet");
+}
+
+async function showGeoAnswer(p, label) {
+    const box = document.getElementById("geo-answer");
+    document.getElementById("geo-answer-title").textContent = `Answer: ${label}, run ${p.run}`;
+    box.textContent = "Loading…";
+    const q = new URLSearchParams({ day: p.day, engine: p.engine, country: p.country, question: p.question, run: p.run });
+    const a = await api(`/api/geo/answer?${q}`, { quiet: true });
+    box.textContent = a?.answer || "Couldn't load the answer.";
+}
+
 /* ---------- shared for app-level tabs ---------- */
 
 const APPS = [
@@ -2749,7 +2988,7 @@ for (const id of ["site-merge", "site-hide-app"]) {
 
 /* ---------- wiring ---------- */
 
-const RENDER = { sales: renderSales, aso: renderAso, search: renderSearch, weekly: renderWeekly, funnel: renderFunnel, subs: renderSubs, health: renderHealth,
+const RENDER = { sales: renderSales, aso: renderAso, search: renderSearch, geo: renderGeo, weekly: renderWeekly, funnel: renderFunnel, subs: renderSubs, health: renderHealth,
     campaigns: renderCampaigns, live: renderLive, ga4: renderGa4, site: renderSite, ab: renderAb };
 
 function switchTab(tab) {
