@@ -3614,7 +3614,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/real-time-transcription-software.html" />
     </url>    <url>
         <loc>https://live-subtitles.com/live-translation-software-comparison.html</loc>
-        <lastmod>2026-11-28</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.85</priority>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/live-translation-software-comparison.html" />
@@ -8299,5 +8299,29 @@
         <xhtml:link rel="alternate" hreflang="tr" href="https://live-subtitles.com/tr/windows-live-translated-subtitles.html" />
         <xhtml:link rel="alternate" hreflang="uk" href="https://live-subtitles.com/uk/windows-live-translated-subtitles.html" />
         <xhtml:link rel="alternate" hreflang="zh" href="https://live-subtitles.com/zh/windows-live-translated-subtitles.html" />
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/vietnamese-to-english-live-translation.html</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.75</priority>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/vietnamese-to-english-live-translation.html" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/vietnamese-to-english-live-translation.html" />
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/urdu-to-english-live-translation.html</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.75</priority>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/urdu-to-english-live-translation.html" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/urdu-to-english-live-translation.html" />
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/captions/what-are-closed-captions.html</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/captions/what-are-closed-captions.html" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/captions/what-are-closed-captions.html" />
     </url>
 </urlset>
