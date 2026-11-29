@@ -28,7 +28,7 @@ const translations = {
             },
             privacy: {
                 title: 'What happens to your audio',
-                body: 'Recognition and translation run on our providers\' servers. Audio is streamed only while a session is running and we do not record it. Captions are drawn on your screen only — nobody else in the call sees them.',
+                body: 'Audio is processed only while a session is running and we do not record it. Captions are drawn on your screen only — nobody else in the call sees them.',
                 more: 'Read the privacy policy'
             },
             apps: {
@@ -198,7 +198,7 @@ const translations = {
             q3: 'What languages are supported?',
             a3: 'Supports 50 languages with dual subtitle display: English, French, Spanish, German, Italian, Japanese, Korean, Chinese (Simplified/Traditional), Arabic, Hindi, Portuguese, Polish, Dutch, Turkish, Russian, Ukrainian, and more.',
             q4: 'Is my audio recorded?',
-            a4: 'No. Audio is streamed only while a session is running and is not recorded by us.',
+            a4: 'No. Audio is processed only while a session is running and is not recorded by us.',
             q5: 'Can I customize the appearance of subtitles?',
             a5: 'Of course! You can adjust font size, color, subtitle position on screen, background transparency and choose which languages to display.',
             q6: 'Which platforms is Live Subtitles available on?',
@@ -273,7 +273,7 @@ const translations = {
             },
             privacy: {
                 title: 'Что происходит с вашим звуком',
-                body: 'Распознавание и перевод выполняются на серверах наших провайдеров. Звук передаётся только во время сеанса, и мы его не записываем. Субтитры рисуются только на вашем экране — другие участники звонка их не видят.',
+                body: 'Звук обрабатывается только во время сеанса, и мы его не записываем. Субтитры рисуются только на вашем экране — другие участники звонка их не видят.',
                 more: 'Читать политику приватности'
             },
             apps: {
@@ -443,7 +443,7 @@ const translations = {
             q3: 'Какие языки поддерживаются?',
             a3: 'Поддерживается 50 языков с отображением двойных субтитров: английский, французский, испанский, немецкий, итальянский, японский, корейский, китайский (упрощенный/традиционный), арабский, хинди, португальский, польский, нидерландский, турецкий, русский, украинский и другие.',
             q4: 'Записывается ли мой звук?',
-            a4: 'Нет. Звук передаётся только во время сеанса и не записывается нами.',
+            a4: 'Нет. Звук обрабатывается только во время сеанса и не записывается нами.',
             q5: 'Можно ли настроить внешний вид субтитров?',
             a5: 'Конечно! Вы можете настроить размер шрифта, цвет, позицию субтитров на экране, прозрачность фона и выбрать, какие языки отображать.',
             q6: 'На каких платформах доступен Live Subtitles?',
@@ -518,7 +518,7 @@ const translations = {
             },
             privacy: {
                 title: 'Ce qui arrive à votre audio',
-                body: 'La reconnaissance et la traduction s’exécutent sur les serveurs de nos prestataires. L’audio est transmis uniquement pendant une session et nous ne l’enregistrons pas. Les sous-titres ne s’affichent que sur votre écran — personne d’autre dans l’appel ne les voit.',
+                body: 'L’audio est traité uniquement pendant une session et nous ne l’enregistrons pas. Les sous-titres ne s’affichent que sur votre écran — personne d’autre dans l’appel ne les voit.',
                 more: 'Lire la politique de confidentialité'
             },
             apps: {
@@ -684,7 +684,7 @@ const translations = {
             q3: 'Quelles langues sont prises en charge ?',
             a3: 'Prend en charge 50 langues avec affichage de sous-titres doubles : anglais, français, espagnol, allemand, italien, japonais, coréen, chinois (simplifié/traditionnel), arabe, hindi, portugais, polonais, néerlandais, turc, russe, ukrainien et plus encore.',
             q4: 'Mon audio est-il enregistré ?',
-            a4: 'Non. L’audio est transmis uniquement pendant une session et n’est pas enregistré par nous.',
+            a4: 'Non. L’audio est traité uniquement pendant une session et n’est pas enregistré par nous.',
             q5: 'Puis-je personnaliser l\'apparence des sous-titres ?',
             a5: 'Bien sûr ! Vous pouvez ajuster la taille de police, la couleur, la position des sous-titres à l\'écran, la transparence de l\'arrière-plan et choisir les langues à afficher.',
             q6: 'Sur quelles plateformes Live Subtitles est-il disponible ?',
@@ -759,7 +759,7 @@ const translations = {
             },
             privacy: {
                 title: 'Qué pasa con tu audio',
-                body: 'El reconocimiento y la traducción se ejecutan en los servidores de nuestros proveedores. El audio se transmite solo mientras la sesión está activa y no lo grabamos. Los subtítulos se dibujan solo en tu pantalla: nadie más en la llamada los ve.',
+                body: 'El audio se procesa solo mientras la sesión está activa y no lo grabamos. Los subtítulos se dibujan solo en tu pantalla: nadie más en la llamada los ve.',
                 more: 'Leer la política de privacidad'
             },
             apps: {
@@ -925,7 +925,7 @@ const translations = {
             q3: '¿Qué idiomas son compatibles?',
             a3: 'Admite 50 idiomas con visualización de subtítulos dobles: inglés, francés, español, alemán, italiano, japonés, coreano, chino (simplificado/tradicional), árabe, hindi, portugués, polaco, holandés, turco, ruso, ucraniano y más.',
             q4: '¿Se graba mi audio?',
-            a4: 'No. El audio se transmite solo mientras la sesión está activa y nosotros no lo grabamos.',
+            a4: 'No. El audio se procesa solo mientras la sesión está activa y nosotros no lo grabamos.',
             q5: '¿Puedo personalizar la apariencia de los subtítulos?',
             a5: '¡Por supuesto! Puedes ajustar el tamaño de fuente, color, posición de subtítulos en pantalla, transparencia del fondo y elegir qué idiomas mostrar.',
             q6: '¿En qué plataformas está disponible Live Subtitles?',
@@ -1000,7 +1000,7 @@ const translations = {
             },
             privacy: {
                 title: 'Was mit Ihrem Audio passiert',
-                body: 'Erkennung und Übersetzung laufen auf den Servern unserer Anbieter. Audio wird nur während einer laufenden Sitzung übertragen und von uns nicht aufgezeichnet. Die Untertitel erscheinen ausschließlich auf Ihrem Bildschirm — niemand sonst im Call sieht sie.',
+                body: 'Audio wird nur während einer laufenden Sitzung verarbeitet und von uns nicht aufgezeichnet. Die Untertitel erscheinen ausschließlich auf Ihrem Bildschirm — niemand sonst im Call sieht sie.',
                 more: 'Datenschutzerklärung lesen'
             },
             apps: {
@@ -1166,7 +1166,7 @@ const translations = {
             q3: 'Welche Sprachen werden unterstützt?',
             a3: 'Unterstützt 50 Sprachen mit doppelter Untertitel-Anzeige: Englisch, Französisch, Spanisch, Deutsch, Italienisch, Japanisch, Koreanisch, Chinesisch (Vereinfacht/Traditionell), Arabisch, Hindi, Portugiesisch, Polnisch, Niederländisch, Türkisch, Russisch, Ukrainisch und mehr.',
             q4: 'Wird mein Ton aufgezeichnet?',
-            a4: 'Nein. Audio wird nur während einer laufenden Sitzung übertragen und von uns nicht aufgezeichnet.',
+            a4: 'Nein. Audio wird nur während einer laufenden Sitzung verarbeitet und von uns nicht aufgezeichnet.',
             q5: 'Kann ich das Aussehen der Untertitel anpassen?',
             a5: 'Natürlich! Sie können Schriftgröße, Farbe, Untertitel-Position auf dem Bildschirm, Hintergrund-Transparenz anpassen und wählen, welche Sprachen angezeigt werden sollen.',
             q6: 'Auf welchen Plattformen ist Live Subtitles verfügbar?',
@@ -1241,7 +1241,7 @@ const translations = {
             },
             privacy: {
                 title: 'Cosa succede al tuo audio',
-                body: 'Riconoscimento e traduzione girano sui server dei nostri fornitori. L’audio viene trasmesso solo mentre la sessione è attiva e non lo registriamo. I sottotitoli compaiono solo sul tuo schermo: nessun altro in chiamata li vede.',
+                body: 'L’audio viene elaborato solo mentre la sessione è attiva e non lo registriamo. I sottotitoli compaiono solo sul tuo schermo: nessun altro in chiamata li vede.',
                 more: 'Leggi l’informativa sulla privacy'
             },
             apps: {
@@ -1407,7 +1407,7 @@ const translations = {
             q3: 'Quali lingue sono supportate?',
             a3: 'Supporta 50 lingue con visualizzazione di sottotitoli doppi: inglese, francese, spagnolo, tedesco, italiano, giapponese, coreano, cinese (semplificato/tradizionale), arabo, hindi, portoghese, polacco, olandese, turco, russo, ucraino e altre.',
             q4: 'Il mio audio viene registrato?',
-            a4: 'No. L’audio viene trasmesso solo durante una sessione attiva e non viene registrato da noi.',
+            a4: 'No. L’audio viene elaborato solo durante una sessione attiva e non viene registrato da noi.',
             q5: 'Posso personalizzare l\'aspetto dei sottotitoli?',
             a5: 'Certo! Puoi regolare la dimensione del carattere, il colore, la posizione dei sottotitoli sullo schermo, la trasparenza dello sfondo e scegliere quali lingue visualizzare.',
             q6: 'Su quali piattaforme è disponibile Live Subtitles?',
@@ -1482,7 +1482,7 @@ const translations = {
             },
             privacy: {
                 title: '音声はどう扱われるか',
-                body: '音声認識と翻訳は当社プロバイダーのサーバーで実行されます。音声はセッション中のみ送信され、当社が録音することはありません。字幕はあなたの画面にのみ描かれ、通話の他の参加者には見えません。',
+                body: '音声はセッション中のみ処理され、当社が録音することはありません。字幕はあなたの画面にのみ描かれ、通話の他の参加者には見えません。',
                 more: 'プライバシーポリシーを読む'
             },
             apps: {
@@ -1648,7 +1648,7 @@ const translations = {
             q3: 'どの言語がサポートされていますか？',
             a3: '二重字幕表示で50言語をサポート：英語、フランス語、スペイン語、ドイツ語、イタリア語、日本語、韓国語、中国語（簡体字/繁体字）、アラビア語、ヒンディー語、ポルトガル語、ポーランド語、オランダ語、トルコ語、ロシア語、ウクライナ語など。',
             q4: '音声は録音されますか？',
-            a4: 'いいえ。音声はセッション中のみ送信され、当社が録音することはありません。',
+            a4: 'いいえ。音声はセッション中のみ処理され、当社が録音することはありません。',
             q5: '字幕の外観をカスタマイズできますか？',
             a5: 'もちろんです！フォントサイズ、色、画面上の字幕位置、背景の透明度を調整し、表示する言語を選択できます。',
             q6: 'Live Subtitlesはどのプラットフォームで利用できますか？',
@@ -1723,7 +1723,7 @@ const translations = {
             },
             privacy: {
                 title: '오디오는 어떻게 처리되나요',
-                body: '인식과 번역은 저희 제공업체 서버에서 실행됩니다. 오디오는 세션이 진행되는 동안에만 전송되며 저희가 녹음하지 않습니다. 자막은 여러분 화면에만 그려지고, 통화의 다른 참가자에게는 보이지 않습니다.',
+                body: '오디오는 세션이 진행되는 동안에만 처리되며 저희가 녹음하지 않습니다. 자막은 여러분 화면에만 그려지고, 통화의 다른 참가자에게는 보이지 않습니다.',
                 more: '개인정보 처리방침 보기'
             },
             apps: {
@@ -1889,7 +1889,7 @@ const translations = {
             q3: '어떤 언어가 지원되나요?',
             a3: '이중 자막 표시로 50 언어 지원: 영어, 프랑스어, 스페인어, 독일어, 이탈리아어, 일본어, 한국어, 중국어(간체/번체), 아랍어, 힌디어, 포르투갈어, 폴란드어, 네덜란드어, 터키어, 러시아어, 우크라이나어 등.',
             q4: '제 오디오가 녹음되나요?',
-            a4: '아니요. 오디오는 세션이 실행되는 동안에만 전송되며 저희가 녹음하지 않습니다.',
+            a4: '아니요. 오디오는 세션이 실행되는 동안에만 처리되며 저희가 녹음하지 않습니다.',
             q5: '자막 모양을 사용자 정의할 수 있나요?',
             a5: '물론입니다! 글꼴 크기, 색상, 화면의 자막 위치, 배경 투명도를 조정하고 표시할 언어를 선택할 수 있습니다.',
             q6: 'Live Subtitles는 어떤 플랫폼에서 사용할 수 있나요?',
@@ -1964,7 +1964,7 @@ const translations = {
             },
             privacy: {
                 title: '你的音频会怎样处理',
-                body: '识别和翻译在我们服务商的服务器上运行。音频仅在会话进行时传输，我们不会录制。字幕只画在你的屏幕上，通话中的其他人看不到。',
+                body: '音频仅在会话进行时处理，我们不会录制。字幕只画在你的屏幕上，通话中的其他人看不到。',
                 more: '阅读隐私政策'
             },
             apps: {
@@ -2130,7 +2130,7 @@ const translations = {
             q3: '支持哪些语言？',
             a3: '支持50种语言的双字幕显示：英语、法语、西班牙语、德语、意大利语、日语、韩语、中文（简体/繁体）、阿拉伯语、印地语、葡萄牙语、波兰语、荷兰语、土耳其语、俄语、乌克兰语等。',
             q4: '我的音频会被录制吗？',
-            a4: '不会。音频仅在会话进行时传输，我们不会录制。',
+            a4: '不会。音频仅在会话进行时处理，我们不会录制。',
             q5: '我可以自定义字幕外观吗？',
             a5: '当然可以！您可以调整字体大小、颜色、屏幕上的字幕位置、背景透明度并选择要显示的语言。',
             q6: 'Live Subtitles支持哪些平台？',
@@ -2205,7 +2205,7 @@ const translations = {
             },
             privacy: {
                 title: 'ما يحدث للصوت الخاص بك',
-                body: 'يتم التعرف على الكلام والترجمة على خوادم مزوّدي الخدمة لدينا. يُنقل الصوت فقط أثناء الجلسة ولا نقوم بتسجيله. تُرسم الترجمة على شاشتك أنت فقط، ولا يراها بقية المشاركين في المكالمة.',
+                body: 'يُعالَج الصوت فقط أثناء الجلسة ولا نقوم بتسجيله. تُرسم الترجمة على شاشتك أنت فقط، ولا يراها بقية المشاركين في المكالمة.',
                 more: 'اقرأ سياسة الخصوصية'
             },
             apps: {
@@ -2371,7 +2371,7 @@ const translations = {
             q3: 'ما هي اللغات المدعومة؟',
             a3: 'يدعم 50 لغة مع عرض ترجمة مزدوجة: الإنجليزية، الفرنسية، الإسبانية، الألمانية، الإيطالية، اليابانية، الكورية، الصينية (المبسطة/التقليدية)، العربية، الهندية، البرتغالية، البولندية، الهولندية، التركية، الروسية، الأوكرانية وغيرها.',
             q4: 'هل يتم تسجيل الصوت؟',
-            a4: 'لا. يُنقل الصوت فقط أثناء الجلسة ولا نقوم بتسجيله.',
+            a4: 'لا. يُعالَج الصوت فقط أثناء الجلسة ولا نقوم بتسجيله.',
             q5: 'هل يمكنني تخصيص مظهر الترجمة؟',
             a5: 'بالطبع! يمكنك ضبط حجم الخط، اللون، موضع الترجمة على الشاشة، شفافية الخلفية واختيار اللغات المراد عرضها.',
             q6: 'على أي منصات يتوفر Live Subtitles؟',
@@ -2446,7 +2446,7 @@ const translations = {
             },
             privacy: {
                 title: 'आपके ऑडियो के साथ क्या होता है',
-                body: 'पहचान और अनुवाद हमारे प्रदाताओं के सर्वर पर चलते हैं। ऑडियो केवल सेशन चलने के दौरान भेजा जाता है और हम उसे रिकॉर्ड नहीं करते। सबटाइटल सिर्फ़ आपकी स्क्रीन पर बनते हैं — कॉल में बाकी किसी को दिखाई नहीं देते।',
+                body: 'ऑडियो केवल सेशन चलने के दौरान प्रोसेस किया जाता है और हम उसे रिकॉर्ड नहीं करते। सबटाइटल सिर्फ़ आपकी स्क्रीन पर बनते हैं — कॉल में बाकी किसी को दिखाई नहीं देते।',
                 more: 'प्राइवेसी पॉलिसी पढ़ें'
             },
             apps: {
@@ -2612,7 +2612,7 @@ const translations = {
             q3: 'कौन सी भाषाएं समर्थित हैं?',
             a3: 'दोहरे सबटाइटल डिस्प्ले के साथ 50 भाषाओं का समर्थन: अंग्रेजी, फ्रेंच, स्पेनिश, जर्मन, इतालवी, जापानी, कोरियाई, चीनी (सरलीकृत/पारंपरिक), अरबी, हिंदी, पुर्तगाली, पोलिश, डच, तुर्की, रूसी, यूक्रेनी। और अन्य.',
             q4: 'क्या मेरा ऑडियो रिकॉर्ड होता है?',
-            a4: 'नहीं। ऑडियो केवल सेशन चलने के दौरान भेजा जाता है और हम उसे रिकॉर्ड नहीं करते।',
+            a4: 'नहीं। ऑडियो केवल सेशन चलने के दौरान प्रोसेस किया जाता है और हम उसे रिकॉर्ड नहीं करते।',
             q5: 'क्या मैं सबटाइटल की उपस्थिति को कस्टमाइज़ कर सकता हूं?',
             a5: 'बिल्कुल! आप फ़ॉन्ट साइज़, रंग, स्क्रीन पर सबटाइटल की स्थिति, बैकग्राउंड पारदर्शिता समायोजित कर सकते हैं और प्रदर्शित करने के लिए भाषाएं चुन सकते हैं।',
             q6: 'Live Subtitles किन प्लेटफ़ॉर्म पर उपलब्ध है?',
@@ -2687,7 +2687,7 @@ const translations = {
             },
             privacy: {
                 title: 'O que acontece com o seu áudio',
-                body: 'Reconhecimento e tradução rodam nos servidores dos nossos provedores. O áudio é transmitido apenas enquanto a sessão está ativa e não o gravamos. As legendas aparecem só na sua tela — mais ninguém na chamada as vê.',
+                body: 'O áudio é processado apenas enquanto a sessão está ativa e não o gravamos. As legendas aparecem só na sua tela — mais ninguém na chamada as vê.',
                 more: 'Ler a política de privacidade'
             },
             apps: {
@@ -2853,7 +2853,7 @@ const translations = {
             q3: 'Quais idiomas são suportados?',
             a3: 'Suporte a 50 idiomas com exibição de duplas legendas: inglês, francês, espanhol, alemão, italiano, japonês, coreano, chinês (simplificado/tradicional), árabe, hindi, português, polonês, holandês, turco, russo, ucraniano e mais.',
             q4: 'Meu áudio é gravado?',
-            a4: 'Não. O áudio é transmitido apenas enquanto a sessão está ativa e não é gravado por nós.',
+            a4: 'Não. O áudio é processado apenas enquanto a sessão está ativa e não é gravado por nós.',
             q5: 'Posso personalizar a aparência das legendas?',
             a5: 'Claro! Você pode ajustar o tamanho da fonte, cor, posição das legendas na tela, transparência do fundo e escolher quais idiomas exibir.',
             q6: 'Em quais plataformas o Live Subtitles está disponível?',
@@ -2928,7 +2928,7 @@ const translations = {
             },
             privacy: {
                 title: 'Co dzieje się z twoim dźwiękiem',
-                body: 'Rozpoznawanie i tłumaczenie działają na serwerach naszych dostawców. Dźwięk jest przesyłany tylko w czasie trwania sesji i nie nagrywamy go. Napisy są rysowane wyłącznie na twoim ekranie — nikt inny w rozmowie ich nie widzi.',
+                body: 'Dźwięk jest przetwarzany tylko w czasie trwania sesji i nie nagrywamy go. Napisy są rysowane wyłącznie na twoim ekranie — nikt inny w rozmowie ich nie widzi.',
                 more: 'Przeczytaj politykę prywatności'
             },
             apps: {
@@ -3094,7 +3094,7 @@ const translations = {
             q3: 'Jakie języki są obsługiwane?',
             a3: 'Obsługa 50 języków z wyświetlaniem podwójnych napisów: angielski, francuski, hiszpański, niemiecki, włoski, japoński, koreański, chiński (uproszczony/tradycyjny), arabski, hindi, portugalski, polski, holenderski, turecki, rosyjski, ukraiński i inne.',
             q4: 'Czy mój dźwięk jest nagrywany?',
-            a4: 'Nie. Dźwięk jest przesyłany tylko podczas trwania sesji i nie jest przez nas nagrywany.',
+            a4: 'Nie. Dźwięk jest przetwarzany tylko podczas trwania sesji i nie jest przez nas nagrywany.',
             q5: 'Czy mogę dostosować wygląd napisów?',
             a5: 'Oczywiście! Możesz dostosować rozmiar czcionki, kolor, pozycję napisów na ekranie, przezroczystość tła i wybrać języki do wyświetlania.',
             q6: 'Na jakich platformach dostępny jest Live Subtitles?',
@@ -3169,7 +3169,7 @@ const translations = {
             },
             privacy: {
                 title: 'Wat er met je audio gebeurt',
-                body: 'Herkenning en vertaling lopen op de servers van onze providers. Audio wordt alleen verstuurd tijdens een actieve sessie en wij nemen het niet op. De ondertitels staan alleen op jouw scherm — niemand anders in het gesprek ziet ze.',
+                body: 'Audio wordt alleen verwerkt tijdens een actieve sessie en wij nemen het niet op. De ondertitels staan alleen op jouw scherm — niemand anders in het gesprek ziet ze.',
                 more: 'Lees het privacybeleid'
             },
             apps: {
@@ -3335,7 +3335,7 @@ const translations = {
             q3: 'Welke talen worden ondersteund?',
             a3: 'Ondersteunt 50 talen met dubbele ondertitel weergave: Engels, Frans, Spaans, Duits, Italiaans, Japans, Koreaans, Chinees (vereenvoudigd/traditioneel), Arabisch, Hindi, Portugees, Pools, Nederlands, Turks, Russisch, Oekraïens en meer.',
             q4: 'Wordt mijn audio opgenomen?',
-            a4: 'Nee. Audio wordt alleen tijdens een actieve sessie verstuurd en wordt door ons niet opgenomen.',
+            a4: 'Nee. Audio wordt alleen tijdens een actieve sessie verwerkt en wordt door ons niet opgenomen.',
             q5: 'Kan ik het uiterlijk van ondertitels aanpassen?',
             a5: 'Natuurlijk! Je kunt lettergrootte, kleur, positie van ondertitels op scherm, achtergrond transparantie aanpassen en talen kiezen om weer te geven.',
             q6: 'Op welke platformen is Live Subtitles beschikbaar?',
@@ -3410,7 +3410,7 @@ const translations = {
             },
             privacy: {
                 title: 'Sesinize ne oluyor',
-                body: 'Tanıma ve çeviri, sağlayıcılarımızın sunucularında çalışır. Ses yalnızca oturum sürerken iletilir ve tarafımızca kaydedilmez. Altyazılar yalnızca sizin ekranınıza çizilir — görüşmedeki başka kimse görmez.',
+                body: 'Ses yalnızca oturum sürerken işlenir ve tarafımızca kaydedilmez. Altyazılar yalnızca sizin ekranınıza çizilir — görüşmedeki başka kimse görmez.',
                 more: 'Gizlilik politikasını okuyun'
             },
             apps: {
@@ -3576,7 +3576,7 @@ const translations = {
             q3: 'Hangi diller destekleniyor?',
             a3: 'Çift altyazı gösterimi ile 50 dil desteği: İngilizce, Fransızca, İspanyolca, Almanca, İtalyanca, Japonca, Korece, Çince (Basitleştirilmiş/Geleneksel), Arapça, Hintçe, Portekizce, Lehçe, Hollandaca, Türkçe, Rusça, Ukraynaca ve daha fazlası.',
             q4: 'Sesim kaydediliyor mu?',
-            a4: 'Hayır. Ses yalnızca oturum sürerken iletilir ve tarafımızca kaydedilmez.',
+            a4: 'Hayır. Ses yalnızca oturum sürerken işlenir ve tarafımızca kaydedilmez.',
             q5: 'Altyazı görünümünü özelleştirebilir miyim?',
             a5: 'Elbette! Yazı tipi boyutu, renk, ekrandaki altyazı pozisyonu, arka plan saydamlığını ayarlayabilir ve gösterilecek dilleri seçebilirsiniz.',
             q6: 'Live Subtitles hangi platformlarda kullanılabilir?',
@@ -3651,7 +3651,7 @@ const translations = {
             },
             privacy: {
                 title: 'Що відбувається з вашим звуком',
-                body: 'Розпізнавання й переклад виконуються на серверах наших провайдерів. Звук передається лише під час сеансу, і ми його не записуємо. Субтитри малюються тільки на вашому екрані — інші учасники дзвінка їх не бачать.',
+                body: 'Звук обробляється лише під час сеансу, і ми його не записуємо. Субтитри малюються тільки на вашому екрані — інші учасники дзвінка їх не бачать.',
                 more: 'Читати політику приватності'
             },
             apps: {
@@ -3817,7 +3817,7 @@ const translations = {
             q3: 'Які мови підтримуються?',
             a3: 'Підтримка 50 мов з відображенням подвійних субтитрів: англійська, французька, іспанська, німецька, італійська, японська, корейська, китайська (спрощена/традиційна), арабська, хінді, португальська, польська, голландська, турецька, російська, українська та інші.',
             q4: 'Чи записується мій звук?',
-            a4: 'Ні. Звук передається лише під час сеансу і не записується нами.',
+            a4: 'Ні. Звук обробляється лише під час сеансу і не записується нами.',
             q5: 'Чи можу я налаштувати зовнішній вигляд субтитрів?',
             a5: 'Звичайно! Ви можете налаштувати розмір шрифту, колір, позицію субтитрів на екрані, прозорість фону та вибрати мови для відображення.',
             q6: 'На яких платформах доступний Live Subtitles?',
