@@ -1166,6 +1166,14 @@ function renderGeo() {
         }),
         { label: "Cited in Google's AI answers", value: lastAi.cited || 0, fmt: int,
           delta: el("span", { class: "muted" }, `of ${int(lastAi.with_ai || 0)} queries with an AI answer`) },
+        ...(d.bingDaily.length ? [(() => {
+            const bingTo = d.bingDaily[d.bingDaily.length - 1].day;
+            const days = covered(bingTo);
+            const cur = sum(d.bingDaily.filter((r) => within(r, R.from, days)), (r) => r.citations);
+            const prev = sum(d.bingPrev.filter((r) => within(r, R.cFrom, days)), (r) => r.citations);
+            return { label: "Cited by Copilot and Bing AI", value: cur, fmt: int, spark: d.bingDaily.map((r) => r.citations),
+                delta: compare && d.bingPrev.length ? deltaPct(cur, prev) : el("span", { class: "muted" }, `to ${bingTo}`) };
+        })()] : []),
     ]);
     document.getElementById("geo-note").textContent =
         `Android: Google Play traffic report to ${playTo} (it lags about 6 days). Website: GA4 to ${siteTo}.`
@@ -1258,6 +1266,38 @@ function renderGeo() {
             td(r.rank === 1 ? el("span", { class: "up" }, "✓") : el("span", { class: "muted" }, "✗"), true))),
         "No Google AI answers for our keywords on the latest check");
     renderGeoProbe();
+    renderGeoBing();
+}
+
+function renderGeoBing() {
+    const d = state.geo;
+    const src = d.sources.find((s) => s.name === "bing_ai");
+    const snap = d.bingItems[0]?.snapshot;
+    document.getElementById("geo-bing-note").textContent = src
+        ? `data to ${src.covered_to} · copied in ${new Date(src.updated_at).toLocaleDateString("en-GB")}`
+        : "no snapshot yet";
+    const bs = series(d.bingDaily, () => "c", (r) => r.citations);
+    const ps = series(d.bingDaily, () => "p", (r) => r.cited_pages);
+    draw("chart-geo-bing", {
+        type: "bar",
+        data: { labels: bs.labels, datasets: [
+            { label: "Citations", data: bs.labels.map((l) => bs.value("c", l)), backgroundColor: css("--series-1"), borderRadius: 3, maxBarThickness: 40 },
+            { ...lineDataset("Pages cited", ps.labels.map((l) => ps.value("p", l)), css("--text-secondary")), type: "line" },
+        ] },
+        options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+            scales: { x: { ...timeX, ticks: { ...timeX.ticks, callback(v) { return bucketLabel(this.getLabelForValue(v)); } } },
+                y: { beginAtZero: true, ticks: { precision: 0 } } },
+            plugins: { legend, tooltip: { callbacks: { title: (items) => bucketTitle(items[0].label) } } } },
+    });
+    const items = (kind) => d.bingItems.filter((r) => r.kind === kind);
+    const empty = snap ? "None in the snapshot" : "No snapshot yet";
+    table("tbl-geo-bing-pages", [["Page"], ["Citations", 1]],
+        items("page").slice(0, 25).map((r) => el("tr", {},
+            td(el("a", { href: `https://live-subtitles.com${r.item}`, target: "_blank", rel: "noopener" }, r.item)), td(int(r.value), true))), empty);
+    table("tbl-geo-bing-queries", [["Question"], ["Citations", 1], ["Our share", 1]],
+        items("query").map((r) => el("tr", {}, td(r.item), td(int(r.value), true), td(r.extra ? `${r.extra}%` : "—", true, "muted"))), empty);
+    table("tbl-geo-bing-opps", [["Question"], ["Citations of others", 1]],
+        items("opportunity").slice(0, 25).map((r) => el("tr", {}, td(r.item), td(r.extra, true, "muted"))), empty);
 }
 
 const PROBE_ENGINES = [{ id: "chatgpt", name: "ChatGPT" }, { id: "gemini", name: "Gemini" }];

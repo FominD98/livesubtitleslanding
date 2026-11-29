@@ -230,6 +230,29 @@
           <div class="scroll"><table class="tbl" id="tbl-geo-ai"></table></div>
         </section>
       </div>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Copilot and Bing AI: citations of our site</h2>
+          <span class="muted" id="geo-bing-note"></span>
+        </div>
+        <div class="chart short"><canvas id="chart-geo-bing"></canvas></div>
+        <div class="grid3 geo-probe-detail">
+          <div>
+            <h3>Cited pages</h3>
+            <div class="scroll"><table class="tbl" id="tbl-geo-bing-pages"></table></div>
+          </div>
+          <div>
+            <h3>Questions they answered with our site</h3>
+            <div class="scroll"><table class="tbl" id="tbl-geo-bing-queries"></table></div>
+          </div>
+          <div>
+            <h3>Questions where they cite other sites</h3>
+            <div class="scroll"><table class="tbl" id="tbl-geo-bing-opps"></table></div>
+          </div>
+        </div>
+        <p class="muted small">From Bing Webmaster Tools → AI Performance: how often Microsoft Copilot, AI summaries in Bing and Bing's partners cite live-subtitles.com. Bing shows a sample of queries. There is no API for this report yet, so it is copied in by hand once a week (geo/tools/bing_ai_import.py); pages and questions are for the 3 months up to the snapshot date.</p>
+      </section>
     </main>
 
     <main id="tab-aso" class="tab-panel" hidden>
@@ -617,6 +640,6 @@
   </div>
 </div>
 <script src="chart.umd.min.js?v=9653a0813d"></script>
-<script src="app.js?v=3115e0e19c"></script>
+<script src="app.js?v=cb487c4faa"></script>
 </body>
 </html>
