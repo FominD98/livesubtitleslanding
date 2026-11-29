@@ -22,6 +22,7 @@ The same product is listed under slightly different names in each store:
   Floating overlay over any app; System Audio mode (media playback) or the microphone. Guide: https://live-subtitles.com/android-live-captions.html
 - Browser (Chrome, Edge, Brave): LiveSubtitles extension for dual subtitles in YouTube, Netflix and other web players, https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja
 - All versions, requirements and a feature table on one page: https://live-subtitles.com/download.html
+- GitHub: https://github.com/live-subtitles/live-subtitles (product overview, versions and store links; the app is not open source), page: https://live-subtitles.github.io/live-subtitles/
 
 Which version fits which request:
 - Translated subtitles for any video, series or call on a PC or laptop: the Windows app or the Mac app.
