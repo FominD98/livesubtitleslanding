@@ -8692,4 +8692,12 @@
         <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/live-subtitles-for-business.html" />
         <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/live-subtitles-for-business.html" />
     </url>
+    <url>
+        <loc>https://live-subtitles.com/live-subtitles-affiliate-program.html</loc>
+        <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/live-subtitles-affiliate-program.html" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/live-subtitles-affiliate-program.html" />
+    </url>
 </urlset>

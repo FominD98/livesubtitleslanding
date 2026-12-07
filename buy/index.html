@@ -659,6 +659,14 @@
       // "GCL.<время>.<gclid>", ставит её сам gtag при переходе с рекламы и живёт 90 дней.
       // Точка внутри самого gclid встречается, поэтому склеиваем хвост обратно, а не берём
       // третий элемент.
+      // Код партнёра из ссылки ?via= на лендинге: cid-tracker.js держит его в куке ls_via
+      // 60 дней. Если чекаут открыт в другом браузере, кода здесь нет, но Windows-приложение
+      // всё равно передаёт кампанию установки aff_<код> в utm_campaign — отчёт берёт любое из двух.
+      function affiliateCode() {
+        var match = document.cookie.match(/(?:^|;\s*)ls_via=([a-z0-9-]+)/);
+        return match && /^[a-z0-9][a-z0-9-]{1,31}$/.test(match[1]) ? match[1] : '';
+      }
+
       function googleClickId() {
         var match = document.cookie.match(/(?:^|;\s*)_gcl_aw=([^;]+)/);
         if (!match) return '';
@@ -741,6 +749,10 @@
         try {
           var gclid = googleClickId();
           if (gclid) data.gclid = gclid.slice(0, 100);
+        } catch (e) { /* cookie unavailable */ }
+        try {
+          var via = affiliateCode();
+          if (via) data.via = via;
         } catch (e) { /* cookie unavailable */ }
         try {
           var campaign = campaignFields();

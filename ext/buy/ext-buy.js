@@ -379,9 +379,15 @@
     var key = planKeyFor(state.family, state.cycle);
     var entry = availablePlan(key);
     if (!entry || !paddleReady) return;
+    var customData = { product: "web-ext", install: installId };
+    // Affiliate code from a ?via= link on the landing (cid-tracker.js keeps it in ls_via).
+    try {
+      var via = document.cookie.match(/(?:^|;\s*)ls_via=([a-z0-9-]+)/);
+      if (via && /^[a-z0-9][a-z0-9-]{1,31}$/.test(via[1])) customData.via = via[1];
+    } catch (e) { /* cookie unavailable */ }
     var options = {
       items: [{ priceId: entry.priceId, quantity: state.family === "pack" ? state.qty : 1 }],
-      customData: { product: "web-ext", install: installId },
+      customData: customData,
       settings: { displayMode: "overlay", theme: "dark" }
     };
     if (langParam) options.settings.locale = langParam;

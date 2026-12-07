@@ -39,6 +39,30 @@
     var YM_COUNTER = 101009280;
     var APPLE_PT = '128624979';
     var params = new URLSearchParams(location.search);
+
+    // Affiliate link: ?via=<code> on any page. The code lives in a first-party
+    // cookie for 60 days (last affiliate click wins) and becomes this visitor's
+    // store campaign `aff_<code>` unless a utm campaign came in this session.
+    // That way the install shows up under the affiliate in Partner Center and
+    // Play, and the Windows app later hands the campaign to /buy/ as
+    // utm_campaign. /buy/ and /ext/buy/ also read the cookie straight into
+    // Paddle custom_data.via. Codes are [a-z0-9-] only: without underscores
+    // `aff_<code>_wi` splits back into code and installer arm unambiguously.
+    var AFF_CODE = /^[a-z0-9][a-z0-9-]{1,31}$/;
+    var affCode = '';
+    try {
+        var incomingVia = (params.get('via') || '').trim().toLowerCase();
+        if (AFF_CODE.test(incomingVia)) {
+            affCode = incomingVia;
+            document.cookie = 'ls_via=' + incomingVia + '; Max-Age=5184000; Path=/; SameSite=Lax; Secure';
+            if (typeof window.gtag === 'function') window.gtag('event', 'affiliate_visit', { via: incomingVia });
+            if (typeof window.ym === 'function') window.ym(YM_COUNTER, 'params', { affiliate: incomingVia });
+        } else {
+            var viaCookie = document.cookie.match(/(?:^|;\s*)ls_via=([a-z0-9-]+)/);
+            if (viaCookie && AFF_CODE.test(viaCookie[1])) affCode = viaCookie[1];
+        }
+    } catch (e) { /* cookies unavailable */ }
+
     var incoming = params.get('utm_campaign') || params.get('cid');
     var incomingSource = params.get('utm_source');
     var incomingMedium = params.get('utm_medium');
@@ -96,7 +120,8 @@
         return v.length > CID_MAX ? v.slice(0, CID_MAX).replace(/[._-]+$/, '') : v;
     }
 
-    var cidToSet = toCampaignId(campaign) || pathToCid();
+    var fromAffiliate = !toCampaignId(campaign) && !!affCode;
+    var cidToSet = toCampaignId(campaign) || (fromAffiliate ? 'aff_' + affCode : '') || pathToCid();
 
     // Apple's App Analytics campaign token is capped at 40 chars; our ids run up
     // to 49. Trading the `site_organic_` prefix for `org_` fits every current
@@ -157,7 +182,7 @@
         return v.length > UTM_VALUE_MAX ? v.slice(0, UTM_VALUE_MAX).replace(/[._-]+$/, '') : v;
     }
     var playSource = toUtmValue(utmSource, 'live-subtitles.com');
-    var playMedium = toUtmValue(utmMedium, 'referral');
+    var playMedium = toUtmValue(utmMedium, fromAffiliate ? 'affiliate' : 'referral');
 
     function reachGoal(name, params) {
         if (typeof window.ym === 'function') {
