@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/tr/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "YouTube, Netflix ve çoğu web videosunda çift altyazı (orijinal + çeviri) gösteren tarayıcı uzantısı: kelimeye tıklayarak çeviri, etkileşimli döküm, Anki'ye aktarma ve bir sekmenin sesinin canlı çevirisi.",
+  "description": "YouTube, Netflix ve çoğu web videosunda çift altyazı (orijinal + çeviri) gösteren tarayıcı uzantısı: kelimeye tıklayarak çeviri, etkileşimli döküm, animasyonlu altyazı stilleri, Anki'ye aktarma ve bir sekmenin sesinin canlı çevirisi.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "Uzantı ücretsiz mi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Evet. Çift altyazı, altyazı çevirisi ve kelime arama; günlük sınır ve hesap olmadan ücretsizdir. Pro, sınırsız YZ açıklaması, sınırsız kaydedilen kelime ve Anki'ye aktarma ekler; Live planı ise saatlerce canlı ses çevirisi ekler. İlk 7 gün her şey dahildir."
+        "text": "Evet. Çift altyazı, altyazı çevirisi ve kelime arama; günlük sınır ve hesap olmadan ücretsizdir. Pro, sınırsız YZ açıklaması, sınırsız kaydedilen kelime, Anki'ye aktarma ve altı animasyonlu altyazı stili ekler; Live planı ise saatlerce canlı ses çevirisi ekler. İlk 7 gün her şey dahildir."
       }
     },
     {
@@ -241,6 +241,10 @@
             <h3>Her videoda iki altyazı satırı</h3>
             <p>Orijinal satır üstte kalır, çeviri tam altında yer alır; yazı tipi, boyut, renkler ve konumu siz seçersiniz. Uzantı, sitenin zaten sahip olduğu altyazıları okur — YouTube'un yüklenen ve otomatik oluşturulan altyazıları, Netflix ve Prime Video altyazıları, online kurs oynatıcılarının parçaları ve çoğu HTML5 videosu — ve her satırı belirdiği anda çevirir. Video dili otomatik olarak algılanır; çeviri 39 dile yapılabilir. Kendi dosyanızı mı tercih edersiniz? Herhangi bir videoya bir .srt veya .vtt altyazı dosyası yükleyin.</p>
 
+            <h3>Animasyonlu altyazı stilleri</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="Karaoke altyazı stili: beyaz şerit üzerinde Fransızca satır, söylenen kelimeler siyah, İngilizce çeviri onunla birlikte aydınlanıyor">
+            <p>Ücretsiz Klasik stilin (alt çizgi) yanı sıra Pro, söylenen kelimeyi öne çıkaran altı stil ekler: Fosforlu kalem kelimenin üstünü boyar, Kutu kelimeyi renkli bir kutuya yerleştirir, Karaoke satırı beyaz bir şeride koyar ve henüz söylenmemiş kelimeler gri kalır, Çubuk kelimenin altında büyür, Zıplayan nokta kelimenin üstüne zıplar, Renk ise kelimeyi kısa bir parlamayla yeşile çevirir. Çeviri satırı, orijinal söylendikçe onunla birlikte dolar. Stili Ayarlar &gt; Altyazı görünümü &gt; Stil bölümünden canlı önizlemeyle seçebilirsiniz. Altyazının zamanlaması olan yerlerde çalışır: YouTube (otomatik oluşturulan altyazılar dahil), altyazı parçası olan siteler ve kendi .srt veya .vtt dosyalarınız. Kurulumdan sonraki ilk 7 gün stiller ücretsiz olarak dahildir.</p>
+
             <h3>Öğrenmek için bir kelimeye tıklayın</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="Uzantıdaki kelime kartı: altyazıdan İspanyolca bir kelime, çevirisi, telaffuzu ve bir YZ ile açıkla düğmesi">
             <p>Altyazıdaki herhangi bir kelimenin üzerine gelin veya tıklayın; bu bağlamdaki çeviri, sözlük anlamları, telaffuz ve bir örnek içeren bir kart açılır. Birden çok kelimeyi sürükleyerek bir ifadeyi veya deyimi bütün olarak çevirin. Bir şey hâlâ anlaşılmıyorsa <em>YZ ile açıkla</em>, dilbilgisini, deyimi veya argoyu kendi dilinizde açıklar. Dinlerken söylenen kelime aydınlanır, böylece kulağınız ve gözünüz aynı noktada kalır.</p>
@@ -289,6 +293,7 @@
                     <tr><td>Kelimeye tıkla çevirisi, ifadeler, telaffuz</td><td>Evet, günlük sınır yok</td><td>Evet</td></tr>
                     <tr><td>Etkileşimli döküm ve çalışma tuşları</td><td>Evet</td><td>Evet</td></tr>
                     <tr><td>Kendi .srt / .vtt dosyalarınız, altyazı stili</td><td>Evet</td><td>Evet</td></tr>
+                    <tr><td>Animasyonlu altyazı stilleri (Fosforlu kalem, Kutu, Karaoke, Çubuk, Zıplayan nokta, Renk)</td><td>Klasik stil</td><td>Evet (Pro)</td></tr>
                     <tr><td>Dilbilgisi ve deyimler için YZ açıklamaları</td><td>Günde 3</td><td>Sınırsız (Pro)</td></tr>
                     <tr><td>Kelimelerim ve Anki / CSV'ye aktarma</td><td>50 kelimeye kadar, aktarma yok</td><td>Sınırsız, aktarmayla birlikte (Pro)</td></tr>
                     <tr><td>Sekme sesinin Live çevirisi</td><td>Denemek için 10 dakika</td><td>Ayda 20 saat (Live planı)</td></tr>
@@ -330,7 +335,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">SSS</h2>
                 <p><strong>YouTube ve Netflix'te çift altyazı gösteren bir Chrome uzantısı var mı?</strong><br>Evet: LiveSubtitles for Chrome (Chrome Web Store: LiveSubtitles: AI Dual Subtitles &amp; Video Translator). YouTube, Netflix, Prime Video ve çoğu diğer sitedeki videoların altında orijinal satırı ve dilinize çeviriyi gösterir; videoda altyazı yoksa sekmenin sesini canlı çevirir. Çift altyazı ve kelime arama ücretsizdir, hesap gerekmez. Chrome, Edge ve Brave'de çalışır.</p>
-                <p><strong>Uzantı ücretsiz mi?</strong><br>Evet. Çift altyazı, altyazı çevirisi ve kelime arama; günlük sınır ve hesap olmadan ücretsizdir. Pro, sınırsız YZ açıklaması, sınırsız kaydedilen kelime ve Anki'ye aktarma ekler; Live planı ise saatlerce canlı ses çevirisi ekler. İlk 7 gün her şey dahildir.</p>
+                <p><strong>Uzantı ücretsiz mi?</strong><br>Evet. Çift altyazı, altyazı çevirisi ve kelime arama; günlük sınır ve hesap olmadan ücretsizdir. Pro, sınırsız YZ açıklaması, sınırsız kaydedilen kelime, Anki'ye aktarma ve altı animasyonlu altyazı stili ekler; Live planı ise saatlerce canlı ses çevirisi ekler. İlk 7 gün her şey dahildir.</p>
                 <p><strong>Netflix'te çalışıyor mu?</strong><br>Evet. Netflix, Prime Video, Disney+ ve Max'te uzantı, hizmetin gösterdiği altyazıları okur ve her birinin altına çevrilmiş bir satır ekler. Oynatıcıda orijinal dildeki altyazıları açın; gerisini uzantı halleder.</p>
                 <p><strong>Bir videoda altyazı yoksa ne olur?</strong><br>Live'a basın. Uzantı, geçerli sekmenin sesini dinler, konuşmayı tanır ve gerçek zamanlı olarak çevirir. Canlı yayınlarda ve tarayıcıdaki Google Meet, Zoom veya Teams görüşmelerinde de çalışır. Live, denemek için 10 dakika ücretsiz sunar; sonrasında Live planının bir parçasıdır.</p>
                 <p><strong>Microsoft Edge, Brave veya Firefox'ta çalışıyor mu?</strong><br>Google Chrome'da ve Microsoft Edge ile Brave gibi Chrome Web Store'dan yükleme yapılan Chromium tarayıcılarında çalışır. Firefox ve Safari'de bilgisayardaki her türlü sesle çalışan Live Subtitles masaüstü uygulamasını kullanabilirsiniz.</p>

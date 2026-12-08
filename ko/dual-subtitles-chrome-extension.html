@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/ko/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "YouTube, Netflix, 대부분의 웹 영상에 이중 자막(원문+번역)을 표시하는 브라우저 확장 프로그램. 단어 클릭 번역, 인터랙티브 스크립트, Anki 내보내기, 탭 오디오 실시간 번역 기능을 제공합니다.",
+  "description": "YouTube, Netflix, 대부분의 웹 영상에 이중 자막(원문+번역)을 표시하는 브라우저 확장 프로그램. 단어 클릭 번역, 인터랙티브 스크립트, 애니메이션 자막 스타일, Anki 내보내기, 탭 오디오 실시간 번역 기능을 제공합니다.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "확장 프로그램은 무료인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "네. 이중 자막, 자막 번역, 단어 찾기는 일일 제한 없이 무료이며 계정이 필요 없습니다. Pro는 무제한 AI 설명, 무제한 단어 저장, Anki 내보내기를 추가하고, Live 요금제는 실시간 음성 번역 시간을 추가합니다. 첫 7일은 모든 기능을 이용할 수 있습니다."
+        "text": "네. 이중 자막, 자막 번역, 단어 찾기는 일일 제한 없이 무료이며 계정이 필요 없습니다. Pro는 무제한 AI 설명, 무제한 단어 저장, Anki 내보내기, 애니메이션 자막 스타일 6종을 추가하고, Live 요금제는 실시간 음성 번역 시간을 추가합니다. 첫 7일은 모든 기능을 이용할 수 있습니다."
       }
     },
     {
@@ -249,6 +249,10 @@
             <h3>모든 영상에 두 줄 자막</h3>
             <p>원문 줄은 위에, 번역은 바로 아래에 표시되며, 글꼴, 크기, 색상, 위치를 원하는 대로 설정할 수 있습니다. 확장 프로그램은 사이트가 이미 가진 자막 — YouTube의 업로드 및 자동 생성 자막, Netflix와 Prime Video 자막, 온라인 강의 플레이어의 트랙, 대부분의 HTML5 영상 — 을 읽어 한 줄씩 번역합니다. 영상 언어는 자동으로 감지되며 39개 언어로 번역됩니다. 직접 가진 파일을 쓰고 싶다면 .srt나 .vtt 자막 파일을 아무 영상에나 불러오세요.</p>
 
+            <h3>애니메이션 자막 스타일</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="가라오케 자막 스타일: 흰 띠 위의 프랑스어 문장, 이미 말한 단어는 검은색, 영어 번역도 함께 밝아짐">
+            <p>무료 클래식 스타일(밑줄) 외에 Pro는 지금 말하는 단어를 밝게 표시하는 여섯 가지 스타일을 추가합니다. 형광펜은 단어를 칠하고, 박스는 단어를 색 박스 위에 올리고, 가라오케는 줄을 흰 띠 위에 놓고 아직 나오지 않은 단어는 회색으로 두며, 막대는 단어 아래에서 막대가 늘어나고, 통통 튀는 점은 단어 위로 튀어 오르며, 색상은 단어를 초록색으로 바꾸고 잠깐 빛나게 합니다. 번역 줄은 원문이 말해지는 속도에 맞춰 함께 채워집니다. 스타일은 설정 &gt; 자막 모양 &gt; 스타일에서 실시간 미리보기와 함께 고를 수 있습니다. 자막에 타이밍 정보가 있는 곳에서 작동합니다. YouTube(자동 생성 자막 포함), 자막 트랙이 있는 사이트, 직접 가진 .srt나 .vtt 파일입니다. 설치 후 첫 7일 동안은 무료로 사용할 수 있습니다.</p>
+
             <h3>단어를 클릭해 학습하기</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="확장 프로그램의 단어 카드: 자막 속 스페인어 단어의 번역, 발음, AI 설명 버튼">
             <p>자막의 아무 단어나 마우스를 올리거나 클릭하면 문맥에 맞는 번역, 사전적 의미, 발음, 예문이 담긴 카드가 열립니다. 여러 단어를 드래그하면 구문이나 숙어 전체를 번역합니다. 그래도 이해가 안 되면 <em>AI 설명</em>이 문법, 숙어, 속어를 내 언어로 풀어 설명합니다. 듣는 동안에는 말해지는 단어가 밝아져서 귀와 눈이 같은 곳에 머무릅니다.</p>
@@ -297,6 +301,7 @@
                     <tr><td>단어 클릭 번역, 구문, 발음</td><td>제공, 일일 제한 없음</td><td>제공</td></tr>
                     <tr><td>인터랙티브 스크립트와 학습 단축키</td><td>제공</td><td>제공</td></tr>
                     <tr><td>나만의 .srt / .vtt 파일, 자막 스타일</td><td>제공</td><td>제공</td></tr>
+                    <tr><td>애니메이션 자막 스타일(형광펜, 박스, 가라오케, 막대, 통통 튀는 점, 색상)</td><td>클래식 스타일</td><td>제공(Pro)</td></tr>
                     <tr><td>문법과 숙어에 대한 AI 설명</td><td>하루 3회</td><td>무제한(Pro)</td></tr>
                     <tr><td>내 단어와 Anki / CSV 내보내기</td><td>최대 50개 단어, 내보내기 불가</td><td>무제한, 내보내기 가능(Pro)</td></tr>
                     <tr><td>탭 오디오 실시간 번역</td><td>체험용 10분</td><td>월 20시간(Live 요금제)</td></tr>
@@ -338,7 +343,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">자주 묻는 질문</h2>
                 <p><strong>YouTube와 Netflix에서 이중 자막을 보여 주는 크롬 확장 프로그램이 있나요?</strong><br>네. LiveSubtitles for Chrome(Chrome 웹 스토어: LiveSubtitles: AI Dual Subtitles &amp; Video Translator)입니다. YouTube, Netflix, Prime Video 및 대부분의 다른 사이트에서 영상 아래에 원문 줄과 내 언어로의 번역을 보여 주며, 영상에 자막이 없을 때는 탭의 오디오를 실시간으로 번역합니다. 이중 자막과 단어 찾기는 무료이며 계정이 필요 없습니다. Chrome, Edge, Brave에서 작동합니다.</p>
-                <p><strong>확장 프로그램은 무료인가요?</strong><br>네. 이중 자막, 자막 번역, 단어 찾기는 일일 제한 없이 무료이며 계정이 필요 없습니다. Pro는 무제한 AI 설명, 무제한 단어 저장, Anki 내보내기를 추가하고, Live 요금제는 실시간 음성 번역 시간을 추가합니다. 첫 7일은 모든 기능을 이용할 수 있습니다.</p>
+                <p><strong>확장 프로그램은 무료인가요?</strong><br>네. 이중 자막, 자막 번역, 단어 찾기는 일일 제한 없이 무료이며 계정이 필요 없습니다. Pro는 무제한 AI 설명, 무제한 단어 저장, Anki 내보내기, 애니메이션 자막 스타일 6종을 추가하고, Live 요금제는 실시간 음성 번역 시간을 추가합니다. 첫 7일은 모든 기능을 이용할 수 있습니다.</p>
                 <p><strong>Netflix에서도 작동하나요?</strong><br>네. Netflix, Prime Video, Disney+, Max에서는 확장 프로그램이 서비스가 보여주는 자막을 읽어 각 줄 아래에 번역을 추가합니다. 플레이어에서 원어 자막을 켜면 확장 프로그램이 나머지를 처리합니다.</p>
                 <p><strong>영상에 자막이 없으면 어떻게 되나요?</strong><br>Live를 누르세요. 확장 프로그램이 현재 탭의 오디오를 듣고 음성을 인식해 실시간으로 번역합니다. 라이브 스트림이나 Google Meet, Zoom, Teams 같은 웹 통화에도 작동합니다. Live는 무료 10분을 제공하며, 이후에는 Live 요금제에 포함됩니다.</p>
                 <p><strong>Microsoft Edge, Brave, Firefox에서도 작동하나요?</strong><br>Google Chrome과 크롬 웹 스토어에서 설치하는 Chromium 브라우저(Microsoft Edge, Brave 등)에서 작동합니다. 다른 브라우저에서는 컴퓨터의 모든 소리와 함께 작동하는 Live Subtitles 데스크톱 앱을 사용하세요.</p>

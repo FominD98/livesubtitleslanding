@@ -62,6 +62,7 @@
     pro: [
       "Unlimited AI explanations",
       "Unlimited saved words + Anki / CSV export",
+      "Six animated subtitle styles",
       "Saved words highlighted in every video"
     ],
     live: [

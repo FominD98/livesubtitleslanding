@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/nl/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "Browserextensie die dubbele ondertitels (origineel + vertaling) toont op YouTube, Netflix en de meeste video's op het web, met klik-om-te-vertalen woorden, een interactief transcript, Anki-export en live vertaling van het geluid van een tabblad.",
+  "description": "Browserextensie die dubbele ondertitels (origineel + vertaling) toont op YouTube, Netflix en de meeste video's op het web, met klik-om-te-vertalen woorden, een interactief transcript, geanimeerde ondertitelstijlen, Anki-export en live vertaling van het geluid van een tabblad.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "Is de extensie gratis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Dubbele ondertitels, ondertitelvertaling en woorden opzoeken zijn gratis, zonder daglimiet en zonder account. Pro voegt onbeperkte AI-uitleg, onbeperkt bewaarde woorden en Anki-export toe; het Live-abonnement voegt uren live audiovertaling toe. De eerste 7 dagen zitten alles inbegrepen."
+        "text": "Ja. Dubbele ondertitels, ondertitelvertaling en woorden opzoeken zijn gratis, zonder daglimiet en zonder account. Pro voegt onbeperkte AI-uitleg, onbeperkt bewaarde woorden, Anki-export en zes geanimeerde ondertitelstijlen toe; het Live-abonnement voegt uren live audiovertaling toe. De eerste 7 dagen zitten alles inbegrepen."
       }
     },
     {
@@ -249,6 +249,10 @@
             <h3>Twee ondertitelregels op elke video</h3>
             <p>De originele regel blijft bovenaan staan, de vertaling komt er direct onder, in een stijl die je zelf kiest: lettertype, grootte, kleuren en positie. De extensie leest de ondertiteling die de site al heeft — YouTube's geüploade en automatisch gegenereerde ondertiteling, de ondertiteling van Netflix en Prime Video, de tracks van cursusplatforms en de meeste HTML5-video — en vertaalt elke regel zodra die verschijnt. De taal van de video wordt automatisch herkend; vertaling kan naar 39 talen. Heb je liever je eigen bestand? Laad een .srt- of .vtt-ondertitelbestand op elke video.</p>
 
+            <h3>Geanimeerde ondertitelstijlen</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="Ondertitelstijl Karaoke: de Franse regel op een witte strook, uitgesproken woorden zwart, de Engelse vertaling licht mee op">
+            <p>Naast de gratis stijl Klassiek (onderstreping) voegt Pro zes stijlen toe die het woord laten oplichten dat wordt uitgesproken: Markeerstift kleurt het woord in, Kader zet het in een gekleurd kader, Karaoke zet de regel op een witte strook met de woorden die nog komen in grijs, Balk laat een balk onder het woord groeien, Stuiterende stip springt erop en Kleur maakt het groen met een korte gloed. De vertaalregel loopt vol in de pas met het origineel terwijl dat wordt uitgesproken. Kies een stijl in Instellingen &gt; Uiterlijk ondertiteling &gt; Stijl, met een live voorbeeld. Het werkt waar de ondertitels timing hebben: YouTube, ook met automatisch gegenereerde ondertitels, sites met ondertitelsporen en je eigen .srt- of .vtt-bestanden. In de eerste 7 dagen na installatie zitten de stijlen er gratis bij.</p>
+
             <h3>Klik op een woord om het te leren</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="Woordkaart in de extensie: een Spaans woord uit de ondertiteling met vertaling, uitspraak en een knop Uitleg met AI">
             <p>Beweeg over of klik op een woord in de ondertiteling en er opent een kaart met de vertaling in deze context, woordenboekbetekenissen, uitspraak en een voorbeeld. Sleep over meerdere woorden om een hele zin of uitdrukking te vertalen. Snap je iets nog niet? <em>Uitleg met AI</em> legt de grammatica, de uitdrukking of de straattaal uit in jouw eigen taal. Terwijl je luistert, licht het gesproken woord op, zodat je oor en je oog op dezelfde plek blijven.</p>
@@ -297,6 +301,7 @@
                     <tr><td>Vertaling door op een woord te klikken, zinnen, uitspraak</td><td>Ja, geen daglimiet</td><td>Ja</td></tr>
                     <tr><td>Interactief transcript en studietoetsen</td><td>Ja</td><td>Ja</td></tr>
                     <tr><td>Eigen .srt-/.vtt-bestanden, stijl van de ondertiteling</td><td>Ja</td><td>Ja</td></tr>
+                    <tr><td>Geanimeerde ondertitelstijlen (Markeerstift, Kader, Karaoke, Balk, Stuiterende stip, Kleur)</td><td>Klassieke stijl</td><td>Ja (Pro)</td></tr>
                     <tr><td>AI-uitleg over grammatica en uitdrukkingen</td><td>3 per dag</td><td>Onbeperkt (Pro)</td></tr>
                     <tr><td>Mijn woorden en Anki-/CSV-export</td><td>Tot 50 woorden, geen export</td><td>Onbeperkt, met export (Pro)</td></tr>
                     <tr><td>Live vertaling van het geluid van het tabblad</td><td>10 minuten om te proberen</td><td>20 uur per maand (Live-abonnement)</td></tr>
@@ -338,7 +343,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
                 <p><strong>Is er een Chrome-extensie die dubbele ondertitels toont op YouTube en Netflix?</strong><br>Ja: LiveSubtitles voor Chrome (Chrome Web Store: LiveSubtitles: AI Dual Subtitles &amp; Video Translator). Het toont de originele regel en een vertaling in jouw taal onder video's op YouTube, Netflix, Prime Video en de meeste andere sites, en als een video geen ondertiteling heeft, vertaalt het het geluid van het tabblad live. Dubbele ondertitels en woorden opzoeken zijn gratis, zonder account. Het werkt in Chrome, Edge en Brave.</p>
-                <p><strong>Is de extensie gratis?</strong><br>Ja. Dubbele ondertitels, ondertitelvertaling en woorden opzoeken zijn gratis, zonder daglimiet en zonder account. Pro voegt onbeperkte AI-uitleg, onbeperkt bewaarde woorden en Anki-export toe; het Live-abonnement voegt uren live audiovertaling toe. De eerste 7 dagen zitten alles inbegrepen.</p>
+                <p><strong>Is de extensie gratis?</strong><br>Ja. Dubbele ondertitels, ondertitelvertaling en woorden opzoeken zijn gratis, zonder daglimiet en zonder account. Pro voegt onbeperkte AI-uitleg, onbeperkt bewaarde woorden, Anki-export en zes geanimeerde ondertitelstijlen toe; het Live-abonnement voegt uren live audiovertaling toe. De eerste 7 dagen zitten alles inbegrepen.</p>
                 <p><strong>Werkt het op Netflix?</strong><br>Ja. Op Netflix, Prime Video, Disney+ en Max leest de extensie de ondertiteling die de dienst toont en voegt er een vertaalde regel onder toe. Zet de ondertiteling in de originele taal aan in de speler; de extensie neemt het vanaf daar over.</p>
                 <p><strong>Wat als een video geen ondertiteling heeft?</strong><br>Druk op Live. De extensie luistert naar het geluid van het huidige tabblad, herkent de spraak en vertaalt deze in realtime. Het werkt ook voor livestreams en gesprekken via Google Meet, Zoom of Teams in de browser. Live heeft 10 gratis minuten; daarna valt het onder het Live-abonnement.</p>
                 <p><strong>Werkt het in Microsoft Edge, Brave of Firefox?</strong><br>Het werkt in Google Chrome en in Chromium-browsers die extensies uit de Chrome Web Store installeren, zoals Microsoft Edge en Brave. Gebruik in andere browsers de Live Subtitles desktop-app, die werkt met elk geluid op de computer.</p>

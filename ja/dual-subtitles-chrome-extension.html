@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/ja/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "YouTube、Netflixなどほとんどのウェブ動画に二重字幕（原文＋翻訳）を表示するブラウザ拡張機能。単語をクリックして翻訳、インタラクティブな文字起こし、Ankiエクスポート、タブ音声のライブ翻訳に対応。",
+  "description": "YouTube、Netflixなどほとんどのウェブ動画に二重字幕（原文＋翻訳）を表示するブラウザ拡張機能。単語をクリックして翻訳、インタラクティブな文字起こし、アニメーション字幕スタイル、Ankiエクスポート、タブ音声のライブ翻訳に対応。",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "拡張機能は無料ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "はい。二重字幕、字幕翻訳、単語検索は1日の制限なし・アカウント不要で無料です。Proでは無制限のAI解説、無制限の単語保存、Ankiエクスポートが使えます。Liveプランではライブ音声翻訳の時間が追加されます。最初の7日間はすべての機能が使えます。"
+        "text": "はい。二重字幕、字幕翻訳、単語検索は1日の制限なし・アカウント不要で無料です。Proでは無制限のAI解説、無制限の単語保存、Ankiエクスポート、6種類のアニメーション字幕スタイルが使えます。Liveプランではライブ音声翻訳の時間が追加されます。最初の7日間はすべての機能が使えます。"
       }
     },
     {
@@ -249,6 +249,10 @@
             <h3>すべての動画に2行の字幕</h3>
             <p>原文の行が上、翻訳がその下に表示されます。フォント、サイズ、色、位置はお好みで設定可能です。拡張機能はサイトにすでにある字幕——YouTubeのアップロード字幕や自動生成字幕、NetflixやPrime Videoの字幕、オンライン講座プレーヤーのトラック、ほとんどのHTML5動画——を読み取り、表示されるたびに各行を翻訳します。動画の言語は自動検出され、39言語に翻訳できます。自分のファイルを使いたい場合は、.srtや.vttの字幕ファイルをどの動画にも読み込めます。</p>
 
+            <h3>アニメーション字幕スタイル</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="字幕スタイル「カラオケ」：白い帯にフランス語の行、話し終えた単語は黒、英語の翻訳も一緒に光っていく">
+            <p>無料のクラシック（下線）に加えて、Proでは話されている単語を光らせる6つのスタイルが使えます。マーカーは単語を塗りつぶし、ボックスは色付きのボックスに乗せ、カラオケは行を白い帯に載せてこれから話される単語をグレーで表示し、バーは単語の下にバーを伸ばし、跳ねるドットは単語の上に跳んで乗り、カラーは単語を緑にして一瞬光らせます。翻訳の行は、原文が話されるのに合わせて少しずつ埋まっていきます。スタイルは「設定」&gt;「字幕の見た目」&gt;「スタイル」で、ライブプレビューを見ながら選べます。字幕にタイミング情報がある場所で動作します：YouTube（自動生成字幕を含む）、字幕トラックのあるサイト、自分の.srtや.vttファイル。インストール後の最初の7日間は無料で使えます。</p>
+
             <h3>単語をクリックして学習</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="拡張機能の単語カード：字幕中のスペイン語の単語とその翻訳、発音、「AIで解説」ボタン">
             <p>字幕中の単語にカーソルを合わせるかクリックすると、文脈に沿った翻訳、辞書の意味、発音、例文を示すカードが開きます。複数の単語をドラッグすれば、フレーズやイディオム全体を翻訳できます。それでも意味がわからないときは、<em>AIで解説</em>が文法やイディオム、スラングをあなたの言語で説明します。聞いている間は話されている単語がハイライトされるので、耳と目が同じ場所を追えます。</p>
@@ -297,6 +301,7 @@
                     <tr><td>単語クリック翻訳、フレーズ、発音</td><td>はい、1日の制限なし</td><td>はい</td></tr>
                     <tr><td>インタラクティブな文字起こしと学習用キー</td><td>はい</td><td>はい</td></tr>
                     <tr><td>自分の.srt / .vttファイル、字幕スタイル</td><td>はい</td><td>はい</td></tr>
+                    <tr><td>アニメーション字幕スタイル（マーカー、ボックス、カラオケ、バー、跳ねるドット、カラー）</td><td>クラシックスタイル</td><td>はい（Pro）</td></tr>
                     <tr><td>文法やイディオムのAI解説</td><td>1日3回</td><td>無制限（Pro）</td></tr>
                     <tr><td>単語帳とAnki / CSVエクスポート</td><td>最大50語まで、エクスポートなし</td><td>無制限、エクスポート可（Pro）</td></tr>
                     <tr><td>タブ音声のライブ翻訳</td><td>お試しで10分間</td><td>月20時間（Liveプラン）</td></tr>
@@ -338,7 +343,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">よくある質問</h2>
                 <p><strong>YouTubeやNetflixで二重字幕を表示するChrome拡張機能はありますか？</strong><br>はい。LiveSubtitles for Chrome（Chrome ウェブストア：LiveSubtitles: AI Dual Subtitles &amp; Video Translator）です。YouTube、Netflix、Prime Videoなどほとんどのサイトで、動画の下に原文の行とあなたの言語への翻訳を表示し、字幕のない動画ではタブの音声をライブで翻訳します。二重字幕と単語検索は無料で、アカウントは不要です。Chrome、Edge、Braveで使えます。</p>
-                <p><strong>拡張機能は無料ですか？</strong><br>はい。二重字幕、字幕翻訳、単語検索は1日の制限なし・アカウント不要で無料です。Proでは無制限のAI解説、無制限の単語保存、Ankiエクスポートが使えます。Liveプランではライブ音声翻訳の時間が追加されます。最初の7日間はすべての機能が使えます。</p>
+                <p><strong>拡張機能は無料ですか？</strong><br>はい。二重字幕、字幕翻訳、単語検索は1日の制限なし・アカウント不要で無料です。Proでは無制限のAI解説、無制限の単語保存、Ankiエクスポート、6種類のアニメーション字幕スタイルが使えます。Liveプランではライブ音声翻訳の時間が追加されます。最初の7日間はすべての機能が使えます。</p>
                 <p><strong>Netflixで使えますか？</strong><br>はい。Netflix、Prime Video、Disney+、Maxでは、拡張機能がサービス側で表示される字幕を読み取り、その下に翻訳行を追加します。プレーヤーで原語の字幕をオンにすれば、あとは拡張機能が処理します。</p>
                 <p><strong>動画に字幕がない場合は？</strong><br>Liveを押してください。拡張機能が現在のタブの音声を聞き取り、発話を認識してリアルタイムで翻訳します。ライブ配信や、ブラウザでのGoogle Meet、Zoom、Teamsの通話でも使えます。Liveは無料で10分間お試しでき、その後はLiveプランの対象になります。</p>
                 <p><strong>Microsoft Edge、Brave、Firefoxで使えますか？</strong><br>Google Chromeと、Chrome Web Storeからインストールできるchromium系ブラウザ（Microsoft EdgeやBraveなど）で使えます。それ以外のブラウザではLive Subtitlesデスクトップアプリをご利用ください。パソコン上のあらゆる音声に対応しています。</p>

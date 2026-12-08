@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/fr/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "Extension de navigateur qui affiche des sous-titres bilingues (original et traduction) sur YouTube, Netflix et la plupart des vidéos web, avec traduction des mots au clic, une transcription interactive, l'export vers Anki et la traduction en direct de l'audio d'un onglet.",
+  "description": "Extension de navigateur qui affiche des sous-titres bilingues (original et traduction) sur YouTube, Netflix et la plupart des vidéos web, avec traduction des mots au clic, une transcription interactive, des styles de sous-titres animés, l'export vers Anki et la traduction en direct de l'audio d'un onglet.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "L'extension est-elle gratuite ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Les sous-titres bilingues, la traduction des sous-titres et la recherche de mots sont gratuits, sans limite quotidienne et sans compte. Pro ajoute des explications IA illimitées, des mots enregistrés illimités et l'export vers Anki ; l'offre Live ajoute des heures de traduction audio en direct. Les 7 premiers jours incluent tout."
+        "text": "Oui. Les sous-titres bilingues, la traduction des sous-titres et la recherche de mots sont gratuits, sans limite quotidienne et sans compte. Pro ajoute des explications IA illimitées, des mots enregistrés illimités, l'export vers Anki et six styles de sous-titres animés ; l'offre Live ajoute des heures de traduction audio en direct. Les 7 premiers jours incluent tout."
       }
     },
     {
@@ -249,6 +249,10 @@
             <h3>Deux lignes de sous-titres sur chaque vidéo</h3>
             <p>La ligne originale reste en haut, la traduction se place juste en dessous, dans un style que vous choisissez : police, taille, couleurs et position. L'extension lit les sous-titres déjà présents sur le site — les sous-titres importés et générés automatiquement par YouTube, les sous-titres de Netflix et Prime Video, les pistes des plateformes de cours en ligne et de la plupart des vidéos HTML5 — et traduit chaque ligne au fur et à mesure qu'elle apparaît. La langue de la vidéo est détectée automatiquement ; la traduction se fait vers 39 langues. Vous préférez votre propre fichier ? Chargez un fichier de sous-titres .srt ou .vtt sur n'importe quelle vidéo.</p>
 
+            <h3>Styles de sous-titres animés</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="Style de sous-titres Karaoké : la ligne en français sur une bande blanche, les mots déjà prononcés en noir, la traduction anglaise s'allume au fil de la phrase">
+            <p>En plus du style Classique gratuit (souligné), Pro ajoute six styles qui mettent en lumière le mot prononcé : Surligneur le recouvre de couleur, Encadré le place dans un cadre coloré, Karaoké pose la ligne sur un bandeau blanc avec les mots à venir en gris, Barre fait grandir une barre sous le mot, Point rebondissant bondit dessus, et Couleur le rend vert avec une brève lueur. La ligne de traduction se remplit au rythme de l'original au fil de la parole. Choisissez un style dans Paramètres &gt; Apparence des sous-titres &gt; Style, avec aperçu en direct. Cela fonctionne là où les sous-titres sont horodatés : YouTube, y compris les sous-titres générés automatiquement, les sites avec pistes de sous-titres et vos propres fichiers .srt ou .vtt. Pendant les 7 premiers jours après l'installation, ils sont inclus gratuitement.</p>
+
             <h3>Cliquez sur un mot pour l'apprendre</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="Fiche de mot dans l'extension : un mot espagnol des sous-titres avec sa traduction, sa prononciation et un bouton Expliquer par IA">
             <p>Survolez ou cliquez sur un mot des sous-titres et une fiche s'ouvre avec la traduction dans ce contexte, les sens du dictionnaire, la prononciation et un exemple. Faites glisser sur plusieurs mots pour traduire toute une expression ou un idiome. Si quelque chose reste incompréhensible, <em>Expliquer par IA</em> décortique la grammaire, l'expression idiomatique ou l'argot dans votre langue. Pendant que vous écoutez, le mot prononcé s'illumine, pour que votre oreille et vos yeux restent au même endroit.</p>
@@ -297,6 +301,7 @@
                     <tr><td>Traduction au clic sur un mot, phrases, prononciation</td><td>Oui, sans limite quotidienne</td><td>Oui</td></tr>
                     <tr><td>Transcription interactive et touches d'étude</td><td>Oui</td><td>Oui</td></tr>
                     <tr><td>Vos fichiers .srt / .vtt, style des sous-titres</td><td>Oui</td><td>Oui</td></tr>
+                    <tr><td>Styles de sous-titres animés (Surligneur, Encadré, Karaoké, Barre, Point rebondissant, Couleur)</td><td>Style Classique</td><td>Oui (Pro)</td></tr>
                     <tr><td>Explications IA de la grammaire et des expressions idiomatiques</td><td>3 par jour</td><td>Illimité (Pro)</td></tr>
                     <tr><td>Mes mots et export Anki / CSV</td><td>Jusqu'à 50 mots, sans export</td><td>Illimité, avec export (Pro)</td></tr>
                     <tr><td>Traduction en direct de l'audio de l'onglet</td><td>10 minutes à l'essai</td><td>20 heures par mois (offre Live)</td></tr>
@@ -338,7 +343,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">FAQ</h2>
                 <p><strong>Existe-t-il une extension Chrome qui affiche des sous-titres bilingues sur YouTube et Netflix ?</strong><br>Oui : LiveSubtitles pour Chrome (Chrome Web Store : LiveSubtitles: AI Dual Subtitles &amp; Video Translator). Elle affiche la ligne originale et une traduction dans votre langue sous les vidéos de YouTube, Netflix, Prime Video et de la plupart des autres sites, et quand une vidéo n'a pas de sous-titres, elle traduit en direct l'audio de l'onglet. Les sous-titres bilingues et la recherche de mots sont gratuits, sans compte. Elle fonctionne dans Chrome, Edge et Brave.</p>
-                <p><strong>L'extension est-elle gratuite ?</strong><br>Oui. Les sous-titres bilingues, la traduction des sous-titres et la recherche de mots sont gratuits, sans limite quotidienne et sans compte. Pro ajoute des explications IA illimitées, des mots enregistrés illimités et l'export vers Anki ; l'offre Live ajoute des heures de traduction audio en direct. Les 7 premiers jours incluent tout.</p>
+                <p><strong>L'extension est-elle gratuite ?</strong><br>Oui. Les sous-titres bilingues, la traduction des sous-titres et la recherche de mots sont gratuits, sans limite quotidienne et sans compte. Pro ajoute des explications IA illimitées, des mots enregistrés illimités, l'export vers Anki et six styles de sous-titres animés ; l'offre Live ajoute des heures de traduction audio en direct. Les 7 premiers jours incluent tout.</p>
                 <p><strong>Ça marche sur Netflix ?</strong><br>Oui. Sur Netflix, Prime Video, Disney+ et Max, l'extension lit les sous-titres affichés par le service et ajoute une ligne traduite sous chacun d'eux. Activez les sous-titres dans la langue originale dans le lecteur ; l'extension prend ensuite le relais.</p>
                 <p><strong>Et si une vidéo n'a pas de sous-titres ?</strong><br>Appuyez sur Live. L'extension écoute l'audio de l'onglet actif, reconnaît la parole et la traduit en temps réel. Cela fonctionne aussi pour les diffusions en direct et les appels web dans Google Meet, Zoom ou Teams dans le navigateur. Live offre 10 minutes gratuites ; au-delà, cela relève de l'offre Live.</p>
                 <p><strong>Ça marche dans Microsoft Edge, Brave ou Firefox ?</strong><br>Ça marche dans Google Chrome et dans les navigateurs Chromium qui s'installent depuis le Chrome Web Store, comme Microsoft Edge et Brave. Sur les autres navigateurs, utilisez l'application de bureau Live Subtitles, qui fonctionne avec n'importe quel son de l'ordinateur.</p>

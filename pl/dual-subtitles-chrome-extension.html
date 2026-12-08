@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/pl/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "Rozszerzenie przeglądarki, które pokazuje podwójne napisy (oryginał i tłumaczenie) na YouTube, Netflix i większości wideo w sieci, z tłumaczeniem słów po kliknięciu, interaktywną transkrypcją, eksportem do Anki i tłumaczeniem na żywo dźwięku karty.",
+  "description": "Rozszerzenie przeglądarki, które pokazuje podwójne napisy (oryginał i tłumaczenie) na YouTube, Netflix i większości wideo w sieci, z tłumaczeniem słów po kliknięciu, interaktywną transkrypcją, animowanymi stylami napisów, eksportem do Anki i tłumaczeniem na żywo dźwięku karty.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "Czy rozszerzenie jest darmowe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak. Podwójne napisy, tłumaczenie napisów i tłumaczenia słów są darmowe, bez dziennego limitu i bez konta. Pro dodaje nielimitowane wyjaśnienia AI, nielimitowane zapisane słowa i eksport do Anki; plan Live dodaje godziny tłumaczenia dźwięku na żywo. Pierwsze 7 dni obejmuje wszystko."
+        "text": "Tak. Podwójne napisy, tłumaczenie napisów i tłumaczenia słów są darmowe, bez dziennego limitu i bez konta. Pro dodaje nielimitowane wyjaśnienia AI, nielimitowane zapisane słowa, eksport do Anki i sześć animowanych stylów napisów; plan Live dodaje godziny tłumaczenia dźwięku na żywo. Pierwsze 7 dni obejmuje wszystko."
       }
     },
     {
@@ -249,6 +249,10 @@
             <h3>Dwie linie napisów na każdym wideo</h3>
             <p>Linia oryginału zostaje na górze, tłumaczenie znajduje się tuż pod nią, w stylu, jaki wybierzesz: czcionka, rozmiar, kolory i pozycja. Rozszerzenie odczytuje napisy, które strona już ma — wgrane i automatycznie generowane napisy YouTube, napisy Netflix i Prime Video, ścieżki odtwarzaczy kursów online i większość wideo HTML5 — i tłumaczy każdą linię, gdy się pojawia. Język wideo jest wykrywany automatycznie; tłumaczenie działa na 39 języków. Wolisz własny plik? Wczytaj plik napisów .srt lub .vtt do dowolnego wideo.</p>
 
+            <h3>Animowane style napisów</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="Styl napisów Karaoke: francuska linijka na białym pasku, wypowiedziane słowa na czarno, angielskie tłumaczenie podświetla się razem z nią">
+            <p>Oprócz darmowego stylu Klasyczny (podkreślenie) Pro dodaje sześć stylów, które podświetlają wypowiadane właśnie słowo: Zakreślacz zamalowuje słowo, Ramka umieszcza je w kolorowej ramce, Karaoke kładzie linię na białym pasie, a słowa, które dopiero padną, są szare, Pasek rośnie pod słowem, Skacząca kropka podskakuje na nim, a Kolor zmienia je na zielone z krótką poświatą. Linia tłumaczenia wypełnia się w tempie oryginału, w miarę jak jest wypowiadany. Wybierz styl w Ustawienia &gt; Wygląd napisów &gt; Styl, z podglądem na żywo. Działa tam, gdzie napisy mają czasowanie: na YouTube, także z automatycznie generowanymi napisami, na stronach ze ścieżkami napisów i z własnymi plikami .srt lub .vtt. Przez pierwsze 7 dni od instalacji style są dostępne za darmo.</p>
+
             <h3>Kliknij słowo, by się go nauczyć</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="Karta słowa w rozszerzeniu: hiszpańskie słowo z napisów z tłumaczeniem, wymową i przyciskiem Wyjaśnij z AI">
             <p>Najedź lub kliknij dowolne słowo w napisach, a otworzy się karta z tłumaczeniem w tym kontekście, znaczeniami słownikowymi, wymową i przykładem. Zaznacz kilka słów, by przetłumaczyć całą frazę lub idiom. Jeśli coś wciąż nie jest jasne, <em>Wyjaśnij z AI</em> rozkłada gramatykę, idiom lub slang na czynniki pierwsze w twoim języku. Gdy słuchasz, wypowiadane słowo podświetla się, więc twoje ucho i oczy patrzą w to samo miejsce.</p>
@@ -297,6 +301,7 @@
                     <tr><td>Tłumaczenie słów po kliknięciu, fraz, wymowa</td><td>Tak, bez dziennego limitu</td><td>Tak</td></tr>
                     <tr><td>Interaktywna transkrypcja i klawisze do nauki</td><td>Tak</td><td>Tak</td></tr>
                     <tr><td>Własne pliki .srt / .vtt, styl napisów</td><td>Tak</td><td>Tak</td></tr>
+                    <tr><td>Animowane style napisów (Zakreślacz, Ramka, Karaoke, Pasek, Skacząca kropka, Kolor)</td><td>Styl Klasyczny</td><td>Tak (Pro)</td></tr>
                     <tr><td>Wyjaśnienia AI gramatyki i idiomów</td><td>3 dziennie</td><td>Bez limitu (Pro)</td></tr>
                     <tr><td>Moje słowa i eksport do Anki / CSV</td><td>Do 50 słów, bez eksportu</td><td>Bez limitu, z eksportem (Pro)</td></tr>
                     <tr><td>Tłumaczenie na żywo dźwięku karty</td><td>10 minut na próbę</td><td>20 godzin miesięcznie (plan Live)</td></tr>
@@ -338,7 +343,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">Najczęściej zadawane pytania</h2>
                 <p><strong>Czy istnieje rozszerzenie Chrome, które pokazuje podwójne napisy na YouTube i Netflix?</strong><br>Tak: LiveSubtitles dla Chrome (Chrome Web Store: LiveSubtitles: AI Dual Subtitles &amp; Video Translator). Pokazuje oryginał i tłumaczenie na twój język pod wideo na YouTube, Netflix, Prime Video i w większości innych serwisów, a gdy wideo nie ma napisów, tłumaczy dźwięk karty na żywo. Podwójne napisy i tłumaczenia słów są darmowe, bez konta. Działa w Chrome, Edge i Brave.</p>
-                <p><strong>Czy rozszerzenie jest darmowe?</strong><br>Tak. Podwójne napisy, tłumaczenie napisów i tłumaczenia słów są darmowe, bez dziennego limitu i bez konta. Pro dodaje nielimitowane wyjaśnienia AI, nielimitowane zapisane słowa i eksport do Anki; plan Live dodaje godziny tłumaczenia dźwięku na żywo. Pierwsze 7 dni obejmuje wszystko.</p>
+                <p><strong>Czy rozszerzenie jest darmowe?</strong><br>Tak. Podwójne napisy, tłumaczenie napisów i tłumaczenia słów są darmowe, bez dziennego limitu i bez konta. Pro dodaje nielimitowane wyjaśnienia AI, nielimitowane zapisane słowa, eksport do Anki i sześć animowanych stylów napisów; plan Live dodaje godziny tłumaczenia dźwięku na żywo. Pierwsze 7 dni obejmuje wszystko.</p>
                 <p><strong>Czy działa na Netflixie?</strong><br>Tak. Na Netflixie, Prime Video, Disney+ i Max rozszerzenie odczytuje napisy wyświetlane przez serwis i dodaje pod każdą linię jej tłumaczenie. Włącz w odtwarzaczu napisy w oryginalnym języku — resztą zajmie się rozszerzenie.</p>
                 <p><strong>A jeśli wideo nie ma napisów?</strong><br>Naciśnij Live. Rozszerzenie słucha dźwięku bieżącej karty, rozpoznaje mowę i tłumaczy ją w czasie rzeczywistym. Działa też przy transmisjach na żywo i rozmowach w przeglądarce — Google Meet, Zoom czy Teams. Live ma 10 darmowych minut; potem jest częścią planu Live.</p>
                 <p><strong>Czy działa w Microsoft Edge, Brave lub Firefox?</strong><br>Działa w Google Chrome i przeglądarkach opartych na Chromium, które instalują rozszerzenia z Chrome Web Store, takich jak Microsoft Edge i Brave. W innych przeglądarkach użyj aplikacji Live Subtitles na komputer, która działa z każdym dźwiękiem na komputerze.</p>

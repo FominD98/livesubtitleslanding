@@ -59,7 +59,7 @@
   "url": "https://live-subtitles.com/zh/dual-subtitles-chrome-extension.html",
   "installUrl": "https://chromewebstore.google.com/detail/jhelhgbpeofamhdcgmclkmnfjbimjdja",
   "image": "https://live-subtitles.com/img/extension/dual-subtitles-chrome-extension.webp",
-  "description": "浏览器扩展，在 YouTube、Netflix 及大多数网页视频上显示双语字幕（原文+译文），支持点击查词、互动文稿、导出 Anki，以及标签页音频的实时翻译。",
+  "description": "浏览器扩展，在 YouTube、Netflix 及大多数网页视频上显示双语字幕（原文+译文），支持点击查词、互动文稿、动画字幕样式、导出 Anki，以及标签页音频的实时翻译。",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -139,7 +139,7 @@
       "name": "这个扩展免费吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "免费。双语字幕、字幕翻译和查词都不限次数，也无需账号。Pro 版提供无限 AI 讲解、无限保存单词和导出 Anki；Live 套餐则提供更多小时的实时音频翻译。前 7 天可使用全部功能。"
+        "text": "免费。双语字幕、字幕翻译和查词都不限次数，也无需账号。Pro 版提供无限 AI 讲解、无限保存单词、导出 Anki 和六种动画字幕样式；Live 套餐则提供更多小时的实时音频翻译。前 7 天可使用全部功能。"
       }
     },
     {
@@ -241,6 +241,10 @@
             <h3>每个视频都有两行字幕</h3>
             <p>原文始终在上面，译文紧跟在下面，字体、大小、颜色和位置都可以自己设置。扩展会读取网站本身已有的字幕——YouTube 上传或自动生成的字幕、Netflix 和 Prime Video 的字幕、在线课程播放器的字幕轨，以及大多数 HTML5 视频——并实时翻译每一行。视频语言会自动识别，译文支持 39 种语言。想用自己的字幕文件？也可以把 .srt 或 .vtt 字幕文件加载到任意视频上。</p>
 
+            <h3>动画字幕样式</h3>
+            <img class="shot" src="/img/extension/animated-subtitle-styles-extension.webp" width="1120" height="624" loading="lazy" alt="卡拉 OK 字幕样式：白色条带上的法语字幕，已说出的词为黑色，英文译文随之逐渐点亮">
+            <p>除了免费的经典样式（下划线），Pro 版还提供六种会点亮当前所念单词的样式：荧光笔把单词涂上颜色，方块把单词放在彩色方块上，卡拉 OK 把整行放在白色条带上、尚未念到的单词保持灰色，下划条在单词下方逐渐变长，跳动圆点跳到单词上，颜色则让单词变绿并短暂发光。译文行会随着原文被念出而同步逐渐填满。可在“设置 &gt; 字幕外观 &gt; 样式”中选择，并带有实时预览。它适用于字幕带有时间信息的场景：YouTube（包括自动生成的字幕）、带字幕轨的网站，以及你自己的 .srt 或 .vtt 文件。安装后的前 7 天可免费使用。</p>
+
             <h3>点击单词即可学习</h3>
             <img class="shot" src="/img/extension/click-word-translation-extension.webp" width="1120" height="624" loading="lazy" alt="扩展中的单词卡片：字幕中的一个西班牙语单词，附带译文、发音和「AI 讲解」按钮">
             <p>把鼠标悬停或点击字幕中的任意单词，就会打开一张卡片，显示这个词在当前语境中的译文、词典释义、发音和例句。划选多个单词可以翻译整个短语或习语。如果还是看不懂，<em>AI 讲解</em>会用你的语言拆解语法、习语或俚语。听的同时，正在说的单词会高亮显示，让耳朵和眼睛始终对上同一个地方。</p>
@@ -289,6 +293,7 @@
                     <tr><td>点击查词、短语翻译、发音</td><td>支持，不限次数</td><td>支持</td></tr>
                     <tr><td>互动文稿和学习快捷键</td><td>支持</td><td>支持</td></tr>
                     <tr><td>自定义 .srt / .vtt 文件和字幕样式</td><td>支持</td><td>支持</td></tr>
+                    <tr><td>动画字幕样式（荧光笔、方块、卡拉 OK、下划条、跳动圆点、颜色）</td><td>经典样式</td><td>支持（Pro）</td></tr>
                     <tr><td>AI 讲解语法和习语</td><td>每天 3 次</td><td>无限次（Pro）</td></tr>
                     <tr><td>我的生词及 Anki / CSV 导出</td><td>最多 50 个单词，不支持导出</td><td>无限制，支持导出（Pro）</td></tr>
                     <tr><td>标签页音频的实时翻译</td><td>10 分钟免费体验</td><td>每月 20 小时（Live 套餐）</td></tr>
@@ -331,7 +336,7 @@
             <div class="faq">
                 <h2 style="margin-top:0;">常见问题</h2>
                 <p><strong>有没有能在 YouTube 和 Netflix 上显示双语字幕的 Chrome 扩展？</strong><br>有：LiveSubtitles for Chrome（Chrome 网上应用店：LiveSubtitles: AI Dual Subtitles &amp; Video Translator）。它会在 YouTube、Netflix、Prime Video 及大多数其他网站的视频下方显示原文和译成你的语言的译文；视频没有字幕时，会实时翻译标签页的音频。双语字幕和查词免费，无需账号。可在 Chrome、Edge 和 Brave 中使用。</p>
-                <p><strong>这个扩展免费吗？</strong><br>免费。双语字幕、字幕翻译和查词都不限次数，也无需账号。Pro 版提供无限 AI 讲解、无限保存单词和导出 Anki；Live 套餐则提供更多小时的实时音频翻译。前 7 天可使用全部功能。</p>
+                <p><strong>这个扩展免费吗？</strong><br>免费。双语字幕、字幕翻译和查词都不限次数，也无需账号。Pro 版提供无限 AI 讲解、无限保存单词、导出 Anki 和六种动画字幕样式；Live 套餐则提供更多小时的实时音频翻译。前 7 天可使用全部功能。</p>
                 <p><strong>能在 Netflix 上使用吗？</strong><br>可以。在 Netflix、Prime Video、Disney+ 和 Max 上，扩展会读取平台显示的字幕，并在每一行下面加上译文。只需在播放器中开启原始语言字幕，接下来的工作交给扩展。</p>
                 <p><strong>如果视频没有字幕怎么办？</strong><br>按下 Live。扩展会收听当前标签页的音频，识别语音并实时翻译，同样适用于直播，以及浏览器中 Google Meet、Zoom 或 Teams 的网页通话。Live 提供 10 分钟免费体验，之后属于 Live 套餐的一部分。</p>
                 <p><strong>在 Microsoft Edge、Brave 或 Firefox 中能用吗？</strong><br>可以在 Google Chrome，以及能从 Chrome 网上应用店安装扩展的 Chromium 浏览器（如 Microsoft Edge 和 Brave）中使用。在 Firefox 或 Safari 中，可使用 Live Subtitles 桌面应用，它能翻译电脑上的任意声音。</p>
