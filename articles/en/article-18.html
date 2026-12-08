@@ -123,7 +123,7 @@
       "@type": "Article",
       "headline": "Google Meet vs Zoom vs Teams Translated Captions in 2026",
       "datePublished": "2026-02-18",
-      "dateModified": "2026-05-12",
+      "dateModified": "2026-12-08",
       "author": { "@type": "Person", "name": "Lukas Bergström", "url": "https://live-subtitles.com/about/team/lukas-bergstrom.html", "jobTitle": "Real-time Pipelines Engineer, Live Subtitles" },
       "publisher": { "@type": "Organization", "name": "Live Subtitles" },
       "description": "2026 comparison of translated captions in Google Meet, Zoom, and Microsoft Teams: language coverage, rollout limits, and which workflow fits global teams.",
@@ -149,46 +149,30 @@
     <nav class="toc-rail" aria-label="Contents">
         <div class="toc-inner">
             <h4>Contents</h4>
-            <a href="#sec-1">How each platform handles translat…</a>
-            <a href="#sec-2">Side-by-side comparison table</a>
-            <a href="#sec-3">Where built-in captions are suffic…</a>
-            <a href="#sec-4">Where a cross-app workflow outperf…</a>
-            <a href="#sec-5">Decision framework for managers an…</a>
-            <a href="#sec-6">Implementation risks to watch</a>
-            <a href="#sec-7">Practical recommendation by organi…</a>
-            <a href="#sec-8">Frequently asked questions</a>
-            <a href="#sec-9">References and further reading</a>
+            <a href="#sec-1">Translated captions in Meet, Zoom and Teams at a glance</a>
+            <a href="#sec-2">Google Meet translated captions</a>
+            <a href="#sec-3">Zoom translated captions</a>
+            <a href="#sec-4">Microsoft Teams translated captions</a>
+            <a href="#sec-5">Translated captions on top of any meeting app</a>
+            <a href="#sec-6">Frequently asked questions</a>
+            <a href="#sec-7">References and further reading</a>
             </div>
     </nav>
     <main class="article-main">
     <div class="container article-container" itemscope itemtype="https://schema.org/Article">
         <a href="index.html" class="back-link">&larr; Back to articles</a>
         <h1 class="article-title" itemprop="headline">Google Meet vs Zoom vs Teams Translated Captions in 2026</h1>
-        <div class="article-date" itemprop="datePublished" content="2026-02-18">February 18, 2026<span class="reading-time">12 min read</span></div>
+        <div class="article-date" itemprop="datePublished" content="2026-02-18">February 18, 2026<span class="reading-time">6 min read</span></div>
         <div class="article-author" style="color:#5b6470; font-size:0.95rem; margin-bottom:1.5rem;">By <a href="/about/team/lukas-bergstrom.html" rel="author" style="color:#0b6ad1; text-decoration:none;">Lukas Bergström</a> &middot; Real-time Pipelines Engineer, Live Subtitles</div>
-        <div class="article-updated" itemprop="dateModified" content="2026-05-12" style="color:#5b6470; font-size:0.9rem; margin-bottom:1.5rem;">Updated: May 12, 2026</div>
+        <div class="article-updated" itemprop="dateModified" content="2026-12-08" style="color:#5b6470; font-size:0.9rem; margin-bottom:1.5rem;">Updated: December 8, 2026</div>
         <img class="article-hero" src="/articles/img/en/meetings.webp" alt="Live captions during a multilingual video meeting" width="1280" height="719" loading="eager" decoding="async" fetchpriority="high" style="display:block; width:100%; height:auto; border-radius:8px; margin:0 0 1.5rem 0;">
 
         <div itemprop="articleBody">
-            <p>Teams searching for <strong>translated captions</strong> usually ask one practical question: should we rely on built-in captions inside each meeting tool, or maintain one external workflow that spans all communication contexts? The honest answer depends on your platform mix, language pairs, admin maturity, and how much of your work actually happens inside scheduled video calls. This deep-dive covers Google Meet, Zoom, and Microsoft Teams side by side — not as a feature checklist, but as an operational guide for IT leads and team managers who need to make a durable decision in 2026.</p>
+            <p>Google Meet, Zoom and Microsoft Teams all have translated captions, and none of them is included in a free plan. Meet includes them in Google Workspace Business Standard, Business Plus, Enterprise Standard and Enterprise Plus (69 languages), and Zoom in Workplace Business Plus, Enterprise Essentials, Enterprise Plus and Enterprise Premier or as a paid add-on (36 fully supported languages). Teams needs a Teams Premium or Microsoft 365 Copilot licence (31 languages).</p>
 
-            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">How each platform handles translated captions in 2026</a></li><li><a href="#sec-2">Side-by-side comparison table</a></li><li><a href="#sec-3">Where built-in captions are sufficient</a></li><li><a href="#sec-4">Where a cross-app workflow outperforms native options</a></li><li><a href="#sec-5">Decision framework for managers and IT leads</a></li><li><a href="#sec-6">Implementation risks to watch</a></li><li><a href="#sec-7">Practical recommendation by organization type</a></li><li><a href="#sec-8">Frequently asked questions</a></li><li><a href="#sec-9">References and further reading</a></li></ol></details>
-            <h2 id="sec-1">How each platform handles translated captions in 2026</h2>
-
-            <h3>Google Meet: widest native language coverage</h3>
-            <p>Google Meet's translated captions reached support for up to 69 languages in a June 2025 update, making it the broadest native option among the three platforms today. The feature is available on Workspace Business Standard, Business Plus, Enterprise, and Education tiers — it is not included in the free consumer tier. Captions are generated in real time on Google's speech pipeline and then machine-translated before display; the two-step process introduces a small lag (typically 1–2 seconds) that increases slightly for language pairs with structural differences, such as Japanese or Arabic versus English.</p>
-            <p>One practical constraint is that Meet's translated captions render only for the individual viewer — the speaker sees their own language, while each participant independently selects a target language. This is ideal for diverse audiences but means the organizer cannot verify what other participants actually read during the call. Meet also does not export caption transcripts with translation by default; teams needing a post-call record must use third-party integrations or Google Workspace add-ons.</p>
-
-            <h3>Zoom: deep enterprise controls with 46 languages</h3>
-            <p>Zoom's translated captions cover 46 languages and are available on Business, Business Plus, Enterprise, and Education plans. The feature requires account-level enablement by the admin and then individual user activation — a two-step rollout that frequently causes confusion when one side is enabled and the other is not. Once live, quality is generally comparable to Meet for common European languages; less-resourced languages such as Tagalog or Malay have higher error rates across both platforms.</p>
-            <p>Where Zoom stands out is in its ecosystem of complementary controls: breakout room caption continuity, cloud recording with translated subtitle files (.vtt format), and an API that lets developers pull real-time caption streams for archival or compliance. For legal, finance, or regulated-industry teams that need a durable record of what was said and translated, Zoom's export capabilities are genuinely ahead of Meet's out-of-the-box options.</p>
-            <p>For a full step-by-step rollout plan covering Zoom's admin console and user settings, see <a href="article-12.html" style="color:#0b6ad1;">Zoom Live Captions Rollout: Team Operations Playbook</a>.</p>
-
-            <h3>Microsoft Teams: richest governance, most complex rollout</h3>
-            <p>Teams' live translated captions require a Microsoft 365 E3, E5, or equivalent license, a correctly configured language policy in the Teams admin center, and — in some tenants — explicit per-user policy assignment. The feature is not on by default even when the license permits it, which catches many organizations mid-deployment. Once configured correctly, translated captions work well in standard meetings; they are not yet available in Live Events (now called Town Halls) in all regions.</p>
-            <p>Teams' advantage is its deep integration with the broader Microsoft 365 compliance stack: caption content can flow into meeting transcripts stored in SharePoint, indexed for eDiscovery, and governed by retention policies. For regulated industries — banking, healthcare, government — this tight integration is often the deciding factor. The trade-off is that the rollout requires more IT involvement upfront than either Meet or Zoom. See <a href="article-14.html" style="color:#0b6ad1;">Microsoft Teams Captions Strategy: Manager Playbook</a> for a detailed admin configuration guide.</p>
-
-            <h2 id="sec-2">Side-by-side comparison table</h2>
+            <details class="toc-mobile"><summary>Contents</summary><ol><li><a href="#sec-1">Translated captions in Meet, Zoom and Teams at a glance</a></li><li><a href="#sec-2">Google Meet translated captions</a></li><li><a href="#sec-3">Zoom translated captions</a></li><li><a href="#sec-4">Microsoft Teams translated captions</a></li><li><a href="#sec-5">Translated captions on top of any meeting app</a></li><li><a href="#sec-6">Frequently asked questions</a></li><li><a href="#sec-7">References and further reading</a></li></ol></details>
+            <h2 id="sec-1">Translated captions in Meet, Zoom and Teams at a glance</h2>
+            <p>The table summarises the vendors' own help pages as checked on December 8, 2026. Plans and language lists change, so confirm them in your admin console before you buy.</p>
             <table>
                 <thead>
                     <tr>
@@ -200,40 +184,28 @@
                 </thead>
                 <tbody>
                     <tr>
+                        <td>Plans that include translated captions</td>
+                        <td>Workspace Business Standard, Business Plus, Enterprise Standard, Enterprise Plus, Google AI Pro for Education</td>
+                        <td>Workplace Business Plus, Enterprise Essentials, Enterprise Plus, Enterprise Premier, or the Zoom Translated Captions add-on on other paid plans</td>
+                        <td>Teams Premium or Microsoft 365 Copilot (add-on licences)</td>
+                    </tr>
+                    <tr>
                         <td>Translated languages (2026)</td>
-                        <td>Up to 69</td>
-                        <td>46</td>
-                        <td>~36 (policy-dependent)</td>
+                        <td>69 (some still rolling out, some in beta)</td>
+                        <td>36 fully supported, plus 4 with restrictions (Catalan, Welsh, Bengali, Greek)</td>
+                        <td>31</td>
                     </tr>
                     <tr>
-                        <td>Minimum license tier</td>
-                        <td>Business Standard</td>
-                        <td>Business</td>
-                        <td>M365 E3 / Teams Premium</td>
+                        <td>How to turn on (desktop)</td>
+                        <td>Captions and translation &gt; Turn on captions &gt; Translated captions</td>
+                        <td>Show Captions &gt; arrow &gt; Captions and translation &gt; Translation (admin enables it first)</td>
+                        <td>More actions &gt; live captions &gt; Open caption settings &gt; Translate to</td>
                     </tr>
                     <tr>
-                        <td>Admin rollout complexity</td>
-                        <td>Low</td>
-                        <td>Medium</td>
-                        <td>High</td>
-                    </tr>
-                    <tr>
-                        <td>Caption export / transcript</td>
-                        <td>Limited (add-on)</td>
-                        <td>Yes (.vtt, cloud recording)</td>
-                        <td>Yes (SharePoint, eDiscovery)</td>
-                    </tr>
-                    <tr>
-                        <td>Works in breakout rooms</td>
-                        <td>Yes</td>
-                        <td>Yes</td>
-                        <td>Partial (roadmap)</td>
-                    </tr>
-                    <tr>
-                        <td>Compliance integration</td>
-                        <td>Basic</td>
-                        <td>Moderate (API)</td>
-                        <td>Deep (M365 stack)</td>
+                        <td>Who needs the licence</td>
+                        <td>Workspace edition of the meeting</td>
+                        <td>The host</td>
+                        <td>The organiser, or the individual participant</td>
                     </tr>
                     <tr>
                         <td>Works outside meetings</td>
@@ -244,99 +216,78 @@
                 </tbody>
             </table>
 
-            <h2 id="sec-3">Where built-in captions are sufficient</h2>
-            <p>Native captions are the right first choice when all of the following are true:</p>
-            <ul>
-                <li>Your organization is standardized on a single meeting platform and has no plans to change.</li>
-                <li>The majority of cross-language communication happens inside scheduled video calls, not in webinars, training videos, recorded content, or live streams.</li>
-                <li>IT admins can maintain consistent meeting policies across all user groups without exceptions.</li>
-                <li>Your language pairs are well-covered by your chosen platform (major European or East Asian pairs on Meet or Zoom).</li>
-                <li>You do not need captions for audio sources outside the meeting room — podcasts, e-learning modules, YouTube tutorials, or system audio.</li>
-            </ul>
-            <p>In this setup, native captions are the lowest-friction choice. Enabling them requires no additional software, no end-user installation, and no per-device configuration. For a Google Workspace shop, Meet's 69-language coverage will satisfy the vast majority of global team scenarios with near-zero IT overhead.</p>
-
-            <h2 id="sec-4">Where a cross-app workflow outperforms native options</h2>
-            <p>The native caption story breaks down quickly as soon as workers move between contexts. Consider a typical distributed team day:</p>
+            <h2 id="sec-2">Google Meet translated captions</h2>
+            <p>Google lists 69 languages for translated captions and says they are rolling out gradually, so a language may not be available in your account yet. Some languages are in beta and Google warns that translation quality may vary.</p>
+            <p>The feature is limited to Business Standard, Business Plus, Enterprise Standard, Enterprise Plus and Google AI Pro for Education. Google's page does not describe a separate admin setting for it.</p>
+            <p>To turn it on in a meeting on a computer:</p>
             <ol>
-                <li>A morning standup on Zoom (client mandates Zoom).</li>
-                <li>An internal planning session on Microsoft Teams.</li>
-                <li>A product demo on Google Meet with a prospect.</li>
-                <li>An afternoon training module on a recorded Loom or YouTube video.</li>
-                <li>A voice call on a mobile app or VoIP client with a supplier.</li>
+                <li>At the bottom of the meeting, hover over <strong>Captions and translation</strong> and click <strong>Turn on captions</strong>.</li>
+                <li>In the drop-down menu on the left, select <strong>Translated captions</strong>.</li>
+                <li>Choose the "Translate from" and "Translate to" languages.</li>
             </ol>
-            <p>Native captions cover exactly one of those contexts per platform. A worker who needs to follow conversations in a second language must switch habits, remember different shortcut keys, and accept varying quality across five separate interactions. The cognitive cost is real: research on multilingual workplace communication consistently shows that switching assistive-tool behavior mid-day increases error and fatigue rates significantly.</p>
-            <p>A system-level caption overlay — like the <a href="/any-app-live-captions.html">Live Subtitles app for Windows</a>, available in the Microsoft Store — solves this by operating at the audio driver layer. It works regardless of which meeting tool is active, displays on any video or audio source, and provides one consistent user experience that workers build a single habit around. For teams juggling three or more communication platforms, the productivity argument for a unified workflow is clear.</p>
+            <p>You can also open <strong>More options &gt; Settings &gt; Captions</strong> and pick <strong>Translated captions</strong> under Language. Captions show only for the part of the conversation that happens while you are in the meeting with captions on. To keep them in a recording, select <strong>Record captions</strong> when you start recording.</p>
 
-            <div style="background: rgba(0,255,157,0.08); border-left: 4px solid #0a7f55; padding: 1.2rem; border-radius: 0 8px 8px 0; margin: 2rem 0;">
-                <strong style="color:#0a7f55;">Key insight:</strong> Language count is a marketing metric. The real differentiator is how many of your actual daily communication contexts are covered, and whether your workers can form one reliable habit rather than three fragmented ones.
-            </div>
+            <h2 id="sec-3">Zoom translated captions</h2>
+            <p>Zoom's help centre lists 36 fully supported languages that can be translated between most pairs, except dialects of the same language such as French (France) and French (Canada). Four more have limits: Catalan can only be translated to English and Spanish, Welsh cannot be a source language, and Bengali and Greek work with a limited set of languages.</p>
+            <p>The plans are Workplace Business Plus, Enterprise Essentials, Enterprise Plus and Enterprise Premier, or the Zoom Translated Captions add-on assigned to a user; Zoom sends you to Sales for add-on pricing. Some regulated-industry accounts, such as Healthcare and Higher Education, may not have access.</p>
+            <p>Setup takes two steps. An account owner or admin switches it on, then each participant chooses a language.</p>
+            <ol>
+                <li>Admin: in the Zoom web portal open <strong>Admin Center &gt; Settings &gt; Meeting &gt; In Meeting (Advanced)</strong> and switch on <strong>Translated captions</strong> (automated captions must be on first).</li>
+                <li>Participant: in the meeting controls click <strong>Show Captions</strong>, click the arrow next to it, then under <strong>Captions and translation</strong> turn on <strong>Translation</strong>, pick your language and click <strong>Save</strong>.</li>
+            </ol>
+            <p>Your choice does not change what other participants see. For the admin side in more detail, see <a href="article-12.html" style="color:#0b6ad1;">Zoom Live Captions Rollout: Team Operations Playbook</a>.</p>
 
-            <h2 id="sec-5">Decision framework for managers and IT leads</h2>
+            <h2 id="sec-4">Microsoft Teams translated captions</h2>
+            <p>Microsoft's support page lists 31 translation languages, including Arabic, Chinese (Simplified and Traditional), French, German, Hindi, Japanese, Korean, Portuguese, Spanish, Thai and Ukrainian. Live translated captions in meetings are part of Teams Premium and Microsoft Copilot.</p>
+            <p>If the meeting organiser has one of those licences, every participant can use translated captions without a licence of their own. If only some participants are licensed, only they see the <strong>Translate to</strong> option. Admins can also disable the feature in the meeting policy.</p>
+            <p>To translate captions in a Teams meeting on desktop:</p>
+            <ol>
+                <li>Select <strong>More actions</strong> in the meeting controls and turn on live captions.</li>
+                <li>In the captions pane select <strong>More options &gt; Open caption settings</strong>.</li>
+                <li>Check that <strong>Meeting spoken language</strong> is correct.</li>
+                <li>Hover over <strong>Translate to</strong> and choose a language.</li>
+            </ol>
+            <p>In town halls and live events, organisers preselect six languages, or ten with Teams Premium, and attendees see captions in one of them. Microsoft states that translated captions and transcripts are available only during the meeting. For policy setup, see <a href="article-14.html" style="color:#0b6ad1;">Microsoft Teams Captions Strategy: Manager Playbook</a>.</p>
 
-            <h3>Step 1: Map actual communication channels, not licenses</h3>
-            <p>Pull calendar data and meeting logs for one representative week. Count hours per platform, per content type (scheduled call, webinar, recorded playback, live stream, one-on-one voice). Do not plan from license inventory sheets; plan from observed usage patterns. You will almost always find that 30–40% of communication happens outside the primary video call platform.</p>
+            <h2 id="sec-5">Translated captions on top of any meeting app</h2>
+            <p>Built-in translated captions exist only inside one app and only on the plans above. If your clients use Zoom, your colleagues use Teams and a partner uses Meet, you would need a licence in each.</p>
+            <p>The <a href="/any-app-live-captions.html">Live Subtitles app</a> works on the sound your device plays, so it adds translated captions to any meeting app without a bot joining the call. The original and the translated line appear together in a floating window on your screen, in 50+ languages. On Windows 10/11 and Mac it takes the meeting app's sound directly; on iPhone, iPad and Android, put the call on speaker and use Microphone mode. It is free to install with free minutes to start.</p>
+            <p>Step-by-step pages: <a href="/zoom-live-captions.html">Zoom</a>, <a href="/teams-live-captions.html">Microsoft Teams</a> and <a href="/google-meet-live-captions.html">Google Meet</a>. Because the captions run on your device, you can use them alongside the meeting app's own captions.</p>
 
-            <h3>Step 2: Identify language pair gaps</h3>
-            <p>List every language pair that appears in your team's communication. Cross-reference against each platform's supported language list. Pay particular attention to less-resourced languages: if your teams regularly communicate in Vietnamese, Indonesian, or Ukrainian, the quality difference between platforms becomes significant and may override the convenience of staying native.</p>
-
-            <h3>Step 3: Define your compliance and record-keeping requirements</h3>
-            <p>If your industry requires caption records — financial services, legal, healthcare, government — Teams' SharePoint integration or Zoom's .vtt exports are non-negotiable features. If compliance is not a driver, this criterion falls away and language coverage becomes the primary axis.</p>
-
-            <h3>Step 4: Run a 2-week controlled pilot</h3>
-            <p>Assign one team to native captions only and one team to a unified cross-context workflow. Keep the meeting types identical. Track three KPIs:</p>
-            <ul>
-                <li>Clarification message volume after multilingual calls (Slack/Teams messages sent within 30 minutes of a call asking "what did X mean?")</li>
-                <li>Decision latency: time from call conclusion to confirmed action-owner assignment</li>
-                <li>Self-reported confidence: a 5-question post-call survey on comprehension quality</li>
-            </ul>
-            <p>Two weeks is enough to see directional differences. Scale the model that shows improvement, and re-evaluate at 90 days with hard data.</p>
-
-            <h3>Step 5: Standardize the rollout and training</h3>
-            <p>Whichever model wins, write a one-page quick-start guide and deliver a 15-minute live walkthrough to each team. The most common failure mode for caption rollouts is not technical — it is that 40% of participants never learn to activate the feature, so the perceived benefit is low and the feature quietly gets disabled. Activation rate, not feature availability, determines outcome.</p>
-
-            <h2 id="sec-6">Implementation risks to watch</h2>
-            <ul>
-                <li><strong>Policy-user mismatch:</strong> Admins enable features at the tenant level but users are unaware. Result: the feature is "live" but adoption is near zero for 6 months.</li>
-                <li><strong>No speaking protocol:</strong> Overlapping speech, fast filler words, and strong accents without clear turn-taking degrade caption accuracy by 20–40% in typical meeting conditions. Train speakers, not just tools.</li>
-                <li><strong>Language pair blind spots:</strong> Teams assume a platform covers their languages, but do not test the actual pair. Quality for Spanish↔English differs significantly from quality for Arabic↔English on the same platform.</li>
-                <li><strong>No review loop:</strong> Organizations deploy captions as a one-time IT task and never measure impact. Without tracking clarification rates and comprehension confidence, there is no data to justify broader rollout or license upgrades.</li>
-                <li><strong>Mixed-context gap:</strong> Teams solve the meeting problem but ignore training videos, recorded webinars, and voice calls, leaving a significant portion of daily communication uncovered.</li>
-            </ul>
-
-            <h2 id="sec-7">Practical recommendation by organization type</h2>
-            <p><strong>Single-platform Google Workspace org:</strong> Enable Meet translated captions at the Workspace admin level, run a one-hour training session, and track clarification message volume for 30 days. The 69-language coverage will handle most global team scenarios without additional tools.</p>
-            <p><strong>Single-platform Zoom or Teams org:</strong> Follow the dedicated rollout playbook for your platform (linked below). Budget 2–3 hours of admin time for initial configuration, then a team training session. Test compliance requirements before go-live if in a regulated industry.</p>
-            <p><strong>Multi-platform or mixed-media org:</strong> Do not try to solve each platform individually. Evaluate a system-level caption solution that covers all audio sources uniformly. The <strong>Live Subtitles</strong> app on Windows provides real-time captions and translation for any active audio — meeting tools, recorded video, streams, VoIP — giving workers one consistent experience across their entire workday.</p>
-            <p><strong>Language-learning plus operations:</strong> Teams that use captions both for work communication and individual language development benefit most from a unified system. Switching between a platform-native caption and a separate learning tool creates two workflows where one is sufficient.</p>
-
-            <h2 id="sec-8">Frequently asked questions</h2>
+            <h2 id="sec-6">Frequently asked questions</h2>
 
             <p><strong>Q: Is language count the only thing that matters when choosing a caption solution?</strong><br>
-            A: No. Language count is a starting filter, not a decision. Governance, user adoption rate, cross-platform consistency, compliance requirements, and actual language quality for your specific pairs all drive outcomes more than raw totals.</p>
+            A: No. The plan you need, who must hold the licence and how well your specific language pair is translated matter as much as the total number of languages.</p>
 
             <p><strong>Q: Can we combine native and external caption workflows?</strong><br>
-            A: Yes, and many teams do. A common setup is native captions for standard internal meetings (where the platform is consistent and IT policies are clean), plus a system-level overlay for everything else — client calls on external platforms, training content, recorded video, and voice calls. The hybrid approach works well when the boundaries are clearly documented in team onboarding.</p>
+            A: Yes. Use the meeting app's captions where your plan includes them, and an app that works on device sound for the meetings and videos where it does not.</p>
 
             <p><strong>Q: Does a system-level caption app interfere with meeting platform features?</strong><br>
-            A: A well-designed system-level caption tool captures audio at the OS layer and renders an overlay independently, so it does not interfere with the meeting app's own captions. You can run both simultaneously, which is useful when you want the platform's transcript export alongside a real-time display that covers non-meeting contexts.</p>
+            A: No. It reads the sound your device plays and shows its own window, so the meeting app's captions and recording keep working and you can run both at once.</p>
 
             <p><strong>Q: How quickly can we measure impact after rollout?</strong><br>
-            A: Most teams see directional KPI changes within 2–4 weeks if usage is consistent. Full statistical confidence typically requires 6–8 weeks and at least 30 multilingual meeting hours per cohort. Use clarification message volume as your fastest leading indicator — it responds within days of consistent caption use.</p>
+            A: Compare the number of "what did they mean?" follow-up messages after multilingual calls before and after rollout. Two to four weeks of regular use gives you a first picture.</p>
 
             <p><strong>Q: Do these platforms work for external participants who are not on our license?</strong><br>
-            A: It depends on the platform and meeting type. In Google Meet, guests (non-Workspace users joining via link) can typically use translated captions during the meeting. In Teams, external participants in federated meetings may not have access to translated captions depending on their own tenant policy. In Zoom, translated captions are controlled by the host account's settings and generally work for all participants in the call regardless of their own subscription. Always test with an external participant before rolling out to client-facing meetings.</p>
+            A: In Teams, a licensed organiser covers all participants. In Zoom, the host needs a qualifying plan or the add-on, and each participant picks their own language. For Meet, check the edition of the account hosting the meeting, and test with one external participant before a client call.</p>
 
-            <h2 id="sec-9">References and further reading</h2>
+            <p>How we checked: Live Subtitles details come from the app itself, since we make it. Details about other tools come from their official websites and help pages, checked on December 8, 2026.</p>
+
+            <h2 id="sec-7">References and further reading</h2>
             <ul>
+                <li><a href="https://support.google.com/meet/answer/10964115" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Google Meet Help: Use translated captions in Google Meet</a> (plans, 69 languages, steps)</li>
                 <li><a href="https://workspaceupdates.googleblog.com/2025/06/google-meet-translated-captions-69-languages.html" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Google Workspace Updates — Meet translated captions (June 2025)</a></li>
+                <li><a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0059081" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Zoom Support: Enabling and configuring translated captions</a> (plans, 36 languages, admin steps)</li>
+                <li><a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0060844" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Zoom Support: Viewing captions in another language</a> (participant steps)</li>
                 <li><a href="https://www.zoom.com/en/products/collaboration-tools/features/captions/" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Zoom captions and translated captions overview</a></li>
-                <li><a href="https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-ba3f845a-9d15-4d84-a8d2-5df2da3bad2b" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Microsoft Teams live captions documentation</a></li>
+                <li><a href="https://support.microsoft.com/en-us/office/use-live-captions-in-microsoft-teams-meetings-4be2d304-f675-4b57-8347-cbd000a21260" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Microsoft Support: Use live captions in Microsoft Teams meetings</a> (licences, 31 languages, steps)</li>
+                <li><a href="https://support.microsoft.com/en-us/topic/650cb6d2-8a33-40e7-840d-36bb90216aa4" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Microsoft Support: Multilingual speech recognition in Microsoft Teams</a></li>
                 <li><a href="https://support.microsoft.com/en-us/windows/use-live-captions-to-better-understand-audio-4ffec0d6-5999-4b86-a39e-fe779ac15f04" target="_blank" rel="noopener noreferrer" style="color:#0b6ad1;">Windows live captions support page</a></li>
                 <li><a href="article-16.html" style="color:#0b6ad1;">Google Meet Captions Rollout: Multilingual Meeting Playbook</a></li>
             </ul>
 
             <div style="background: rgba(0,184,255,0.08); border-left: 4px solid #0b6ad1; padding: 1.2rem; border-radius: 0 8px 8px 0; margin: 2rem 0;">
-                <h3 style="color: #0b6ad1; margin-top: 0;">Related platform playbooks</h3>
+                <h3 style="color: #0b6ad1; margin-top: 0;">Related articles</h3>
                 <ul style="list-style: none; padding-left: 0;">
                     <li><a href="article-12.html" style="color: #0b6ad1; text-decoration: none;">Zoom Live Captions Rollout: Team Operations Playbook</a></li>
                     <li><a href="article-14.html" style="color: #0b6ad1; text-decoration: none;">Microsoft Teams Captions Strategy: Manager Playbook</a></li>
@@ -345,8 +296,8 @@
             </div>
 
             <div style="background: linear-gradient(135deg, rgba(0,255,157,0.1), rgba(0,184,255,0.1)); border: 1px solid rgba(0,255,157,0.3); border-radius: 12px; padding: 2rem; margin: 2rem 0; text-align: center;">
-                <h3 style="color: #0a7f55; margin-top: 0;">Build one reliable caption workflow across every app</h3>
-                <p style="color: #2d333b; margin-bottom: 1.5rem;">The <strong>Live Subtitles</strong> app covers all your meeting tools, training videos, and live audio in one consistent experience — no switching, no gaps, no extra configuration per platform.</p>
+                <h3 style="color: #0a7f55; margin-top: 0;">Translated captions in any meeting app</h3>
+                <p style="color: #2d333b; margin-bottom: 1.5rem;">The <strong>Live Subtitles</strong> app shows the original and translated line for Zoom, Microsoft Teams, Google Meet and any other sound on your device, with no bot joining the call.</p>
                 <a href="https://apps.microsoft.com/store/detail/9PH1R9DJG47S" target="_blank" style="display: inline-block; padding: 0.8rem 2rem; background: linear-gradient(135deg, #00ff9d, #00b8ff); color: #1f2328; text-decoration: none; border-radius: 8px; font-weight: 600;" class="js-store-cta" data-os-label="1">Download free</a>
                 <div class="cta-rating"><span class="stars">★★★★★</span> 4.7 · 351 reviews</div>
             </div>
