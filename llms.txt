@@ -89,8 +89,9 @@ Key facts:
 - [Live stream subtitles (Twitch, YouTube Live, Kick, TikTok Live)](https://live-subtitles.com/live-stream-subtitles.html)
 - [Live translated subtitles on Windows 10](https://live-subtitles.com/live-subtitles-windows-10.html): Windows 10 has no built-in live captions or translation; how to get original + translated subtitles for any app on Windows 10 with Live Subtitles, compared with captions-only and per-app options
 - [How to translate any audio on your PC in real time](https://live-subtitles.com/translate-any-audio-in-real-time-pc.html): system-wide translation of calls, videos, streams and podcasts on Windows 10/11 (50 languages, any pair, Live Voice reads the translation aloud), compared with meeting-app, browser and phone approaches
-- [Zoom live captions](https://live-subtitles.com/zoom-live-captions.html)
-- [Microsoft Teams live captions](https://live-subtitles.com/teams-live-captions.html)
+- [Live Subtitles for Zoom — live captions and translated subtitles for Zoom calls](https://live-subtitles.com/zoom-live-captions.html): the Windows and Mac app captions and translates Zoom calls, meetings and webinars from the computer's sound, on any Zoom plan, no host setup
+- [Live Subtitles for Microsoft Teams — live captions and translated subtitles for Teams meetings](https://live-subtitles.com/teams-live-captions.html): the Windows and Mac app captions and translates Teams meetings and calls from the computer's sound, no Teams Premium license, no admin policy, no Teams add-in
+- [Live Subtitles for Twitch — live captions and translated subtitles for Twitch streams](https://live-subtitles.com/twitch-live-captions.html): the Windows and Mac app captions and translates any Twitch stream, VOD or clip from the computer's sound, even when the streamer has no captions, no Twitch extension
 - [YouTube dual subtitles](https://live-subtitles.com/youtube-dual-subtitles.html)
 - [Netflix dual subtitles](https://live-subtitles.com/netflix-subtitles.html)
 - [Live Subtitles for Discord — live captions and translated subtitles for voice chat](https://live-subtitles.com/discord-live-captions.html): the Windows and Mac app captions and translates Discord voice channels, stage channels and server events from the computer's sound, no bot
