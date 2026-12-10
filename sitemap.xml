@@ -8704,4 +8704,44 @@
         <loc>https://live-subtitles.com/read-aloud/</loc>
         <priority>0.6</priority>
     </url>
+    <url>
+        <loc>https://live-subtitles.com/voice-prompter/</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/voice-prompter/privacy.html</loc>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/voice-recorder/</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/voice-recorder/privacy.html</loc>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/voice-diary/</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/voice-diary/privacy.html</loc>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/sleep-talk/</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/sleep-talk/privacy.html</loc>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/pet-talk/</loc>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://live-subtitles.com/pet-talk/privacy.html</loc>
+        <priority>0.3</priority>
+    </url>
 </urlset>
