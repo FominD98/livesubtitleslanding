@@ -8700,4 +8700,8 @@
         <xhtml:link rel="alternate" hreflang="x-default" href="https://live-subtitles.com/live-subtitles-affiliate-program.html" />
         <xhtml:link rel="alternate" hreflang="en" href="https://live-subtitles.com/live-subtitles-affiliate-program.html" />
     </url>
+    <url>
+        <loc>https://live-subtitles.com/read-aloud/</loc>
+        <priority>0.6</priority>
+    </url>
 </urlset>
