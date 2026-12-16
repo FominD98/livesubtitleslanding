@@ -97,13 +97,13 @@
 <body>
 <a class="back-link" href="/">← Back to Home</a>
 <h1>Privacy Policy</h1>
-<p>Effective Date: October 20, 2026</p>
+<p>Effective Date: December 16, 2026</p>
 
 <h2>Overview</h2>
 <p>
   Live Subtitles ("the App", "we") turns audio — from your microphone or from audio playing on your
   device — into real-time captions and translation. This policy covers the Live Subtitles apps for
-  Windows, Android and iOS, as well as this website. The App is designed to process speech in real
+  Windows, Android, iOS and macOS, the browser extension and this website. The App is designed to process speech in real
   time while minimizing data collection, and it does not require an account.
 </p>
 
@@ -127,6 +127,12 @@
     <td>Producing captions and translation</td>
     <td>Our translation providers or our own backend</td>
     <td>No persistent storage of your content by us</td>
+  </tr>
+  <tr>
+    <td><strong>Optional account</strong> — email address, account ID, connected devices and sign-in times</td>
+    <td>Verify your address, sign in, manage access and recover your account</td>
+    <td>Google Firebase Authentication and our backend using Google Cloud Firestore</td>
+    <td>See Optional Account below</td>
   </tr>
   <tr>
     <td><strong>Device identifier</strong> (see the section below)</td>
@@ -155,9 +161,41 @@
 </table>
 
 <p>
-  We do <strong>not</strong> collect your name, email address, contacts, precise location, photos, or
-  payment details — card and billing information is handled entirely by Google Play or the App Store and
-  never reaches us.
+  You can use subtitles without providing an email address. We use your address if you choose
+  to sign in or contact support. We do not collect your contacts, precise location or photos.
+  The payment providers described below handle your card details.
+</p>
+
+<h2 id="account">Optional Account</h2>
+<p>
+  Where available, you can sign in with email and a password, a one-time email link,
+  Google, Microsoft or Apple. You can link another sign-in method from your account.
+  The provider you choose shares an identifier and available profile information, such as
+  your email address, with Firebase Authentication. If you use Apple’s Hide My Email,
+  this may be a relay address.
+  Google Firebase Authentication handles your sign-in credentials and sends verification,
+  sign-in and password reset messages. Our account service checks your Firebase sign-in.
+  It stores your verified email address, an identifier derived from your Firebase user ID
+  and a list of the devices you connect. Each entry contains an account-specific device ID,
+  the platform, sign-in time and a hash of the session identifier.
+</p>
+<p>
+  A connection code is valid for up to two minutes. A device session lasts up to 90 days
+  unless you sign out or remove the device earlier. Expiration stops access. Expired entries
+  are filtered when the profile is read and removed when it is next saved.
+  When you request an email link, your browser may store the email address, a request ID
+  and app return information locally. The sign-in page uses them for up to ten minutes,
+  clears them after a matching sign-in and checks for expired entries when the page loads.
+  If you close the page, the stored details may remain until you return or clear site data.
+</p>
+<p>
+  To disconnect a device or delete your account, open the
+  <a href="https://api.live-subtitles.com/account">Live Subtitles account page</a> and sign in.
+  Deleting your account removes the Firebase sign-in record, the email address from the
+  account profile and all connected device sessions. We retain a deletion marker under a
+  hashed account ID so an earlier request cannot recreate the profile.
+  Account deletion does not cancel subscriptions or erase separate purchase and device records.
+  You can contact <a href="mailto:help@live-subtitles.com">help@live-subtitles.com</a> for help.
 </p>
 
 <h2>Device and Other Identifiers</h2>
@@ -176,8 +214,9 @@
   stable per-installation identifier stored locally.
 </p>
 <p>
-  This value is an identifier only — it carries no name, email or contact information, and we cannot use
-  it to identify you personally. It is stored on your device and on our backend.
+  The identifier itself contains no name or email address. It is stored on your device and on
+  our backend. When you connect the device to an account, we use it together with the account
+  ID to derive the account-specific device ID.
 </p>
 
 <h3>Analytics identifier</h3>
@@ -222,6 +261,7 @@
   <li><a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">Yandex</a> — speech recognition and translation (desktop engine options)</li>
   <li><a href="https://openai.com/privacy" target="_blank" rel="noopener">OpenAI</a> — translation (desktop engine option)</li>
   <li><a href="https://fish.audio/" target="_blank" rel="noopener">Fish Audio</a> — voice synthesis for the desktop live-voice feature</li>
+  <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase Authentication and Cloud Firestore</a> — optional sign-in and device management</li>
   <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Analytics for Firebase</a> — product analytics (mobile apps; anonymous usage events from the browser extension)</li>
   <li><a href="https://grafana.com/legal/privacy-policy/" target="_blank" rel="noopener">Grafana Loki</a> — diagnostic logs and crash reports</li>
   <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Billing</a> and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple App Store</a> — purchases and subscriptions</li>
@@ -244,6 +284,8 @@
 <ul>
   <li><strong>Caption text, words and phrases you look up</strong> are sent to Google's translation service or to our backend
     only to translate them, and to the dictionary services listed above to show a word card. We do not store this content.</li>
+  <li>If you sign in, the extension stores your account session on this device.
+    Chrome sync does not copy the session to your other devices. See <a href="#account">Optional Account</a>.</li>
   <li><strong>Tab audio</strong> is captured only after you start <em>Live</em> from the extension button or context menu, and only for the
     tab you chose. It is streamed to Soniox for speech recognition and translation while Live runs, and is not recorded by us.</li>
   <li><strong>AI explanations</strong>: the word or phrase and its sentence are sent to DeepSeek through our API to produce the explanation.</li>
@@ -269,7 +311,9 @@
 <h2>Data Storage and Retention</h2>
 <p>
   We do not record or store your audio, transcripts, or translations on our servers — they are processed
-  in real time and discarded. What we do retain is limited to: your device identifier (for as long as
+  in real time and discarded. We keep account data as described in <a href="#account">Optional Account</a>
+  until you delete the account, subject to the session and deletion details above.
+  We also retain your device identifier (for as long as
   anti-abuse protection requires), diagnostic logs and crash reports (for a limited diagnostic period),
   analytics events including purchase events (per the retention period configured for our Firebase
   project), and — on Windows — your minute balance, held against your device identifier. App preferences
@@ -286,7 +330,8 @@
 </p>
 <p>
   Because we do not store your audio or transcripts, there is nothing of that kind to retrieve or delete.
-  For the data we do retain — your device identifier, diagnostic logs, and analytics events — contact us
+  You can delete your account as described in <a href="#account">Optional Account</a>.
+  For other data we retain, including your device identifier, diagnostic logs and analytics events, contact us
   at the address below and we will delete the records associated with your installation. You can stop all
   further processing at any time by uninstalling the App.
 </p>
@@ -318,7 +363,7 @@
 <h2>Contact</h2>
 <p>
   If you have questions about this Privacy Policy, or want to request deletion of data associated with
-  your device identifier, contact us at:
+  your device identifier or account, contact us at:
 </p>
 <p><strong>help@live-subtitles.com</strong></p>
 </body>
