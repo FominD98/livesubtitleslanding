@@ -478,7 +478,7 @@
       nl: 'nl', tr: 'tr', ja: 'ja', ko: 'ko', zh: 'zh-Hans', 'zh-TW': 'zh-TW', ar: 'ar'
     };
 
-    (function () {
+    (async function () {
       var params = new URLSearchParams(window.location.search);
       var priceId = params.get('sku') || '';
       var fp = params.get('fp') || '';
@@ -628,6 +628,24 @@
 
       if (sandbox) {
         Paddle.Environment.set('sandbox');
+      }
+
+      if (isRecovery && !sandbox) {
+        try {
+          var via = affiliateCode();
+          if (via) {
+            await Promise.race([
+              fetch('https://api.live-subtitles.com/v1/attribution/web', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                credentials: 'omit',
+                referrerPolicy: 'no-referrer',
+                body: JSON.stringify({ txn: recoveryTxn, via: via })
+              }),
+              new Promise(function (resolve) { setTimeout(resolve, 1000); })
+            ]);
+          }
+        } catch (e) {}
       }
 
       Paddle.Initialize({
