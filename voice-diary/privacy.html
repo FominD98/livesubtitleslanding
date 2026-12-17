@@ -20,7 +20,7 @@
       "@type": "WebPage",
       "name": "Voice Diary: Journal with Lock Privacy Policy",
       "url": "https://live-subtitles.com/voice-diary/privacy.html",
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-17"
     }
     </script>
     <style>
@@ -54,53 +54,50 @@
 <div class="card">
 <p class="muted"><a href="/voice-diary/">&larr; Voice Diary</a></p>
 <h1>Voice Diary: Journal with Lock Privacy Policy</h1>
-<p>Effective date: December 10, 2026</p>
+<p>Effective date: December 10, 2026<br>Last updated: <time datetime="2026-12-17">2026-12-17</time></p>
 
 <h2>Overview</h2>
-<p>Voice Diary: Journal with Lock ("the App", "we") is published by Live Subtitles. It is a private diary on your Android device. Your entries are stored only on your device. Nothing is sent to our servers unless you give your consent to cloud features. We do not run ads and we do not sell your data.</p>
+<p>Live Subtitles publishes Voice Diary: Journal with Lock for iOS and Android. You can write and record entries, keep them on your phone and protect them with a lock. Cloud transcription and smart suggestions are optional. The app has no account or sign-in. We do not run ads in the app or sell your data.</p>
 <p>Contact: <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a></p>
 
-<h2>Information We Process</h2>
-<table>
-    <tr><th>Data</th><th>Why</th><th>Where it goes</th><th>Stored?</th></tr>
-        <tr><td>Diary entries: text, titles, moods, tags, weekly summaries; your PIN (stored only as a salted hash)</td><td>Your diary and its lock</td><td>Stays on your device only</td><td>Not sent to us</td></tr>
-        <tr><td>Voice recordings</td><td>Playing back your entries</td><td>Stay on your device</td><td>Not sent unless you allow cloud transcription</td></tr>
-        <tr><td>With your consent: the audio of an entry</td><td>Turning speech into text</td><td>Our server (api.live-subtitles.com), which passes it to Soniox, our speech-to-text provider</td><td>Not kept by us. Removed from Soniox after we get the result (see below)</td></tr>
-        <tr><td>With your consent, and if "Smart titles and summaries" is on: the text of an entry or of the week</td><td>Suggesting a title, mood and tags and writing the weekly summary</td><td>Our server, which passes the text to our language-model provider (currently DeepSeek)</td><td>Not stored or logged by us after the request is completed</td></tr>
-        <tr><td>Device identifier: a one-way hash of the Android ID combined with the app package</td><td>Linking Plus purchases and usage limits to your device</td><td>Our server (api.live-subtitles.com)</td><td>Yes, the identifier and the usage and purchase records tied to it</td></tr>
-        <tr><td>Purchase information</td><td>Processing and verifying purchases</td><td>Google Play. We receive purchase confirmations and check them with Google Play, never card data</td><td>Handled by Google Play; we keep the purchase record tied to the device identifier</td></tr>
-        <tr><td>Diagnostic logs and crash reports: app version, device model, OS version, country, language, error details. Never your entries, titles, moods, tags, audio, PIN or search queries</td><td>Finding and fixing problems</td><td>Our logging service, Grafana Cloud</td><td>Up to 30 days</td></tr>
-        <tr><td>Anonymous usage analytics (which features are used, no content)</td><td>Understanding which features are used</td><td>Google Analytics for Firebase</td><td>Per Google's retention settings</td></tr>
-</table>
+<h2>What stays on your phone</h2>
+<p>Voice Diary stores your entries, titles, moods, tags, recordings and weekly summaries on your phone. The app uses the microphone when you start a voice entry. On iPhone, recording can continue in the background or with the screen locked. You can write entries without granting microphone access.</p>
 
 <h2>Cloud features and your consent</h2>
-<p>At first launch the app asks whether you allow cloud features: sending the audio of a voice entry to be turned into text, and sending text to an AI model for titles, moods, tags and weekly summaries. If you choose "Keep everything on my phone", nothing leaves your device: you can still write entries, and voice entries are saved as audio until you allow transcription. You can change the choice in Settings, and turn "Smart titles and summaries" off separately.</p>
-<p>When you allow cloud features, audio is sent to our server over an encrypted connection and passed to Soniox to produce text. We do not keep the audio. Soniox is our speech-to-text provider. After we receive the result we ask Soniox to delete the file; if that request fails, Soniox removes uploaded files automatically (within 30 days). Text for titles and summaries goes through our server to our language-model provider (currently DeepSeek). We do not store or log it on our server.</p>
+<p>At first launch you can choose “Keep everything on my phone”. You can still write, read and play recordings. Your diary content stays out of our cloud services until you opt in. Microphone permission and cloud consent are separate choices.</p>
+<ul>
+    <li><strong>Turn voice into text.</strong> If you allow transcription, the app sends the audio of a voice entry over an encrypted connection to our server at api.live-subtitles.com. We pass it to Soniox, our speech-to-text provider. Entries waiting for text can also be sent when you enable transcription or reconnect.</li>
+    <li><strong>Smart titles and summaries.</strong> With cloud consent and this setting turned on, the app sends entry text through our server to our language-model provider, currently DeepSeek. The service suggests titles, moods and tags or prepares a weekly summary. A weekly request can include entry dates, moods and talking time.</li>
+</ul>
+<p>You can withdraw consent in Settings by switching off “Turn voice into text”. You can also turn off “Smart titles and summaries” separately. Turning off a feature stops new submissions for that feature. It cannot recall data already sent.</p>
+<p>We use the audio and text to fulfil these requests. We do not keep copies of your audio or store or log diary text on our server after processing. The providers may store submitted data temporarily. After receiving a transcription, we request deletion of the file from Soniox. If that request fails, automatic deletion depends on the provider’s retention settings.</p>
 
-<h2>Lock and backups</h2>
-<p>Your PIN is stored on your phone only as a salted hash. Fingerprint or face unlock is handled by Android, and the app never sees your biometric data. If Android backup is turned on in your phone, the diary database and the PIN hash may be included in your Google backup (protected by your screen lock); audio files and the device identifier are not. You can turn Android backup off in your phone's settings.</p>
+<h2>Lock, backups and exports</h2>
+<p>Voice Diary stores a salted hash of your PIN. The operating system handles biometric authentication. The app receives the authentication result and does not see your face or fingerprint data.</p>
+<p><strong>iOS.</strong> You can enable Face ID or Touch ID with the PIN lock. The app stores the PIN hash in the device’s Keychain. Diary text and weekly summaries may be included in iPhone backups, including iCloud Backup if enabled. The app marks the recordings folder for exclusion from backup.</p>
+<p><strong>Android.</strong> If you enable Android backup, the diary database and PIN hash may be included in your Google backup, protected by your screen lock. The app excludes audio files and the device identifier from that backup. You can turn Android backup off in your phone’s settings.</p>
+<p>If you export a diary entry or your entire diary, the text file may include dates, titles, moods and tags. You choose the destination. Copies outside the app are managed by you or the receiving service.</p>
 
-<h2>Device identifier</h2>
-<p>The App creates an identifier from a one-way hash of the Android ID combined with the app package. We use it to link Plus purchases and usage limits to your device. We do not collect your name, email address, contacts or location, and the App has no account or sign-in.</p>
+<h2>Device identifiers and purchases</h2>
+<p>The app does not ask for your name, email address, contacts or location. We do not receive your payment card details.</p>
+<p><strong>iOS.</strong> The app combines Apple’s identifier for the vendor, or a randomly generated fallback, with the app’s bundle identifier and applies a one-way hash. The underlying identifier can persist in the Keychain after you delete and reinstall the app. When you use cloud features, the app sends the hash, platform and app version to our server to authenticate requests and enforce usage limits. If the main service is unreachable, the app may connect directly to our backend on Google Cloud Run.</p>
+<p>Apple processes iOS purchases through the App Store. The app supplies Apple with an app account token derived from the hashed identifier and checks Apple’s signed transactions on the device to grant or restore Plus access.</p>
+<p><strong>Android.</strong> The app creates a one-way hash of the Android ID combined with the app package. Our server at api.live-subtitles.com uses this identifier to link Plus purchases and usage limits to the device. Google Play processes purchases. We receive purchase confirmations, verify them with Google Play and keep the purchase record tied to the device identifier.</p>
 
 <h2>Diagnostics and analytics</h2>
-<p>Diagnostic logs and crash reports contain the app version, device model, OS version, country, language and error details. They never contain your entries, transcripts, titles, moods, tags, audio, search queries, or anything about your PIN or lock. They are sent to our logging service (Grafana Cloud) and kept for up to 30 days.</p>
-<p>We may use anonymous usage analytics (Google Analytics for Firebase) to understand which features are used. It does not include the content of your entries.</p>
+<p>Diagnostics help us find and fix problems. They may include the app version, device model, operating system version, country, language, feature use and error details. They exclude your entries, transcripts, titles, moods, tags, audio, search queries or PIN.</p>
+<p><strong>iOS.</strong> The app records diagnostic messages and feature events locally. The current iOS version does not upload these logs to Grafana Cloud or use Google Analytics for Firebase. Apple’s own diagnostics and sharing settings apply separately.</p>
+<p><strong>Android.</strong> The app sends diagnostic logs and crash reports to Grafana Cloud, where they are kept for up to 30 days. We may use Google Analytics for Firebase for anonymous usage analytics to understand which features are used. These analytics exclude diary content. Google’s retention settings apply.</p>
 
-<h2>Purchases</h2>
-<p>Purchases are processed by Google Play. We receive purchase confirmations and verify them with Google Play, never your card data.</p>
-
-<h2>Retention</h2>
-<p>Entries stay on your device until you delete them. On our server we keep only the device identifier, your usage counters and your purchase record. Diagnostic logs are kept for up to 30 days.</p>
+<h2 id="delete-data">Retention and deletion</h2>
+<p>Your entries stay on your phone until you remove them. You can delete individual entries or delete the app and its data. You can manage backups separately in your device settings. Deleting an entry does not erase earlier backups or copies you exported.</p>
+<p>Our server keeps the device identifier and usage counters for service limits, and purchase records for Google Play verification. Removing the app does not erase those records. To request their deletion, email <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a> with a description of your device and any purchase you made. Please do not send recordings or payment card details.</p>
 
 <h2>Children</h2>
-<p>The App is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
-
-<h2 id="delete-data">Deleting your data</h2>
-<p>Delete an entry in the app, or uninstall the app, to remove the data stored on your device. You can switch cloud features off at any time in Settings. To delete the data we hold on our server that is tied to your device identifier, write to <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a>, describe your device and the purchase if you made one, and we will remove it.</p>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, we will update the effective date above.</p>
+<p>If this policy changes, we will update the date above.</p>
 
 <h2>Contact</h2>
 <p>Live Subtitles, <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a></p>

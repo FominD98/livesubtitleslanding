@@ -20,7 +20,7 @@
       "@type": "WebPage",
       "name": "Read Aloud: Text to Speech Privacy Policy",
       "url": "https://live-subtitles.com/read-aloud/privacy.html",
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-17"
     }
     </script>
     <style>
@@ -53,12 +53,29 @@
 <p class="muted"><a href="/read-aloud/">&larr; Read Aloud</a></p>
 <h1>Read Aloud: Text to Speech Privacy Policy</h1>
 <p>Effective date: December 10, 2026</p>
+<p>Last updated <time datetime="2026-12-17">2026-12-17</time></p>
+<nav aria-label="Privacy by platform"><a href="#ios">iPhone</a> · <a href="#android">Android</a> · <a href="#delete-data">Deleting your data</a></nav>
 
-<h2>Overview</h2>
+<p>Live Subtitles publishes this app for iPhone and Android. We do not run ads in the app or sell your data. The sections below explain how each version uses your information.</p>
+
+<h2 id="ios">Read Aloud on iPhone</h2>
+<h3>Documents, photos and web pages</h3>
+<p>The app keeps the text you add, your document library and your reading position on your iPhone. When you scan a page, select a photo or open a scanned PDF, the app uses Apple Vision to recognize text on your device. It does not upload the image for recognition. If you open a link, your iPhone requests the article directly from the website. The website receives that request. During playback, iOS can show the document title on the Lock Screen.</p>
+<h3>Phone voices and Studio voices</h3>
+<p>Phone voices read text on your iPhone. The app does not send your text to Live Subtitles or Fish Audio for this type of playback.</p>
+<p>Studio voices are optional and require an internet connection. To generate audio, the app sends text and the selected voice identifier to Live Subtitles, which uses Fish Audio for speech synthesis. This includes text extracted from files, photos and articles if you play it with a Studio voice. The app can send upcoming sentences before you hear them to keep playback smooth. Voice previews use sample text. Select Phone voices to keep speech synthesis on your device.</p>
+<p>The app may request a list of available Studio voices for the selected language even when you use a phone voice. This request includes the language and does not include the document text.</p>
+<h3>Identifiers and purchases</h3>
+<p>The app stores an Apple vendor identifier or a randomly generated replacement in Keychain. It combines this value with the app identifier and sends a one-way hash and app version to Live Subtitles to authenticate requests for the voice catalog and Studio speech synthesis. We use the identifier to apply service limits. The app keeps the balance of voice minutes on your iPhone and records in Keychain whether you have received trial minutes. Keychain entries may remain after you delete the app.</p>
+<p>Apple processes payments through the App Store. The app sends Apple a purchase identifier derived from the hash and verifies signed transactions on your device through StoreKit. We do not receive your card details. Restore purchases checks for active subscriptions. Purchased minute packs are consumable, and deleting the app can erase the remaining balance.</p>
+<h3>Diagnostics and usage</h3>
+<p>The app keeps local logs and sends diagnostic, crash, performance and usage information to our logging service, Grafana Cloud. We use it to diagnose errors and understand which features people use. Reports include a random installation identifier, app and iOS versions, device model, language, region from device settings and speech engine. They can also include document identifiers, import method, character counts, playback settings, error codes, product and transaction identifiers and purchase results. Reports exclude the text of your documents and images of pages. The iPhone app does not use Google Analytics for Firebase.</p>
+
+<h2 id="android">Read Aloud on Android</h2>
 <p>Read Aloud: Text to Speech ("the App", "we") is published by Live Subtitles. It reads text aloud on your Android device. The documents and texts you add are stored only on your device. We do not run ads and we do not sell your data.</p>
 <p>Contact: <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a></p>
 
-<h2>Information We Process</h2>
+<h3>Information We Process</h3>
 <table>
     <tr><th>Data</th><th>Why</th><th>Where it goes</th><th>Stored?</th></tr>
         <tr><td>Text you paste, files, PDFs and documents you add</td><td>Reading them aloud and keeping your place</td><td>Stays on your device only</td><td>Not sent to us</td></tr>
@@ -71,31 +88,32 @@
         <tr><td>Purchase information</td><td>Processing purchases</td><td>Google Play. We receive purchase confirmations, not card data</td><td>Handled by Google Play</td></tr>
 </table>
 
-<h2>Phone voices and Studio voices</h2>
+<h3>Phone voices and Studio voices</h3>
 <p>Voices that come with your phone work on the device. Nothing is sent anywhere when you use them.</p>
 <p>Studio voices are optional. When you choose one, the text of the sentence being read is sent to our server and to our speech provider, Fish Audio, only to produce the audio. We do not store it after the request is completed.</p>
 
-<h2>Photos and web pages</h2>
+<h3>Photos and web pages</h3>
 <p>Photos of pages are recognized on your device with Google ML Kit. The photo is not uploaded. A web article is downloaded directly from the website you open, to your device.</p>
 
-<h2>Device identifier</h2>
+<h3>Device identifier</h3>
 <p>The App creates an identifier from a one-way hash of the Android ID combined with the app package. We use it to keep your free minutes and purchases linked to your device. We do not collect your name, email address, contacts or location.</p>
 
-<h2>Diagnostics and analytics</h2>
+<h3>Diagnostics and analytics</h3>
 <p>Diagnostic logs and crash reports contain the app version, device model, OS version, country, language and error details. They never contain the text of your documents. They are sent to our logging service (Grafana Cloud) and kept for up to 30 days.</p>
 <p>We may use anonymous usage analytics (Google Analytics for Firebase) to understand which features are used.</p>
 
-<h2>Purchases</h2>
+<h3>Purchases</h3>
 <p>Purchases are processed by Google Play. We receive purchase confirmations, not your card data.</p>
 
 <h2>Children</h2>
 <p>The App is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
 
 <h2 id="delete-data">Deleting your data</h2>
-<p>Delete a document in the App, or delete the App, to remove the data stored on your device. To delete the data we hold on our server that is tied to your device identifier, write to <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a>.</p>
+<p><strong>iPhone.</strong> Delete documents in the app to remove them from its library. This leaves the original files and photos in place. Deleting the app removes its local library and minute balance. Keychain entries may remain. Manage subscriptions through your Apple Account. To request deletion of data held by Live Subtitles, email <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a>.</p>
+<p><strong>Android.</strong> Delete a document in the App, or delete the App, to remove the data stored on your device. To delete the data we hold on our server that is tied to your device identifier, write to <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a>.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, we will update the effective date above.</p>
+<p>If this policy changes, we will update the date shown above.</p>
 
 <h2>Contact</h2>
 <p>Live Subtitles, <a href="mailto:support@live-subtitles.com">support@live-subtitles.com</a></p>
