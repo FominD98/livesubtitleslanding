@@ -761,6 +761,11 @@
           if (navigator.userAgent) data.ua = navigator.userAgent.slice(0, 512);
           data.page = (location.origin + location.pathname).slice(0, 512);
         } catch (e) { /* navigator unavailable */ }
+        // Язык писем покупателю: Paddle различает около 15 языков, браузер знает точный.
+        try {
+          var buyerLang = params.get('lang') || navigator.language;
+          if (buyerLang) data.lang = buyerLang.slice(0, 20);
+        } catch (e) { /* navigator unavailable */ }
         // gclid едет на сервер рядом с fbc по той же причине: продление подписки происходит
         // без браузера, и браузерный тег его не увидит. Первую оплату засчитает тег на этой
         // странице, а продления сможет дослать вебхук — идентификатор клика у него уже будет.
