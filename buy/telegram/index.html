@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17344614830"></script>
+  <script src="/gtag-init.js"></script>
+  <title>Live Subtitles | Telegram Stars</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/2sub.ico">
+  <style>
+    body { font-family: Roboto, "Segoe UI", Tahoma, Arial, sans-serif; margin: 0; line-height: 1.7; background: #f7f9fb; color: #1c2733; display: flex; min-height: 100vh; align-items: center; justify-content: center; }
+    .card { background: #fff; border-radius: 12px; box-shadow: 0 4px 24px rgba(0, 0, 0, .08); max-width: 460px; width: 100%; box-sizing: border-box; margin: 1rem; padding: 1.75rem; text-align: center; }
+    .card img { width: 56px; height: 56px; }
+    h1 { font-size: 1.4em; margin: .5rem 0 .25rem; }
+    p { margin: .5rem 0; color: #45566a; }
+    ol { text-align: start; margin: 1.25rem 0; padding-inline-start: 1.4rem; }
+    li { margin: .5rem 0; }
+    .btn { display: block; padding: .85rem 1rem; border-radius: 10px; background: #0077cc; color: #fff; font-size: 1.1em; font-weight: 600; text-decoration: none; }
+    .btn:active { background: #005fa3; }
+    .small { font-size: .9em; }
+    .note { margin-top: 1.25rem; padding: .75rem 1rem; border-radius: 10px; background: #f1f5f9; text-align: start; font-size: .9em; }
+    a { color: #0077cc; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="/2sub.png" alt="Live Subtitles">
+
+    <div id="ready" class="hidden">
+      <h1 id="title"></h1>
+      <p>You pay in Telegram with Telegram Stars.</p>
+      <ol>
+        <li>Tap the button below to open our bot in Telegram, then tap Start.</li>
+        <li>Pay the invoice from the bot with Stars.</li>
+        <li>Return to the app. Your minutes will arrive within a minute.</li>
+      </ol>
+      <a class="btn" id="open">Open Telegram</a>
+      <p class="small"><a id="web" rel="noopener">Telegram did not open? Try this link</a></p>
+      <div class="note">No Stars yet? Buy them inside Telegram or from a shop that tops up by Telegram username only. Never give anyone your Telegram password or login code.</div>
+    </div>
+
+    <div id="error" class="hidden">
+      <h1>The purchase did not open</h1>
+      <p id="error-text"></p>
+    </div>
+
+    <p class="small"><span>Questions?</span> <a href="mailto:help@live-subtitles.com" dir="ltr">help@live-subtitles.com</a></p>
+  </main>
+
+  <script>
+    // Имя бота без @. Пустое выключает оплату: страница говорит «пока недоступно».
+    var BOT = 'LiveSubtitlesPayBot';
+
+    var params = new URLSearchParams(location.search);
+    var pack = /^web-(\d{1,5})$/.exec(params.get('sku') || '');
+    // Приложение присылает SHA-256 в base64; URLSearchParams превращает '+' в пробел.
+    var fp = (params.get('fp') || '').replace(/ /g, '+');
+    var valid = pack && /^[A-Za-z0-9+/]{43}=$/.test(fp);
+    var minutes = pack ? pack[1] : '';
+    var ready = Boolean(BOT && valid);
+
+    if (ready) {
+      var start = minutes + '_' + fp.replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
+      // tg:// открывает само приложение Telegram, t.me — запасной путь через браузер.
+      document.getElementById('open').href = 'tg://resolve?domain=' + BOT + '&start=' + start;
+      document.getElementById('web').href = 'https://t.me/' + BOT + '?start=' + start;
+    }
+    document.getElementById(ready ? 'ready' : 'error').classList.remove('hidden');
+
+    document.getElementById('title').textContent = Number(minutes).toLocaleString('en-US') + ' minutes for Live Subtitles';
+    document.getElementById('error-text').textContent = valid
+      ? 'Payment through Telegram is not available yet. Please try again later.'
+      : 'This link is incomplete. Please start again from the store in the app.';
+
+    function track(name) {
+      if (typeof gtag === 'function') gtag('event', name, { sku: params.get('sku') || '', link_valid: String(Boolean(valid)) });
+    }
+    track('stars_page_view');
+    ['open', 'web'].forEach(function (id) {
+      document.getElementById(id).addEventListener('click', function () { track('stars_bot_open'); });
+    });
+  </script>
+</body>
+</html>
